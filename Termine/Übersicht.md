@@ -1,0 +1,13 @@
+| Datum | Termin | Page |
+| ------ | ------ | ------ |
+| 04.04.2022 | Ü1 Kick-Off | |
+| 25.04.2022 | Ü2 Anforderungen/User Stories | |
+| 02.05.2022 | Ü3 Anforderungsanalyse und Planung| |
+| 09.05.2022 | Ü4 Datenmodell, erste Story | |
+| 23.05.2022 | Ü5 GUI, Entwicklung erster Sprint | |
+| 30.05.2022 | Ü6 Weiterentwicklung zweiter Sprint | |
+| 13.06.2022 | Ü7 Usability Weißwurstfrühstück | |
+| 20.06.2022 | Ü8 DV-Konzept, Architektur, Abschluss, vierter Sprint | |
+| 27.06.2022 | Ü9 Systemtest, Abnahmetest | |
+| 04.07.2022 | Ü10 Touch-Down | |
+| 09.07.2022 | Projektmesse | |
