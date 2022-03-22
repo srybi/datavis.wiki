@@ -1,6 +1,7 @@
 | Datum | Termin | Page |
 | ------ | ------ | ------ |
 |21.03.2022 | Erstes Team-Meating |[PDF](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Meeting%20Minutes/Meeting_Minutes_21.03.pdf)|
+| 25.03.2022| Erster Coaching Termin | |
 | 04.04.2022 | Ü1 Kick-Off | |
 | 25.04.2022 | Ü2 Anforderungen/User Stories | |
 | 02.05.2022 | Ü3 Anforderungsanalyse und Planung| |
