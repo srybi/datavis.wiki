@@ -3,7 +3,11 @@
 ---
 
 <details>
-<summary>**Projektdokumentation**</summary>
+<summary>
+
+**Projektdokumentation**
+
+</summary>
 
 * [Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
 * StakeholdersRisk ManagementGenutzte Technologien
@@ -16,7 +20,7 @@
 
 </summary>
 
-*  Kontaktdaten
+* Kontaktdaten
 * [Happiness Index](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Happiness-index)
 * Vorlagen Word/PPT
 
