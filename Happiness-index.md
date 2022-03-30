@@ -3,5 +3,5 @@
 
 KW | Tassilo | Dominik | Samuel | Stefan | Leopold |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 13 |  | :blush: |  | | |
+| 13 |  | :blush: |  |:grin: | |
 | 14 Kick-off |  |  |  |   |  |
