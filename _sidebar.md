@@ -4,7 +4,7 @@
 
 #### **Projektdokumentation**
 
-* Rollen
+* [Rollen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Rollen)
 * Zeitplan
 * Anforderungen
 * Datenmodell
