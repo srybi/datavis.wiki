@@ -4,8 +4,15 @@
 
 #### **Projektdokumentation**
 
+* Rollen
+* Zeitplan
+* Anforderungen
+* Datenmodell
+* Skizzen
 * [Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
-* StakeholdersRisk ManagementGenutzte Technologien
+* Stakeholders
+* Risk Management
+* Genutzte Technologien
 
 #### **Teamwork**
 
@@ -13,12 +20,10 @@
 * [Happiness Index](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Happiness-index)
 * Vorlagen Word/PPT
 
-<details>
-<summary>
-
 #### [Termine](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
 
-</summary>
+<details>
+<summary>Datum</summary>
 
 - 01.01 [Meeting1](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
 - 01.02
