@@ -22,6 +22,8 @@
 
 #### [Termine](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
 
+* [Standups](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/StandUps)
+
 <details>
 <summary>Datum</summary>
 
