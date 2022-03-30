@@ -1,42 +1,41 @@
-## [Home](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Home)
+### [Home](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Home)
+
+---
 
 <details>
 <summary>
 
-### Projektdokumentation
+**Projektdokumentation**
 
 </summary>
 
-[Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
-
-StakeholdersRisk ManagementGenutzte Technologien
-
+* [Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
+* StakeholdersRisk ManagementGenutzte Technologien
 
 </details>
 <details>
 <summary>
 
-### Teamwork
+**Teamwork**
 
 </summary>
-Kontaktdaten
 
-[Happiness Index](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Happiness-index)
+*  Kontaktdaten
+* [Happiness Index](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Happiness-index)
+* Vorlagen Word/PPT
 
-Vorlagen Word/PPT
 </details>
 <details>
 <summary>
 
-### [Termine](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
-
-Teammeetings
+[**Termine**](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
 
 </summary>
 
-[01.01](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)\
-02\.02\
-03\.03
+* Teammeetings
+* [01.01](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
+* 02.02
+* 03.03
+* 04.04 - Kick-Off
 
-04\.04 - Kick-Off
 </details>
