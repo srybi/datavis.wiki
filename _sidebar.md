@@ -8,7 +8,7 @@
 * Zeitplan
 * Anforderungen
 * Datenmodell
-* Skizzen
+* [Diagramme](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Diagramme)
 * [Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
 * [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
 * Risk Management
