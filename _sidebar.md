@@ -20,7 +20,7 @@
 * [Happiness Index](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Happiness-index)
 * Vorlagen Word/PPT
 
-#### Termine
+#### **Termine**
 
 * [Übersicht](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
 * [Standups](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/StandUps)
