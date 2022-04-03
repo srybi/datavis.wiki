@@ -1,21 +1,47 @@
-![antenna_4602_tower_16bit_srgb-1429605a3bc4d2a8af923ca3970cac5855b62f](https://www.ericsson.com/491990/assets/global/qbank/2022/02/15/antenna_4602_tower_16bit_srgb-1429605a3bc4d2a8af923ca3970cac5855b62f.jpg?im=Resize,width=375,type=downsize)
-
-**Das Projekt** <span dir="">ist eine mobile Applikation zur dreidimensionalen Visualisierung von Netzwerkdaten die Lorem Ipsum Dolor.....</span>
-
-#### Weiterführende Links: 
-
-* <https://developers.google.com/ar>
-* <https://www.ericsson.com/en/antenna-system/kathrein>
+![vtd90lj](https://i.imgur.com/vtd90lj.png)![]()Projekt im Rahmen der Veranstaltung **Software Engineering Praxis (WIF)** in Zusammenarbeit **Ericsson**.
 
 ---
 
+#### Ziel des Projekts:
+
+<div>
+
+<span dir="">Die Darstellung der Antennen sowie deren Feldstärke soll abseits der bereits vorhandenen Diagramme zusätzlich als 3D-Modell im Raum visualisiert werden.​​ Die Visualisierung der Antenne und der Feldstärke soll mithilfe einer Augmented Reality App in die physische Welt integrierbar sein.</span>
+
+**Konzeption:**
+
+* <span dir="">Technische & Funktionale Anforderungen​</span>
+* <span dir="">Identifikation und Evaluation von geeigneter Software, Libraries und anderen Elementen</span>
+
+**Applikation:**
+
+* Android Applikation​
+* <span dir="">AR-Implementation mit 3D Visualisierung​</span>
+* <span dir="">Darstellung von CAD Daten​</span>
+* <span dir="">Übersetzung und Darstellung von .STEP- und .ffs-Daten</span>
+
+**Zukunftsvision:**
+
+* <span dir="">Scalinglösungen​</span>
+* <span dir="">Großraum -simulationen (Stadtgebiet)​</span>
+* <span dir="">Andere Anwendungsgebiete, z.B. im Bereich Kundendemonstration​</span>
+* <span dir="">Erste Bewertungen der Umsetzungsfähigkeit</span>
+
+</div>---
+
 ### Team:
-| Entwickler | Rolle | Email |
-|------------|-------|-------|
+| Entwickler | Rolle | Emai |
+|------------|-------|------|
 | Tassilo Heinemann | Projektleiter | [tassilo.heinemann@stud.th-rosenheim.de](mailto:tassilo.heinemann@stud.th-rosenheim.de) |
 | Dominik Kauth | Technischer Architekt | [Dominik.Kauth@stud.th-rosenheim.de](mailto:Dominik.Kauth@stud.th-rosenheim.de) |
 | Samuel Kern | Usability Engineer | [samuel.kern@stud.th-rosenheim.de](mailto:samuel.kern@stud.th-rosenheim.de) |
 | Stefan Rybinski | Qualitätsbeauftragter | [stefan.rybinski@stud.th-rosenheim.de](mailto:stefan.rybinski@stud.th-rosenheim.de) |
 | Leopold Straub | Fachlicher Architekt | [leopold.straub@stud.th-rosenheim.de](mailto:leopold.straub@stud.th-rosenheim.de) |
+| Professorin Silke Lechner-Greite | Teamcoach | [Silke.Lechner-Greite@th-rosenheim.de](mailto:Silke.Lechner-Greite@th-rosenheim.de) |
 
-Teamcoach: Professor Silke Lechner-Greite
+---
+
+#### Weiterführende Links:
+
+* <https://developers.google.com/ar>
+* <https://www.ericsson.com/en/antenna-system/kathrein>
