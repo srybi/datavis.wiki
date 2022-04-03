@@ -6,4 +6,4 @@ Beide Datenformate können im [Repository/Data](https://inf-git.th-rosenheim.de/
 
 Die größte Herausforderung sehen wir in der Übersetzung der gegebenen Daten in das passende Format für die AR-Applikation.
 
-![uKkUAEG](https://imgur.com/a/uKkUAEG)
+[Imgur](https://imgur.com/LxNccY9)
