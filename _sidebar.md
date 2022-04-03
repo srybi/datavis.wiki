@@ -10,7 +10,7 @@
 * Datenmodell
 * Skizzen
 * [Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
-* Stakeholders
+* [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
 * Risk Management
 * Genutzte Technologien
 
@@ -20,16 +20,7 @@
 * [Happiness Index](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Happiness-index)
 * Vorlagen Word/PPT
 
-#### [Termine](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
+#### Termine
 
+* [Übersicht](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine)
 * [Standups](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/StandUps)
-
-<details>
-<summary>Datum</summary>
-
-- 01.01 [Meeting1](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
-- 01.02
-- 01.03
-- 04.04 [Kick-Off](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Kick-Off)
-
-</details>
