@@ -1,4 +1,4 @@
-![vtd90lj](https://i.imgur.com/vtd90lj.png)![]()Projekt im Rahmen der Veranstaltung **Software Engineering Praxis (WIF)** in Zusammenarbeit **Ericsson**.
+![vtd90lj](https://i.imgur.com/vtd90lj.png)Projekt im Rahmen der Veranstaltung **Software Engineering Praxis (WIF)** in Zusammenarbeit **Ericsson**.
 
 ---
 
@@ -6,7 +6,7 @@
 
 <div>
 
-<span dir="">Die Darstellung der Antennen sowie deren Feldstärke soll abseits der bereits vorhandenen Diagramme zusätzlich als 3D-Modell im Raum visualisiert werden.​​ Die Visualisierung der Antenne und der Feldstärke soll mithilfe einer Augmented Reality App in die physische Welt integrierbar sein.</span>
+<span dir="">Darstellung von Ericsson Antennen sowie deren Feldstärke soll abseits der bereits vorhandenen Diagramme zusätzlich als 3D-Modell im Raum visualisiert werden.​​ Die Visualisierung der Antenne und der Feldstärke soll mithilfe einer Augmented Reality App in die physische Welt integrierbar sein.</span>
 
 **Konzeption:**
 
