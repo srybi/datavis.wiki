@@ -13,7 +13,7 @@
 * [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
 * Risk Management
 * Genutzte Technologien
-* Glossar (https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
+* [Glossar](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
 
 #### **Teamwork**
 
