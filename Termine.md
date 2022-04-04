@@ -1,18 +1,117 @@
-| Datum | Termin | Page |
-|-------|--------|------|
-| 21.03.2022 | Erstes Team-Meating | [Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_21.03.pdf) |
-| 25.03.2022 | Erster Coaching Termin 11:00 |  |
-| 25.03.2022 | Erster Kundentermin (Thomas Mann) 15:00 | [Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_25.03.pdf) |
-| 31.03.2022 | Kundengespräch 17:00 | [Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_31.03.pdf) |
-| 04.04.2022 | Ü1 Kick-Off | [Präsentation](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Presentation_KickOff.pdf) |
-| 25.04.2022 | Ü2 Anforderungen/User Stories |  |
-| 02.05.2022 | Ü3 Anforderungsanalyse und Planung |  |
-| 09.05.2022 | Ü4 Datenmodell, erste Story |  |
-| 23.05.2022 | Ü5 GUI, Entwicklung erster Sprint |  |
-| 30.05.2022 | Ü6 Weiterentwicklung zweiter Sprint |  |
-| 13.06.2022 | Ü7 Usability Weißwurstfrühstück |  |
-| 20.06.2022 | Ü8 DV-Konzept, Architektur, Abschluss, vierter Sprint |  |
-| 27.06.2022 | Ü9 Systemtest, Abnahmetest |  |
-| 04.07.2022 | Ü10 Touch-Down |  |
-| 09.07.2022 | Projektmesse |  |
+<table>
+<tr>
+<th>Datum</th>
+<th>Termin</th>
+<th>Page</th>
+</tr>
+<tr>
+<td>21.03.2022</td>
+<td>Erstes Team-Meating</td>
+<td>
+
+[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_21.03.pdf)
+</td>
+</tr>
+<tr>
+<td>25.03.2022</td>
+<td>Erster Coaching Termin 11:00</td>
+<td>-</td>
+</tr>
+<tr>
+<td>25.03.2022</td>
+<td>Erster Kundentermin (Thomas Mann) 15:00</td>
+<td>
+
+[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_25.03.pdf)
+</td>
+</tr>
+<tr>
+<td>31.03.2022</td>
+<td>Kundengespräch 17:00</td>
+<td>
+
+[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_31.03.pdf)
+</td>
+</tr>
+<tr>
+<td>04.04.2022</td>
+<td>Ü1 Kick-Off</td>
+<td>
+
+[Präsentation](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Presentation_KickOff.pdf)
+
+[Protokoll](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_04.04_KickOff.pdf)
+</td>
+</tr>
+<tr>
+<td>25.04.2022</td>
+<td>Ü2 Anforderungen/User Stories</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>02.05.2022</td>
+<td>Ü3 Anforderungsanalyse und Planung</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>09.05.2022</td>
+<td>Ü4 Datenmodell, erste Story</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>23.05.2022</td>
+<td>Ü5 GUI, Entwicklung erster Sprint</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>30.05.2022</td>
+<td>Ü6 Weiterentwicklung zweiter Sprint</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>13.06.2022</td>
+<td>Ü7 Usability Weißwurstfrühstück</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>20.06.2022</td>
+<td>Ü8 DV-Konzept, Architektur, Abschluss, vierter Sprint</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>27.06.2022</td>
+<td>Ü9 Systemtest, Abnahmetest</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>04.07.2022</td>
+<td>Ü10 Touch-Down</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>09.07.2022</td>
+<td>Projektmesse</td>
+<td>
+
+</td>
+</tr>
+</table>
 
