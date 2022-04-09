@@ -2,7 +2,7 @@
 
 | Nummer | Name|
 | ------ | ------ |
-| cell | cell |
+| 1 | Wechsel zwischen Darstellung der Antenne, und Feldstärke|
 | cell | cell |
 
 
