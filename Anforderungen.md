@@ -2,7 +2,7 @@
 
 
 
-# Epic
+# Epics
 > IDs der Epics:
 >
 > - Prefix 'E\_'
