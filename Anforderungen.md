@@ -8,7 +8,6 @@
 > - Prefix 'E\_'
 > - Aufsteigend Nummeriert
 
-\_tbd: Besser formulieren, Mail \_
 | ID | Name | Quelle |
 |--------|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
