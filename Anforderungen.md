@@ -25,5 +25,10 @@
 | 204 | cell | Als Nutzer will ich zu einer Antennen mehrere zugehörige Feldstärken anziegen können|  cell |
 | 205 | cell | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen um sie zu vergleichen|  cell |
 | 301 | cell | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden|  cell |
-Feldstärken gleichzeitig anzeigen um sie zu vergleichen|  cell |
-| 302 | cell | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden|  cell |
+| 302 | cell | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeit zu vermeiden |  cell |
+| 303 | cell | Als Nutzer will ich, dass alles in der App passiert, um nur eine App bedienen zu müssen |  cell |
+| 304 | cell | Als Nutzer will ich die CAD Dateien übersetzen um die Antennen darstellen zu können |  cell |
+| 401 | cell | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne betrachten zu können |  cell |
+| 402 | cell | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) darstellen |  cell |
+| 403 | cell | Als Nutzer will ich, die Modelle seperat skalieren können |  cell |
+| 404 | cell | Als Nutzer will ich, die Modelle synchron skalieren können |  cell |
