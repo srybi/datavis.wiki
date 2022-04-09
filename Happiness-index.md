@@ -1,3 +1,5 @@
+**Happiness-Beauftragter:** Dominik Kauth
+
 ## Verschiedene Stimmungen zum auswählen:
  :grin:  sehr gut: :blush:  gut: :neutral_face:  neutral:  :worried: beunruhigt: :fearful: verzweifelt: 
 
