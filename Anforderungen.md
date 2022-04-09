@@ -1,6 +1,6 @@
 # Epic
 
-| Nummer | Name | Origin |
+| Nummer | Name | Quelle |
 | ------ | ------ | ------ |
 | 1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
 | 2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Kunde |
