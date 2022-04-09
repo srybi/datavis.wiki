@@ -24,3 +24,6 @@
 | 203 | cell | Als Nutzer will ich zwischen mehreren Antennen und Feldstärken, mithilfe eine Dropdowns wechseln können|  cell |
 | 204 | cell | Als Nutzer will ich zu einer Antennen mehrere zugehörige Feldstärken anziegen können|  cell |
 | 205 | cell | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen um sie zu vergleichen|  cell |
+| 301 | cell | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden|  cell |
+Feldstärken gleichzeitig anzeigen um sie zu vergleichen|  cell |
+| 302 | cell | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden|  cell |
