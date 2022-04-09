@@ -37,12 +37,12 @@
 | US_203 | Wechsel zwischen verschiedenen Antennen und Feldstärken | Als Nutzer will ich zwischen mehreren Antennen und Feldstärken, mithilfe eine Dropdowns wechseln können | tbd |
 | US_204 | Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antennen mehrere zugehörige Feldstärken anziegen können | tbd |
  | US_205 | Gleichzeitige Darstellung mehrerer Antennen und Felstärken | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen um sie zu vergleichen | tbd |
-| US_301 | tbd | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden | tbd |
-| US_302 | tbd | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeit zu vermeiden | tbd |
-| US_303 | tbd | Als Nutzer will ich, dass alles in der App passiert, um nur eine App bedienen zu müssen | tbd |
-| US_304 | tbd | Als Nutzer will ich die CAD Dateien übersetzen um die Antennen darstellen zu können | tbd |
-| US_401 | tbd | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne betrachten zu können | tbd |
-| US_402 | tbd | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) darstellen | tbd |
-| US_403 | tbd | Als Nutzer will ich, die Modelle separat skalieren können | tbd |
-| US_404 | tbd | Als Nutzer will ich, die Modelle synchron skalieren können | tbd |
+| US_301 | Möglichst geringe Abweichung zwischen den Darstellungen | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden | tbd |
+| US_302 | Speicherung des 3D-Modells | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeit zu vermeiden | tbd |
+| US_303 | Eine Applikation | Als Nutzer will ich, dass alles in der App passiert, um nur eine App bedienen zu müssen | tbd |
+| US_304 | Übersetzung der CAD Dateien | Als Nutzer will ich die CAD Dateien übersetzen um die Antennen darstellen zu können | tbd |
+| US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne betrachten zu können | tbd |
+| US_402 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) darstellen | tbd |
+| US_403 | Asynchrone Skalierung | Als Nutzer will ich, die Modelle separat skalieren können | tbd |
+| US_404 | Synchrone Skalierung | Als Nutzer will ich, die Modelle synchron skalieren können | tbd |
 
