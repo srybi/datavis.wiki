@@ -1,5 +1,7 @@
 # Epic
 
+_tbd: Prefix, Legende für Prefix und Syntax, Besser formulieren_
+
 | Nummer | Name | Quelle |
 | ------ | ------ | ------ |
 | 1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
