@@ -1,8 +1,6 @@
 ## Verschiedene Stimmungen zum auswählen:
  :grin:  sehr gut: :blush:  gut: :neutral_face:  neutral:  :worried: beunruhigt: :fearful: verzweifelt: 
 
-Happinesbeauftragter: Dominik Kauth
-
 KW | Tassilo | Dominik | Samuel | Stefan | Leo |
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | 13 | :blush: | :blush: | :blush: |:grin: | :grin: |
