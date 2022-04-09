@@ -44,6 +44,21 @@
 </td>
 </tr>
 <tr>
+<td>09.04.2022</td>
+<td>Teammeeting - Brainstorming UE02 10:00</td>
+<td>
+
+[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_09.04.pdf)
+</td>
+</tr>
+<tr>
+<td>11.04.2022</td>
+<td>Kundengespräch</td>
+<td>
+
+</td>
+</tr>
+<tr>
 <td>25.04.2022</td>
 <td>Ü2 Anforderungen/User Stories</td>
 <td>
