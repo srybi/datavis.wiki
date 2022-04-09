@@ -3,13 +3,13 @@
 
 
 # Epic
-> Nummern der Epics:
+> IDs der Epics:
 >
 > - Prefix 'E\_'
 > - Aufsteigend Nummeriert
 
 \_tbd: Besser formulieren, Mail \_
-| Nummer | Name | Quelle |
+| ID | Name | Quelle |
 |--------|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
 | E_2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Kunde |
@@ -18,13 +18,13 @@
 
 # User Stories
 
-> Nummern der User Stories:
+> IDs der User Stories:
 >
 > - Prefix 'US\_'
 > - Erste Ziffer entspricht Nummer des zugehörigen Epics
 > - Ziffern 2 und 3 sind aufsteigend nummeriert
 
-| Nummer | Name | Beschreibung | Komplexität |
+| ID | Name | Beschreibung | Komplexität |
 |--------|------|--------------|-------------|
 | US_101 | Freie Positionierung der Objekte im Raum | Als Nutzer will ich Objekte frei im Raum platzieren können, um verschiedene Sichtweisen auf die Objekte zu haben. | tbd |
 | US_102 | Änderung der Position von Objekten im Raum | Als Nutzer will ich die Position der Objekte im Raum ändern können, um  | tbd |
