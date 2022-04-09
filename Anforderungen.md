@@ -26,8 +26,8 @@
 | ID | Name | Beschreibung | Komplexität |
 |--------|------|--------------|-------------|
 | US_101 | Freie Positionierung der Objekte im Raum | Als Nutzer will ich Objekte frei im Raum platzieren können, um verschiedene Sichtweisen auf die Objekte zu haben. | tbd |
-| US_102 | Änderung der Position von Objekten im Raum | Als Nutzer will ich die Position der Objekte im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen | tbd |
-| US_103 | Anweisungen in der App | Als Nutzer will ich bei der Nutzung der App eine Anweisung/Hinweis von der Applikation erhalten, um zu wissen was die Applikation bedient werden muss | tbd |
+| US_102 | Änderung der Position von Objekten im Raum | Als Nutzer will ich die Position der Objekte im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen. | tbd |
+| US_103 | Anweisungen in der App | Als Nutzer will ich bei der Nutzung der App eine Anweisung/Hinweis von der Applikation erhalten, um zu wissen wie die Applikation bedient werden muss. | tbd |
 | US_104 | Metadaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | tbd |
 | US_105 | Farbliche Darstellung der Objekte | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | tbd |
 | US_106 | Form der Visualisierung der Feldstärken | Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen. | tbd |
@@ -41,7 +41,7 @@
 | US_303 | Eine Applikation | Als Nutzer will ich nur eine App bedienen müssen, um die Daten zu übersetzen und anzuzeigen. | tbd |
 | US_304 | Übersetzung der CAD Dateien | Als Nutzer will ich die CAD Dateien übersetzen, um die Antennen darstellen zu können. | tbd |
 | US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | tbd |
-| US_402 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden | tbd |
+| US_402 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | tbd |
 | US_403 | Asynchrone Skalierung | Als Nutzer will ich, die Modelle separat skalieren können, die Antenne besser sichtbar zu machen. | tbd |
 | US_404 | Synchrone Skalierung | Als Nutzer will ich, die Modelle synchron skalieren können, um den Maßstab zwischen Antenne und Feldstärke beizubehalten. | tbd |
 
