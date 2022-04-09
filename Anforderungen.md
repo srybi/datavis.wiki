@@ -26,23 +26,23 @@
 
 | Nummer | Name | Beschreibung | Komplexität |
 |--------|------|--------------|-------------|
-| US_101 | cell | Als Nutzer möchte ich Objekte frei im Raum platzieren könne, um ... | cell |
-| US_102 | cell | Als Nutzer will ich die Position der Objekte ändern können | cell |
-| US_103 | cell | Als Nutzer will ich bei der Nutzung de App eine Anweisung/Hinweis von der Applikation bekommen, um zu wissen was zu tun ist. | cell |
-| US_104 | cell | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um .. | cell |
-| US_105 | cell | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | cell |
-| US_106 | cell | Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen. | cell |
-| US_201 | cell | Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen | cell |
-| US_202 | cell | Als Kunde will ich keine Rohdaten in die App hochladen, um diese visuell darzustellen | cell |
-| US_203 | cell | Als Nutzer will ich zwischen mehreren Antennen und Feldstärken, mithilfe eine Dropdowns wechseln können | cell |
-| US_204 | cell | Als Nutzer will ich zu einer Antennen mehrere zugehörige Feldstärken anziegen können | cell |
-| US_205 | cell | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen um sie zu vergleichen | cell |
-| US_301 | cell | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden | cell |
-| US_302 | cell | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeit zu vermeiden | cell |
-| US_303 | cell | Als Nutzer will ich, dass alles in der App passiert, um nur eine App bedienen zu müssen | cell |
-| US_304 | cell | Als Nutzer will ich die CAD Dateien übersetzen um die Antennen darstellen zu können | cell |
-| US_401 | cell | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne betrachten zu können | cell |
-| US_402 | cell | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) darstellen | cell |
-| US_403 | cell | Als Nutzer will ich, die Modelle seperat skalieren können | cell |
-| US_404 | cell | Als Nutzer will ich, die Modelle synchron skalieren können | cell |
+| US_101 | tbd | Als Nutzer möchte ich Objekte frei im Raum platzieren könne, um ... | tbd |
+| US_102 | tbd | Als Nutzer will ich die Position der Objekte ändern können | tbd |
+| US_103 | tbd | Als Nutzer will ich bei der Nutzung de App eine Anweisung/Hinweis von der Applikation bekommen, um zu wissen was zu tun ist. | tbd |
+| US_104 | tbd | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um .. | tbd |
+| US_105 | tbd | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | tbd |
+| US_106 | tbd | Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen. | tbd |
+| US_201 | tbd | Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen | tbd |
+| US_202 | tbd | Als Kunde will ich keine Rohdaten in die App hochladen, um diese visuell darzustellen | tbd |
+| US_203 | tbd | Als Nutzer will ich zwischen mehreren Antennen und Feldstärken, mithilfe eine Dropdowns wechseln können | tbd |
+| US_204 | tbd | Als Nutzer will ich zu einer Antennen mehrere zugehörige Feldstärken anziegen können | tbd |
+| US_205 | tbd | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen um sie zu vergleichen | tbd |
+| US_301 | tbd | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden | tbd |
+| US_302 | tbd | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeit zu vermeiden | tbd |
+| US_303 | tbd | Als Nutzer will ich, dass alles in der App passiert, um nur eine App bedienen zu müssen | tbd |
+| US_304 | tbd | Als Nutzer will ich die CAD Dateien übersetzen um die Antennen darstellen zu können | tbd |
+| US_401 | tbd | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne betrachten zu können | tbd |
+| US_402 | tbd | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) darstellen | tbd |
+| US_403 | tbd | Als Nutzer will ich, die Modelle seperat skalieren können | tbd |
+| US_404 | tbd | Als Nutzer will ich, die Modelle synchron skalieren können | tbd |
 
