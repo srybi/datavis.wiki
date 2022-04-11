@@ -6,7 +6,7 @@
 </tr>
 <tr>
 <td>21.03.2022</td>
-<td>Erstes Team-Meating</td>
+<td>Erstes Teammeeting</td>
 <td>
 
 [Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_21.03.pdf)
