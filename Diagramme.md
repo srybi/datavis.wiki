@@ -6,4 +6,4 @@ Beide Datenformate können im [Repository/Data](https://inf-git.th-rosenheim.de/
 
 Die größte Herausforderung sehen wir in der Übersetzung der gegebenen Daten in das passende Format für die AR-Applikation.
 
-![LxNccY9](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/raw/main/Documents/Images/systemumgebung_v1.png)
+![systemumgebung_v1](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/raw/prod/Documents/Images/systemumgebung_v1.png)
