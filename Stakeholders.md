@@ -2,7 +2,7 @@
 |-------------|-------|-----------|
 | **Ericsson** Tobias Mann | Fachlicher Ansprechpartner | Hauptansprechpartner des Projekts |
 | **Ericsson** Alfred Thunig | Administratives zu der Projektdurchführung |  |
-| **Ericsson** Phillip Gentner | Hochfrequenztechnick, Mobilfunk | Detailansprechpartner für Details zur Technik |
+| **Ericsson** Phillip Gentner | Hochfrequenztechnick, Mobilfunk | Ansprechpartner für Details zur Technik bzw. Nutzen|
 | **Ericsson** IT-Abteilung |  | Wartung und Betrieb der Applikation nach Übergabe des Projekts |
 | **Ericsson** Portfoliomanager | Nutzer | Bessere Visualisierung der Kundenanforderungen |
 | **Ericsson** Simulationsingenieur | Nutzer | Förderung der internen Kommunikation und Kollaboration |
