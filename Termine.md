@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>31.03.2022</td>
-<td>Kundengespräch 17:00</td>
+<td>Kundengespräch; Besseres Verständnis über das Projekt </td>
 <td>
 
 [Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_31.03.pdf)
@@ -53,9 +53,10 @@
 </tr>
 <tr>
 <td>11.04.2022</td>
-<td>Kundengespräch</td>
+<td>Kundengespräch; Klärung der Anforderungen</td>
 <td>
 
+[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/prod/Documents/Meeting_Minutes_11.04.pdf)
 </td>
 </tr>
 <tr>
