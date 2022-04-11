@@ -1,4 +1,4 @@
-![vtd90lj](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/raw/main/Documents/Images/datavis_logo.png)Projekt im Rahmen der Veranstaltung **Software Engineering Praxis (WIF)** in Zusammenarbeit **Ericsson**.
+![vtd90lj](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/raw/prod/Documents/Images/datavis_logo.png)Projekt im Rahmen der Veranstaltung **Software Engineering Praxis (WIF)** in Zusammenarbeit **Ericsson**.
 
 ---
 
