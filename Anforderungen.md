@@ -39,3 +39,4 @@
 | US_402 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | tbd | 
 | US_403 | Asynchrone Skalierung | Als Nutzer will ich, die Modelle separat skalieren können, um die Antenne besser sichtbar zu machen. | tbd | 
 | US_404 | Synchrone Skalierung | Als Nutzer will ich, die Modelle synchron skalieren können, um den Maßstab zwischen Antenne und Feldstärke beizubehalten. | tbd |
+| US_405 | Synchrone Skalierung | Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um  | tbd |
