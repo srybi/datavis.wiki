@@ -45,6 +45,3 @@
 
 * <https://developers.google.com/ar>
 * <https://www.ericsson.com/en/antenna-system/kathrein>
-
-
-[SEP-Projektskizzen.pdf](uploads/748da2e5d16a45f5de28a1536a573eef/SEP-Projektskizzen.pdf)
