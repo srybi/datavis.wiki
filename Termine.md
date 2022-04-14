@@ -56,7 +56,7 @@
 <td>Kundengespräch; Klärung der Anforderungen</td>
 <td>
 
-[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/prod/Documents/Meeting_Minutes_11.04.pdf)
+[Protokoll](../datavis.wiki/meeting_minutes/Meeting_Minutes_11.04.pdf)
 </td>
 </tr>
 <tr>
