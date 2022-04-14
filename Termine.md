@@ -56,7 +56,7 @@
 <td>Kundengespräch; Klärung der Anforderungen</td>
 <td>
 
-[Protokoll](datavis.wiki/meeting_minutes/Meeting_Minutes_11.04.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_11.04.pdf)
 </td>
 </tr>
 <tr>
