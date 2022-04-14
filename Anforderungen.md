@@ -22,11 +22,11 @@
  
 | ID | Name | Beschreibung | Komplexität | 
 |----|------|--------------|-------------| 
-| US_101 | Freie Positionierung der Objekte im Raum | Als Nutzer will ich Objekte frei im Raum platzieren können, um verschiedene Sichtweisen auf die Objekte zu haben. | tbd | 
-| US_102 | Änderung der Position von Objekten im Raum | Als Nutzer will ich die Position der Objekte im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen. | tbd | 
+| US_101 | Freie Positionierung der Antenne im Raum | Als Nutzer will ich die Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | tbd | 
+| US_102 | Änderung der Position der Antenne im Raum | Als Nutzer will ich die Position der Antenne im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen. | tbd | 
 | US_103 | Anweisungen in der App | Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | tbd | 
 | US_104 | Metadaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | tbd | 
-| US_105 | Farbliche Darstellung der Objekte | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | tbd | 
+| US_105 | Farbliche Darstellung der Feldstärke | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | tbd | 
 | US_106 | Form der Visualisierung der Feldstärken | Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen. | tbd | 
 | US_201 | Hochladen von Rohdaten | Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | tbd | 
 | US_202 | Nutzung ohne Rohdaten | Als Kunde will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | tbd | | US_203 | Wechsel zwischen verschiedenen Antennen und Feldstärken | Als Nutzer will ich zwischen mehreren Antennen und Feldstärken wechseln können, um verschiedene Feldstärken und Antennen visuell zu vergleichen. | tbd | 
@@ -39,8 +39,7 @@
 | US_304 | Übersetzung der CAD Dateien | Als Nutzer will ich die CAD Dateien übersetzen, um die Antennen darstellen zu können. | tbd | 
 | US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | tbd | 
 | US_403 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | tbd | 
-| US_404 | Asynchrone Skalierung | Als Nutzer will ich, die Modelle separat skalieren können, um die Antenne besser sichtbar zu machen. | tbd | 
-| US_405 | Synchrone Skalierung | Als Nutzer will ich, die Modelle synchron skalieren können, um den Maßstab zwischen Antenne und Feldstärke beizubehalten. | tbd |
-| US_406 | Logarithmische und Lineare Darstellung | Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke  | tbd |
+| US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke zu jedem Zeitpunkt die gesamte zur Verfügung stehende Fläche des Bildschirms ausfüllt, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | tbd | 
+| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke  | tbd |
 | US_406 | Perfomance Indikatoren (Simulationsingenieur) | Als Simulationsingenieur will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | tbd |
-| US_406 | Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können. | tbd |
+| US_407 | Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können. | tbd |
