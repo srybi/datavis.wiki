@@ -9,7 +9,7 @@
 <td>Erstes Teammeeting</td>
 <td>
 
-[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_21.03.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_21.03.pdf)
 </td>
 </tr>
 <tr>
@@ -22,7 +22,7 @@
 <td>Erster Kundentermin (Thomas Mann) 15:00</td>
 <td>
 
-[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_25.03.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_25.03.pdf)
 </td>
 </tr>
 <tr>
@@ -30,7 +30,7 @@
 <td>Kundengespräch; Besseres Verständnis über das Projekt </td>
 <td>
 
-[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_31.03.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_04.04_KickOff.pdf)
 </td>
 </tr>
 <tr>
@@ -38,9 +38,9 @@
 <td>Ü1 Kick-Off</td>
 <td>
 
-[Präsentation](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Presentation_KickOff.pdf)
+[Präsentation](presentations/Presentation_KickOff.pdf)
 
-[Protokoll](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_04.04_KickOff.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_09.04.pdf)
 </td>
 </tr>
 <tr>
@@ -48,7 +48,7 @@
 <td>Teammeeting - Brainstorming UE02 10:00</td>
 <td>
 
-[Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/main/Documents/Meeting_Minutes_09.04.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_09.04.pdf)
 </td>
 </tr>
 <tr>
