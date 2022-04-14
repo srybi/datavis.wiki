@@ -30,7 +30,7 @@
 <td>Kundengespräch; Besseres Verständnis über das Projekt </td>
 <td>
 
-[Protokoll](meeting_minutes/Meeting_Minutes_04.04_KickOff.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_31.03.pdf)
 </td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@
 
 [Präsentation](presentations/Presentation_KickOff.pdf)
 
-[Protokoll](meeting_minutes/Meeting_Minutes_09.04.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_04.04_KickOff.pdf)
 </td>
 </tr>
 <tr>
