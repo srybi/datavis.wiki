@@ -6,6 +6,7 @@
 >
 > - Prefix 'E\_'
 > - Aufsteigend Nummeriert
+
 | ID | Name | Quelle |
 |----|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
@@ -20,6 +21,7 @@
 > - Prefix 'US\_'
 > - Erste Ziffer entspricht Nummer des zugehörigen Epics
 > - Ziffern 2 und 3 sind aufsteigend nummeriert
+
 | ID | Name | Beschreibung | Komplexität | Priorität | Akt | Quelle |
 |----|------|--------------|-------------|-----------|-----|--------|
 | US_101 | Freie Positionierung der Antenne im Raum | Als Nutzer will ich die Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | tbd |  |  |  |
