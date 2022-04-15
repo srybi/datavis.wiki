@@ -1,13 +1,14 @@
 ## Verschiedene Stimmungen zum auswählen:
- :grin:  sehr gut: :blush:  gut: :neutral_face:  neutral:  :worried: beunruhigt: :fearful: verzweifelt: 
 
-KW | Tassilo | Dominik | Samuel | Stefan | Leo |
-| ------ | ------ | ------ | ------ | ------ | ------ |
-| 13 | :blush: | :blush: | :blush: |:grin: | :grin: |
-| 14 Kick-off | :grin: | :grin: | :grin: |  :blush: | :grin: |
-| 15 |  |  |  |  |  |
+:grin: sehr gut:  gut: :neutral_face: neutral: :worried: beunruhigt: :fearful: verzweifelt:
+| KW | Tassilo | Dominik | Samuel | Stefan | Leo |
+|----|---------|---------|--------|--------|-----|
+| 13 | :blush: | :blush: | :blush: | :grin: | :grin: |
+| 14 Kick-off | :grin: | :grin: | :grin: | :blush: | :grin: |
+| 15 | :blush: |  |  |  |  |
 | 16 Ostern |  |  |  |  |  |
-| 17 UE2 Jour Fixe|  |  |  |  |  |
+| 17 UE2 Jour Fixe |  |  |  |  |  |
 | 18 |  |  |  |  |  |
 | 19 |  |  |  |  |  |
 | 20 |  |  |  |  |  |
+
