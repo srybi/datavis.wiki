@@ -5,13 +5,12 @@
 #### **Projektdokumentation**
 
 * [Rollen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Rollen)
-* Zeitplan
 * [Anforderungen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Anforderungen)
 * Datenmodell
 * [Diagramme](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Diagramme)
 * [Doku](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Projektdokumentation)
 * [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
-* Risk Management
+* [Risk Management](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Risiko-Management)
 * Genutzte Technologien
 * [Glossar](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
 
