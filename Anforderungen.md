@@ -22,11 +22,14 @@
 > - Erste Ziffer entspricht Nummer des zugehörigen Epics
 > - Ziffern 2 und 3 sind aufsteigend nummeriert
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Akt | Quelle |
+
+> Komplexität: Kleidergrößen(XS bis XXL)
+
+| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|-----|--------|
-| US_101 | Freie Positionierung der Antenne im Raum | Als Nutzer will ich die Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | tbd |  |  |  |
-| US_102 | Änderung der Position der Antenne im Raum | Als Nutzer will ich die Position der Antenne im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen. | tbd |  |  |  |
-| US_103 | Anweisungen in der App | Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | tbd |  |  |  |
+| US_101 | Freie Positionierung der Antenne im Raum | Als Nutzer will ich das Modell der Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | S |  | Kunde(Tobias Mann) | - Nutzer kann die ebene Fläche auf der das Objekt platziert wird vorher frei wählen.|
+| US_102 | Änderung der Position der Antenne im Raum | Als Nutzer will ich die Position der Antenne im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen. | tbd |  |  | - Nutzer kann die Position der Antenne ändern. <br />  |
+| US_103 | Anweisungen in der App | Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | tbd |  |  | - Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt. <br /> - Zum jedem wesentlichen Interaktionselement existiert ein Tooltip <br /> -  |
 | US_104 | Metadaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | tbd |  |  |  |
 | US_105 | Farbliche Darstellung der Feldstärke | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | tbd |  |  |  |
 | US_106 | Form der Visualisierung der Feldstärken | Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen. | tbd |  |  |  |
@@ -46,4 +49,3 @@
 | US_406 | Perfomance Indikatoren (Simulationsingenieur) | Als Simulationsingenieur will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | tbd |  |  |  |
 | US_407 | Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können. | tbd |  |  |  |
 | US_408 | Toggle der Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs an- und ausschalten können, um | tbd |  |  |  |
-
