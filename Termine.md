@@ -59,6 +59,17 @@
 [Protokoll](meeting_minutes/Meeting_Minutes_11.04.pdf)
 </td>
 </tr>
+
+</tr>
+<tr>
+<td>15.04.2022</td>
+<td>Teammeeting - UE02: Aufgabe 3, 4 6</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_15.04.pdf)
+</td>
+</tr>
+
 <tr>
 <td>25.04.2022</td>
 <td>Ü2 Anforderungen/User Stories</td>
