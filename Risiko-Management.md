@@ -55,6 +55,8 @@
 
 <span dir="">Die Höhe des Risikos berechnet sich aus _Schadenshöhe \* Eintrittswahrscheinlichkeit_, siehe Risikomatrix.</span>
 
+![Riskomatrix](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/resources/Riskomatrix.png)
+
 <span dir="">Je nach Art und Höhe des Risikos wird eine Risikomaßnahme ausgearbeitet. Diese basiert auf einer Risikobewältigungsstrategie:</span>
 
 1. **<span dir="">Akzeptieren</span>**<span dir=""> – Akzeptieren des Risikos, unter weiterlaufender Beobachtung</span>
@@ -70,13 +72,12 @@
 | Meteor | Ein Meteor schlägt ein | Wir sterben alle | Mittel | Hoch |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 
-<span dir=""></span>
 
 <span dir=""> </span>
 
-# <span dir="">Anhang </span>
+# <span dir="">Anhang</span>
 
-<span dir=""> Beispielhafte Risikofelder zur Kategorisierung:</span>
+<span dir="">Beispielhafte Risikofelder zur Kategorisierung:</span>
 
 <table>
 <tr>
@@ -221,4 +222,3 @@
 </tr>
 </table>
 
-<span dir=""> </span>
