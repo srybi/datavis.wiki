@@ -42,6 +42,7 @@
 | US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | tbd |
 | US_403 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | tbd |
 | US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke zu jedem Zeitpunkt die gesamte zur Verfügung stehende Fläche des Bildschirms ausfüllt, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | tbd |
-| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke  | tbd |
+| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | tbd |
 | US_406 | Perfomance Indikatoren (Simulationsingenieur) | Als Simulationsingenieur will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | tbd |
 | US_407 | Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können. | tbd |
+| US_408 | Toggle der Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs an- und ausschalten können, um  | tbd |
