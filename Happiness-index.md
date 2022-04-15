@@ -1,6 +1,6 @@
 ## Verschiedene Stimmungen zum auswählen:
 
-:grin: sehr gut: :blush: gut: :neutral_face: neutral: :worried: beunruhigt: :fearful: verzweifelt:
+sehr gut: :grin: gut: :blush: neutral: :neutral_face: beunruhigt: :worried: verzweifelt: :fearful: 
 | KW | Tassilo | Dominik | Samuel | Stefan | Leo |
 |----|---------|---------|--------|--------|-----|
 | 13 | :blush: | :blush: | :blush: | :grin: | :grin: |
