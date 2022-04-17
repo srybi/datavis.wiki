@@ -2,10 +2,7 @@
 
 ## Epics
 
-> IDs der Epics:
->
-> - Prefix 'E\_'
-> - Aufsteigend Nummeriert
+> IDs der Epics: Prefix 'E\_' Aufsteigend Nummeriert
 | ID | Name | Quelle |
 |----|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
@@ -55,10 +52,7 @@
 <td>
 
 </td>
-<td>
-
-\- Nutzer kann die Position der Antenne ändern. 
-</td>
+<td>- Nutzer kann die Position der Antenne ändern.</td>
 </tr>
 <tr>
 <td>US_103</td>
@@ -366,8 +360,8 @@
 </td>
 <td>
 
-* Die App bietet die Möglichkeit  das KPI-Overlay unsichtbar zu machen damit man die Feldstärke besser sehen kann
-* (optional) Die App bietet die Möglichkeit das KPI-Overlay auf die wichtigsten Daten zu verkleinern 
+* Die App bietet die Möglichkeit das KPI-Overlay unsichtbar zu machen damit man die Feldstärke besser sehen kann
+* (optional) Die App bietet die Möglichkeit das KPI-Overlay auf die wichtigsten Daten zu verkleinern
 </td>
 </tr>
 </table>
