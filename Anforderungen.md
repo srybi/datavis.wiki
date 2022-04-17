@@ -271,6 +271,7 @@
 </td>
 <td>
 
+Antennendiagramm über Toggle ein- und ausblendbar
 </td>
 </tr>
 <tr>
@@ -286,6 +287,7 @@
 </td>
 <td>
 
+Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt
 </td>
 </tr>
 <tr>
@@ -301,12 +303,13 @@
 </td>
 <td>
 
+Skalierung abhängig von Entfernung
 </td>
 </tr>
 <tr>
 <td>US_405</td>
 <td>Logarithmische und Lineare Darstellung</td>
-<td>Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können.</td>
+<td>Als Nutzer will ich zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können.</td>
 <td>tbd</td>
 <td>
 
@@ -316,6 +319,7 @@
 </td>
 <td>
 
+Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung
 </td>
 </tr>
 <tr>
