@@ -206,7 +206,7 @@
 
 </td>
 <td>
-
+- Ziel ist eine Übereinstimmung von über 90% von der App Darstellung gegenüber CST
 </td>
 </tr>
 <tr>
@@ -221,7 +221,8 @@
 
 </td>
 <td>
-
+- Möglichkeit ein 3D Modell abzuspeichern 
+- Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. 
 </td>
 </tr>
 <tr>
@@ -236,7 +237,9 @@
 
 </td>
 <td>
-
+- Interpretation und Darstellung der .ffs/.step Daten muss in der App passieren. 
+- Die App muss aus CST exportierten .ffs Datein umgehen können. (Ein 3D Modell erstellen können)
+- Die App muss mit aus Creao exportierten .step Datein umgehen können. (Ein 3D Modell erstellen können)
 </td>
 </tr>
 <tr>
@@ -251,7 +254,8 @@
 
 </td>
 <td>
-
+- CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. 
+- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können.
 </td>
 </tr>
 <tr>
