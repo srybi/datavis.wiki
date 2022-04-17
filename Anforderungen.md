@@ -6,7 +6,6 @@
 >
 > - Prefix 'E\_'
 > - Aufsteigend Nummeriert
-
 | ID | Name | Quelle |
 |----|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
@@ -22,30 +21,354 @@
 > - Erste Ziffer entspricht Nummer des zugehörigen Epics
 > - Ziffern 2 und 3 sind aufsteigend nummeriert
 
-
 > Komplexität: Kleidergrößen(XS bis XXL)
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|-----|--------|
-| US_101 | Freie Positionierung der Antenne im Raum | Als Nutzer will ich das Modell der Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | S |  | Kunde(Tobias Mann) | - Nutzer kann die ebene Fläche auf der das Objekt platziert wird vorher frei wählen.|
-| US_102 | Änderung der Position der Antenne im Raum | Als Nutzer will ich die Position der Antenne im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen. | tbd |  |  | - Nutzer kann die Position der Antenne ändern. <br />  |
-| US_103 | Anweisungen in der App | Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | tbd |  |  | - Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt. <br /> - Zum jedem wesentlichen Interaktionselement existiert ein Tooltip <br /> -  |
-| US_104 | Metadaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | tbd |  |  |  |
-| US_105 | Farbliche Darstellung der Feldstärke | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | tbd |  |  |  |
-| US_106 | Form der Visualisierung der Feldstärken | Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen. | tbd |  |  |  |
-| US_201 | Hochladen von Rohdaten | Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | tbd |  |  |  |
-| US_202 | Nutzung ohne Rohdaten | Als Kunde will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | tbd |  |  | - Die App bietet eine vordefinierte Auswahl an Antennen <br> - Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
-| US_203 | Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | tbd |  |  | <mark> ? Frequenz ? Log vs Linear ? IDK !? </mark> |
-| US_204 | Einstellung von Paramtern | Als Nutzer will ich die Paramter, der angezeigten Feldstärke mithilfe eines Sliders in Echtzeit anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | tbd |  |  | - Die Paramater erscheinen ersten wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App sind eine begrenzte Auswahl an Paramater zur Verfügung, die durch eine Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern  |
-| US_205 | Gleichzeitige Darstellung mehrerer Antennen und Felstärken | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen, um sie vergleichen zu können. | tbd |  |  | - Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br> - Es darf die gleiche Antenne mehrmals platziert werden <br> - Die platzierten Antennen dürfen sich nicht in ihrere Position überschneiden <br> - Die Feldstärke der Antennen dürfen sich überschneiden <br> - Eine Überschneidung der Feldstärken wird dem Nutzer visuell dargestellt  |
-| US_301 | Möglichst geringe Abweichung zwischen den Darstellungen | Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden. | tbd |  |  |  |
-| US_302 | Speicherung des 3D-Modells | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | tbd |  |  |  |
-| US_303 | Eine Applikation | Als Nutzer will ich nur eine App bedienen müssen, um die Daten zu übersetzen und anzuzeigen. | tbd |  |  |  |
-| US_304 | Übersetzung der CAD Dateien | Als Nutzer will ich die CAD Dateien übersetzen, um die Antennen darstellen zu können. | tbd |  |  |  |
-| US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | tbd |  |  |  |
-| US_403 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | tbd |  |  |  |
-| US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke zu jedem Zeitpunkt die gesamte zur Verfügung stehende Fläche des Bildschirms ausfüllt, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | tbd |  |  |  |
-| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | tbd |  |  |  |
-| US_406 | Perfomance Indikatoren (Simulationsingenieur) | Als Simulationsingenieur will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | tbd |  |  |  |
-| US_407 | Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können. | tbd |  |  |  |
-| US_408 | Toggle der Perfomance Indikatoren (Kunde) | Als Kunde will ich die KPIs an- und ausschalten können, um | tbd |  |  |  |
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Beschreibung</th>
+<th>Komplexität</th>
+<th>Priorität</th>
+<th>Quelle</th>
+<th>Akzeptanzkriterien</th>
+</tr>
+<tr>
+<td>US_101</td>
+<td>Freie Positionierung der Antenne im Raum</td>
+<td>Als Nutzer will ich das Modell der Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben.</td>
+<td>S</td>
+<td>
+
+</td>
+<td>Kunde(Tobias Mann)</td>
+<td>- Nutzer kann die ebene Fläche auf der das Objekt platziert wird vorher frei wählen.</td>
+</tr>
+<tr>
+<td>US_102</td>
+<td>Änderung der Position der Antenne im Raum</td>
+<td>Als Nutzer will ich die Position der Antenne im Raum ändern können, um verschiedene Sichtweisen direkt zu vergleichen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+\- Nutzer kann die Position der Antenne ändern. 
+</td>
+</tr>
+<tr>
+<td>US_103</td>
+<td>Anweisungen in der App</td>
+<td>Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+\- Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt. <br>- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip <br>-
+</td>
+</tr>
+<tr>
+<td>US_104</td>
+<td>Metadaten von Antenne und Feldstärke</td>
+<td>Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_105</td>
+<td>Farbliche Darstellung der Feldstärke</td>
+<td>Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_106</td>
+<td>Form der Visualisierung der Feldstärken</td>
+<td>Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_201</td>
+<td>Hochladen von Rohdaten</td>
+<td>Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_202</td>
+<td>Nutzung ohne Rohdaten</td>
+<td>Als Kunde will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+\- Die App bietet eine vordefinierte Auswahl an Antennen <br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten
+</td>
+</tr>
+<tr>
+<td>US_203</td>
+<td>Mehrere Feldstärken pro Antenne</td>
+<td>Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+<mark>? Frequenz ? Log vs Linear ? IDK !?</mark>
+</td>
+</tr>
+<tr>
+<td>US_204</td>
+<td>Einstellung von Paramtern</td>
+<td>Als Nutzer will ich die Paramter, der angezeigten Feldstärke mithilfe eines Sliders in Echtzeit anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+\- Die Paramater erscheinen ersten wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br>- In der App sind eine begrenzte Auswahl an Paramater zur Verfügung, die durch eine Interaktion angepasst werden können <br>- Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern
+</td>
+</tr>
+<tr>
+<td>US_205</td>
+<td>Gleichzeitige Darstellung mehrerer Antennen und Felstärken</td>
+<td>Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen, um sie vergleichen zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+\- Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br>- Es darf die gleiche Antenne mehrmals platziert werden <br>- Die platzierten Antennen dürfen sich nicht in ihrere Position überschneiden <br>- Die Feldstärke der Antennen dürfen sich überschneiden <br>- Eine Überschneidung der Feldstärken wird dem Nutzer visuell dargestellt
+</td>
+</tr>
+<tr>
+<td>US_301</td>
+<td>Möglichst geringe Abweichung zwischen den Darstellungen</td>
+<td>Als Simulationsingenieur will eine annähernde Übereinstimmung der AR-Darstellung, sowie der CST-Darstellung, um Unstimmigkeiten zu vermeiden.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_302</td>
+<td>Speicherung des 3D-Modells</td>
+<td>Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_303</td>
+<td>Eine Applikation</td>
+<td>Als Nutzer will ich nur eine App bedienen müssen, um die Daten zu übersetzen und anzuzeigen.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_304</td>
+<td>Übersetzung der CAD Dateien</td>
+<td>Als Nutzer will ich die CAD Dateien übersetzen, um die Antennen darstellen zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_401</td>
+<td>Deaktivierbarkeit der Feldstärke</td>
+<td>Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_403</td>
+<td>Kombinierte Darstellung von Antenne und Feldstärke</td>
+<td>Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_404</td>
+<td>Skalierung der Feldstärke</td>
+<td>Als Nutzer will ich, dass die Darstellung der Feldstärke zu jedem Zeitpunkt die gesamte zur Verfügung stehende Fläche des Bildschirms ausfüllt, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_405</td>
+<td>Logarithmische und Lineare Darstellung</td>
+<td>Als Nutzer will ich, zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>US_406</td>
+<td>Perfomance Indikatoren (Simulationsingenieur)</td>
+<td>Als Simulationsingenieur will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+* Die App kann KPIs der gerade angezeigten Feldstärke anzeigen
+</td>
+</tr>
+<tr>
+<td>US_407</td>
+<td>Perfomance Indikatoren (Kunde)</td>
+<td>Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+* Die App kann KPIs der gerade angezeigten Feldstärke anzeigen
+* Die Feldstärken werden ihrem Gain entsprechend nach eingefärbt
+</td>
+</tr>
+<tr>
+<td>US_408</td>
+<td>Toggle der Perfomance Indikatoren (Kunde)</td>
+<td>Als Kunde will ich die KPIs an- und ausschalten können, um</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+* Die App bietet die Möglichkeit  das KPI-Overlay unsichtbar zu machen damit man die Feldstärke besser sehen kann
+* (optional) Die App bietet die Möglichkeit das KPI-Overlay auf die wichtigsten Daten zu verkleinern 
+</td>
+</tr>
+</table>
+
