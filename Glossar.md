@@ -28,6 +28,15 @@
 [Wikipedia](https://de.wikipedia.org/wiki/Wavefront_OBJ)
 </td>
 </tr>
+
+<tr>
+<td>.glb</td>
+<td>HIER BESCHREIBUNG</td>
+<td>
+
+[HIER LINK](https://de.wikipedia.org/wiki/Wavefront_OBJ)
+</td>
+</tr>
 <tr>
 <td>Beam</td>
 <td>Haupt-Strahlungsrichtung für die Antenna. Umgangssprachlich auch die Hauptkeule einer Antenne</td>
@@ -121,5 +130,18 @@ Unterscheidung zwischen Hauptkeule, Nebenkeulen und anderen.
 [Wikipedia](https://de.wikipedia.org/wiki/Yagi-Uda-Antenne)
 </td>
 </tr>
+
+<tr>
+<td>Vektorpfeile</td>
+<td>
+
+HIER BESCHREIBUNG
+</td>
+<td>
+
+[HIER LINK](https://de.wikipedia.org/wiki/Yagi-Uda-Antenne)
+</td>
+</tr>
+
 </table>
 

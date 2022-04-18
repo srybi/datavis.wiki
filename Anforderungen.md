@@ -75,7 +75,7 @@
 </tr>
 <tr>
 <td>US_104</td>
-<td>Metadaten von Antenne und Feldstärke</td>
+<td>Basisdaten von Antenne und Feldstärke</td>
 <td>Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten.</td>
 <td>tbd</td>
 <td>
@@ -86,7 +86,7 @@
 </td>
 <td>
 
-\- Es ist ein Info Icon vorhanden. <br>- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br>- Die angezeigten Daten nehmen maximal 20% des Bildschirms ein. <br>- Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt.
+\- Es ist ein Info Icon vorhanden. <br>- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br>- Duale Darstellung von Feldstärke und Metadaten <br>- Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt.
 </td>
 </tr>
 <tr>
@@ -102,13 +102,13 @@
 </td>
 <td>
 
-\- Die Darstellung der Feldstärke ist farblich <br>- Die Farbe ändert sich mit der Abnahme der Feldstärke <br>- Der Nutzer kann optional auf einen Modus für starken Kontrast umschalten
+\- Die Darstellung der Feldstärke ist farblich <br>- Die Farbe ändert sich mit der Abnahme der Feldstärke <br>- (Optional) Der Nutzer kann auf einen Modus für starken Kontrast umschalten
 </td>
 </tr>
 <tr>
 <td>US_106</td>
 <td>Form der Visualisierung der Feldstärken</td>
-<td>Als Nutzer will ich die Signalstärke im Raum als Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen.</td>
+<td>Als Nutzer will ich die Signalstärke im Raum als (Koordinaten-)Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen.</td>
 <td>tbd</td>
 <td>
 
@@ -118,8 +118,9 @@
 </td>
 <td>
 - Der Nutzer kann wechseln zwischen der Darstellung als Schleier oder Punkt <br />
-- Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen <br/>
-- 
+- (Optional) Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen 
+<br>
+- Die Punkte werden als Vektorpfeile dargestellt
 </td>
 </tr>
 <tr>
@@ -151,7 +152,7 @@
 </td>
 <td>
 
-\- Die App bietet eine vordefinierte Auswahl an Antennen <br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten
+\- Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken <br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten
 </td>
 </tr>
 <tr>
@@ -166,14 +167,14 @@
 
 </td>
 <td>
-
-<mark>? Frequenz ? Log vs Linear ? IDK !?</mark>
+- Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>
+- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider)
 </td>
 </tr>
 <tr>
 <td>US_204</td>
 <td>Einstellung von Paramtern</td>
-<td>Als Nutzer will ich die Paramter, der angezeigten Feldstärke mithilfe eines Sliders in Echtzeit anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen.</td>
+<td>Als Nutzer will ich die Paramter, der angezeigten Feldstärke, anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen.</td>
 <td>tbd</td>
 <td>
 
@@ -199,7 +200,7 @@
 </td>
 <td>
 
-\- Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br>- Es darf die gleiche Antenne mehrmals platziert werden <br>- Die platzierten Antennen dürfen sich nicht in ihrere Position überschneiden <br>- Die Feldstärke der Antennen dürfen sich überschneiden <br>- Eine Überschneidung der Feldstärken wird dem Nutzer visuell dargestellt
+\- Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br>- Es darf die gleiche Antenne mehrmals platziert werden <br>- Die Feldstärke und die Antenne dürfen sich überschneiden
 </td>
 </tr>
 <tr>
@@ -213,7 +214,7 @@
 <td>
 
 </td>
-<td>- Ziel ist eine Übereinstimmung von über 90% von der App Darstellung gegenüber CST</td>
+<td>- Zwischen der CST-Darstellung und der Darstellung in der App ist keine starke Abweichung zu erkennen</td>
 </tr>
 <tr>
 <td>US_302</td>
@@ -239,12 +240,12 @@
 <td>
 
 </td>
-<td>- Interpretation und Darstellung der .ffs/.step Daten muss in der App passieren. - Die App muss aus CST exportierten .ffs Datein umgehen können. (Ein 3D Modell erstellen können) - Die App muss mit aus Creao exportierten .step Datein umgehen können. (Ein 3D Modell erstellen können)</td>
+<td>- Interpretation und Darstellung der .ffs/.step Daten muss in der App passieren. <br> - Die App muss aus CST exportierten .ffs Datein umgehen können. (Ein 3D Modell erstellen können) <br>- Die App muss mit aus Creo exportierten .step Datein umgehen können. (Ein 3D Modell erstellen können)</td>
 </tr>
 <tr>
 <td>US_304</td>
 <td>Übersetzung der CAD Dateien</td>
-<td>Als Nutzer will ich die CAD Dateien übersetzen, um die Antennen darstellen zu können.</td>
+<td>Als Nutzer will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können.</td>
 <td>tbd</td>
 <td>
 
@@ -253,6 +254,19 @@
 
 </td>
 <td>- CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. - Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können.</td>
+</tr>
+<tr>
+<td>US_305</td>
+<td>Übersetzung der .ffs Dateien</td>
+<td>Als Nutzer will ich, dass die .ffs Dateien übersetzt werden, um die Feldstärken darstellen zu können.</td>
+<td>tbd</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>- .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können.</td>
 </tr>
 <tr>
 <td>US_401</td>
@@ -265,7 +279,7 @@
 <td>
 
 </td>
-<td>Antennendiagramm über Toggle ein- und ausblendbar</td>
+<td>- Feldstärken über Toggle ein- und ausblendbar</td>
 </tr>
 <tr>
 <td>US_403</td>
@@ -278,12 +292,12 @@
 <td>
 
 </td>
-<td>Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt</td>
+<td>- Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt <br> - Die Antenne dient als Ankerpunkt für die Feldstärke</td>
 </tr>
 <tr>
 <td>US_404</td>
 <td>Skalierung der Feldstärke</td>
-<td>Als Nutzer will ich, dass die Darstellung der Feldstärke zu jedem Zeitpunkt die gesamte zur Verfügung stehende Fläche des Bildschirms ausfüllt, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben.</td>
+<td>Als Nutzer will ich, dass die Darstellung der Feldstärke angemessen groß (im Vergleich zur Realgröße) ist, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben.</td>
 <td>tbd</td>
 <td>
 
@@ -291,7 +305,7 @@
 <td>
 
 </td>
-<td>Skalierung abhängig von Entfernung</td>
+<td>- (Optional) Beim initialen Laden deckt die angezeigt Feldstärke den gesamten Bildschrim ab <br> - Entfernt/Nähert sich der Nutzter von der dargestellten Antenne, wird die dargestellte Feldstärke kleiner/größer. </td>
 </tr>
 <tr>
 <td>US_405</td>
@@ -308,7 +322,7 @@
 </tr>
 <tr>
 <td>US_406</td>
-<td>Perfomance Indikatoren (Simulationsingenieur)</td>
+<td>Perfomance Indikatoren</td>
 <td>Als Simulationsingenieur will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können.</td>
 <td>tbd</td>
 <td>
@@ -318,43 +332,12 @@
 
 </td>
 <td>
-
-* Die App kann KPIs der gerade angezeigten Feldstärke anzeigen
+- Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br>
+- Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz)
+<br>
+- Die KPIs werden je nach Qualität eingefärbt
+<br>
+- Die KPIs können ein- und ausgeblendet werden 
 </td>
-</tr>
-<tr>
-<td>US_407</td>
-<td>Perfomance Indikatoren (Kunde)</td>
-<td>Als Kunde will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain vereinfacht dargestellt sehen(Ampelfarben) um die Effektivität der Antenne und deren Feldstärke als Laie beurteilen zu können.</td>
-<td>tbd</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-* Die App kann KPIs der gerade angezeigten Feldstärke anzeigen
-* Die Feldstärken werden ihrem Gain entsprechend nach eingefärbt
-</td>
-</tr>
-<tr>
-<td>US_408</td>
-<td>Toggle der Perfomance Indikatoren (Kunde)</td>
-<td>Als Kunde will ich die KPIs an- und ausschalten können, um</td>
-<td>tbd</td>
-<td>
-
-</td>
-<td>
-
-</td>
-<td>
-
-* Die App bietet die Möglichkeit das KPI-Overlay unsichtbar zu machen damit man die Feldstärke besser sehen kann
-* (optional) Die App bietet die Möglichkeit das KPI-Overlay auf die wichtigsten Daten zu verkleinern
-</td>
-</tr>
 </table>
 
