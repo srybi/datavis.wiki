@@ -5,52 +5,11 @@
 <th>Weblink</th>
 </tr>
 <tr>
-<td>.ffs</td>
-<td>Dateiformat Far Field Source</td>
-<td>
-
-[Formatbeschreibug](https://space.mit.edu/RADIO/CST_online/mergedProjects/3D/special_overview/special_overview_farfieldsource_file.htm)
-</td>
-</tr>
-<tr>
-<td>.step</td>
-<td>auch: .stp - Dateiformat technischer CAD Dateien</td>
-<td>
-
-[ISO 10303-21](https://en.wikipedia.org/wiki/ISO_10303-21)
-</td>
-</tr>
-<tr>
-<td>.obj</td>
-<td>Verbreitetes Datenformat zur Speicherung von 3D Geometrie. Lesbar in sceneform, AR Core, Unity</td>
-<td>
-
-[Wikipedia](https://de.wikipedia.org/wiki/Wavefront_OBJ)
-</td>
-</tr>
-
-<tr>
-<td>.glb</td>
-<td>HIER BESCHREIBUNG</td>
-<td>
-
-[HIER LINK](https://de.wikipedia.org/wiki/Wavefront_OBJ)
-</td>
-</tr>
-<tr>
 <td>Beam</td>
 <td>Haupt-Strahlungsrichtung für die Antenna. Umgangssprachlich auch die Hauptkeule einer Antenne</td>
 <td>
 
 [Weiterführender Artikel](https://verkotan.com/2021/beamforming-antennas-how-they-work-and-are-tested/)
-</td>
-</tr>
-<tr>
-<td>CST</td>
-<td>CST Studio Suite - Zur Entwicklung, Analyse und Optimierung elektromagnetischer (EM) Komponenten und Systeme.</td>
-<td>
-
-[CST-Link](https://www.3ds.com/de/produkte-und-services/simulia/produkte/cst-studio-suite/)
 </td>
 </tr>
 <tr>
@@ -62,23 +21,20 @@
 </td>
 </tr>
 <tr>
+<td>CST</td>
+<td>CST Studio Suite - Zur Entwicklung, Analyse und Optimierung elektromagnetischer (EM) Komponenten und Systeme.</td>
+<td>
+
+[CST-Link](https://www.3ds.com/de/produkte-und-services/simulia/produkte/cst-studio-suite/)
+</td>
+</tr>
+<tr>
 <td>Downtilt</td>
 <td>
 
 A<span dir="">bwärtsneigung der Strahlrichtung einer Mobilfunkantenne</span>.
 
 Mechanisch, aber auch elektrisch durch <span dir="">Änderung der elektrischen Eigenschaften</span> möglich
-</td>
-<td>
-
-</td>
-</tr>
-<tr>
-<td>
-
-</td>
-<td>
-
 </td>
 <td>
 
@@ -95,6 +51,14 @@ Im Gegensatz zum _Nahfeld_, welches die unmittelbare Nähe der Antenne beschreib
 </td>
 </tr>
 <tr>
+<td>.ffs</td>
+<td>Dateiformat Far Field Source</td>
+<td>
+
+[Formatbeschreibug](https://space.mit.edu/RADIO/CST_online/mergedProjects/3D/special_overview/special_overview_farfieldsource_file.htm)
+</td>
+</tr>
+<tr>
 <td>Gain</td>
 <td>
 
@@ -104,6 +68,24 @@ Angegeben in Dezibel dB
 </td>
 <td>
 
+</td>
+</tr>
+<tr>
+<td>.glb</td>
+<td>
+Binäres glTF für schnellere Ladezeiten
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>.gltf</td>
+<td>
+"Graphics Language Transmission Format" <br/> Lizenzfreie Spezifikation für die effiziente Übertragung und das Laden von 3D-Szenen und -Modellen durch Engines und Anwendungen
+</td>
+<td>
+[glTF-Link](https://www.khronos.org/gltf/)
 </td>
 </tr>
 <tr>
@@ -120,14 +102,19 @@ Unterscheidung zwischen Hauptkeule, Nebenkeulen und anderen.
 </td>
 </tr>
 <tr>
-<td>Yagi</td>
+<td>.obj</td>
+<td>Verbreitetes Datenformat zur Speicherung von 3D Geometrie. Lesbar in sceneform, AR Core, Unity</td>
 <td>
 
-<span dir="">Eine </span>**Yagi-Uda-Antenne**<span dir=""> (häufige Bezeichnung auch </span>**Yagi-Antenne**<span dir="">) ist eine Richtantenne für den terrestrischen Fernsehempfang.</span>
+[Wikipedia](https://de.wikipedia.org/wiki/Wavefront_OBJ)
 </td>
+</tr>
+<tr>
+<td>.step</td>
+<td>auch: .stp - Dateiformat technischer CAD Dateien</td>
 <td>
 
-[Wikipedia](https://de.wikipedia.org/wiki/Yagi-Uda-Antenne)
+[ISO 10303-21](https://en.wikipedia.org/wiki/ISO_10303-21)
 </td>
 </tr>
 
@@ -140,6 +127,17 @@ HIER BESCHREIBUNG
 <td>
 
 [HIER LINK](https://de.wikipedia.org/wiki/Yagi-Uda-Antenne)
+</td>
+</tr>
+<tr>
+<td>Yagi</td>
+<td>
+
+<span dir="">Eine </span>**Yagi-Uda-Antenne**<span dir=""> (häufige Bezeichnung auch </span>**Yagi-Antenne**<span dir="">) ist eine Richtantenne für den terrestrischen Fernsehempfang.</span>
+</td>
+<td>
+
+[Wikipedia](https://de.wikipedia.org/wiki/Yagi-Uda-Antenne)
 </td>
 </tr>
 
