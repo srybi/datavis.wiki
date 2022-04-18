@@ -3,7 +3,6 @@
 ## Epics
 
 > IDs der Epics: Prefix 'E\_' Aufsteigend Nummeriert
-
 | ID | Name | Quelle |
 |----|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
@@ -83,10 +82,8 @@
 
 </td>
 <td>
-- Es ist ein Info Icon vorhanden. <br />
-- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br />
-- Die angezeigten Daten nehmen maximal 20% des Bildschirms ein. <br />
-- Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt.
+
+\- Es ist ein Info Icon vorhanden. <br>- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br>- Die angezeigten Daten nehmen maximal 20% des Bildschirms ein. <br>- Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt.
 </td>
 </tr>
 <tr>
@@ -101,9 +98,8 @@
 
 </td>
 <td>
-- Die Darstellung der Feldstärke ist farblich <br />
-- Die Farbe ändert sich mit der Abnahme der Feldstärke <br />
-- Der Nutzer kann optional auf einen Modus für starken Kontrast umschalten
+
+\- Die Darstellung der Feldstärke ist farblich <br>- Die Farbe ändert sich mit der Abnahme der Feldstärke <br>- Der Nutzer kann optional auf einen Modus für starken Kontrast umschalten
 </td>
 </tr>
 <tr>
@@ -118,7 +114,9 @@
 
 </td>
 <td>
-
+- Der Nutzer kann wechseln zwischen der Darstellung als Schleier oder Punkt <br />
+- Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen <br/>
+- 
 </td>
 </tr>
 <tr>
@@ -133,10 +131,8 @@
 
 </td>
 <td>
-- Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br />
-- Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br />
-- Der Nutzer kann mehrere Dateien auf einmal auswählen <br />
-- Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können
+
+\- Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br>- Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br>- Der Nutzer kann mehrere Dateien auf einmal auswählen <br>- Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können
 </td>
 </tr>
 <tr>
@@ -214,9 +210,7 @@
 <td>
 
 </td>
-<td>
-- Ziel ist eine Übereinstimmung von über 90% von der App Darstellung gegenüber CST
-</td>
+<td>- Ziel ist eine Übereinstimmung von über 90% von der App Darstellung gegenüber CST</td>
 </tr>
 <tr>
 <td>US_302</td>
@@ -229,10 +223,7 @@
 <td>
 
 </td>
-<td>
-- Möglichkeit ein 3D Modell abzuspeichern 
-- Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. 
-</td>
+<td>- Möglichkeit ein 3D Modell abzuspeichern - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen.</td>
 </tr>
 <tr>
 <td>US_303</td>
@@ -245,11 +236,7 @@
 <td>
 
 </td>
-<td>
-- Interpretation und Darstellung der .ffs/.step Daten muss in der App passieren. 
-- Die App muss aus CST exportierten .ffs Datein umgehen können. (Ein 3D Modell erstellen können)
-- Die App muss mit aus Creao exportierten .step Datein umgehen können. (Ein 3D Modell erstellen können)
-</td>
+<td>- Interpretation und Darstellung der .ffs/.step Daten muss in der App passieren. - Die App muss aus CST exportierten .ffs Datein umgehen können. (Ein 3D Modell erstellen können) - Die App muss mit aus Creao exportierten .step Datein umgehen können. (Ein 3D Modell erstellen können)</td>
 </tr>
 <tr>
 <td>US_304</td>
@@ -262,10 +249,7 @@
 <td>
 
 </td>
-<td>
-- CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. 
-- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können.
-</td>
+<td>- CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. - Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können.</td>
 </tr>
 <tr>
 <td>US_401</td>
@@ -278,10 +262,7 @@
 <td>
 
 </td>
-<td>
-
-Antennendiagramm über Toggle ein- und ausblendbar
-</td>
+<td>Antennendiagramm über Toggle ein- und ausblendbar</td>
 </tr>
 <tr>
 <td>US_403</td>
@@ -294,10 +275,7 @@ Antennendiagramm über Toggle ein- und ausblendbar
 <td>
 
 </td>
-<td>
-
-Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt
-</td>
+<td>Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt</td>
 </tr>
 <tr>
 <td>US_404</td>
@@ -310,10 +288,7 @@ Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt
 <td>
 
 </td>
-<td>
-
-Skalierung abhängig von Entfernung
-</td>
+<td>Skalierung abhängig von Entfernung</td>
 </tr>
 <tr>
 <td>US_405</td>
@@ -326,10 +301,7 @@ Skalierung abhängig von Entfernung
 <td>
 
 </td>
-<td>
-
-Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung
-</td>
+<td>Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung</td>
 </tr>
 <tr>
 <td>US_406</td>
