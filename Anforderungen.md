@@ -83,9 +83,9 @@
 
 </td>
 <td>
-- Es ist ein Info Icon vorhanden.
-- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt
-- Die angezeigten Daten nehmen maximal 20% des Bildschirms ein.
+- Es ist ein Info Icon vorhanden. <br />
+- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br />
+- Die angezeigten Daten nehmen maximal 20% des Bildschirms ein. <br />
 - Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt.
 </td>
 </tr>
@@ -101,7 +101,9 @@
 
 </td>
 <td>
-
+- Die Darstellung der Feldstärke ist farblich <br />
+- Die Farbe ändert sich mit der Abnahme der Feldstärke <br />
+- Der Nutzer kann optional auf einen Modus für starken Kontrast umschalten
 </td>
 </tr>
 <tr>
@@ -131,7 +133,10 @@
 
 </td>
 <td>
-
+- Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br />
+- Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br />
+- Der Nutzer kann mehrere Dateien auf einmal auswählen <br />
+- Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können
 </td>
 </tr>
 <tr>
