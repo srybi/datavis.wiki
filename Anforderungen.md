@@ -3,6 +3,7 @@
 ## Epics
 
 > IDs der Epics: Prefix 'E\_' Aufsteigend Nummeriert
+
 | ID | Name | Quelle |
 |----|------|--------|
 | E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
@@ -82,7 +83,10 @@
 
 </td>
 <td>
-
+- Es ist ein Info Icon vorhanden.
+- Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt
+- Die angezeigten Daten nehmen maximal 20% des Bildschirms ein.
+- Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt.
 </td>
 </tr>
 <tr>
