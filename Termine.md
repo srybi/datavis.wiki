@@ -71,6 +71,15 @@
 </tr>
 
 <tr>
+<td>20.04.2022</td>
+<td>Teammeeting - Android Studio Projekt</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_20.04.pdf)
+</td>
+</tr>
+
+<tr>
 <td>25.04.2022</td>
 <td>Ü2 Anforderungen/User Stories</td>
 <td>
