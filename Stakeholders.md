@@ -19,7 +19,6 @@
 - Biographie:
   - Technisches Studium/Ausbildung
   - 5 Jahre Erfahrung im RF-Engineering
-  - Softskills: Kundenkommunikation, Präsentation
   - Kundenorientierter Produktmanager bei Ericsson
   - Versiert im Umgang mit Smartphones
   - Weiß was im Bereich Simulationstechnik im Einsatz ist. Ist aber kein Experte.
@@ -27,13 +26,14 @@
 - Demographie:
   - Alter: 35 - 40
   - Persönlichkeit:
-    - Legt viel Wert auf sein Äußerliches
-    - TODO: finish
+    - Extrovertiert
+    - Legt viel Wert auf sein Äußeres
+    - Softskills: Kundenkommunikation, Präsentation
 
 ### Eigentliche Ziele
 
 - Bessere Überzeugung der Kunden mithilfe der AR Applikation
-- Ablöse der 2D-Diagramme, durch eine bessere Visualisierung
+- Ablöse der 2D-Diagramme durch eine bessere Visualisierung
 - Nutzung der spielerischen und interaktiven Methodik der AR
   
 ### Behaviours
@@ -43,7 +43,7 @@
   - Wenig Zeit um die Aufmerksamkeit der Kunden zu gewinnen
 - Eigenschaften:
   - Ist effizienzgetrieben beim präsentieren der Produkte
-  - Interessiert an neuen Technologien, die ihm das präsentieren erleichtern
+  - Interessiert an neuen Technologien, die ihm das Präsentieren erleichtern
 
 ### Bedürfnisse
 
@@ -54,4 +54,4 @@
 ### Aktuelle Frustrationen
 
 - Produktkataloge sind in 2D
-- Produktpräsentationen sind aktuell entweder trocken oder sehr aufwendig (Präsentation der 2D Diagramme VS  Präsentation eines Videos)
+- Produktpräsentationen sind aktuell entweder trocken oder sehr aufwendig (Präsentation der 2D Diagramme VS  Präsentation eines Videos) 
