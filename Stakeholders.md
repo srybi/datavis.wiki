@@ -14,6 +14,8 @@
 
 ## Persona
 
+<img src="resources/persona.jpg" width="300"/>
+
 ### Wer?
 
 - Biographie:
