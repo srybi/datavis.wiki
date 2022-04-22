@@ -6,13 +6,13 @@ PL: <span dir="">Einladung wird spätestens 3 Tage vor dem Meeting gesendet.</sp
 
 Protokoll spätestens 3 Tage nach Meeting kurze Benachrichtigung per E-Mail an Kunde, Team, Coach,
 
-#### 0202 - Protokoll
+#### 0102 - Protokoll
 
 <span dir="">Protokoll wird erstellt</span> zu offiziellen Meetings mit:
 
 Zeit, Anwesende, Protokollführer, Grober Inhalt des Meetings, Beschlüsse, Feststellungen & Action Items
 
-* Review + Freigabe durch QB 
+* Review + Freigabe durch QB
 * Ablage und Verlinkung in der Wiki
 
 ## **<span dir="">02 Repository</span>**
@@ -33,10 +33,16 @@ Zeit, Anwesende, Protokollführer, Grober Inhalt des Meetings, Beschlüsse, Fest
 
 `git checkout dev`<span dir=""> </span>`git branch feature/new-cool-stuff`<span dir=""> </span>`git checkout feature/new-cool-stuff`
 
-## 03 Tickets
+## 03 Issues
 
 ## 04 Wiki
 
 #### <span dir="">0401 Dokumenten Management</span>
 
-<span dir="">Alle Docs werden in unserem Wiki Repo abgelegt. </span>
+<span dir="">Alle </span>Dokumente werden in der gitlab Wiki abgelegt.
+
+Die Dokumente werden sichtbar verlinkt, damit man schnell und einfach auf sie zugreifen kann
+
+## 05 Teamwork
+
+Pünktlichkeit, Respekt, etc.
