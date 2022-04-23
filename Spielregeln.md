@@ -1,37 +1,60 @@
-## 01 Meetings
+## 1.0 Meetings
 
-#### 0101 - Jour Fixe
+#### 1.1 Jour Fixe
 
 PL: <span dir="">Einladung wird spätestens 3 Tage vor dem Meeting gesendet.</span> Formal, mit Agenda. An: Kunde, Coach, Team.
 
 Protokoll spätestens 3 Tage nach Meeting kurze Benachrichtigung per E-Mail an Kunde, Team, Coach,
 
-#### 0102 - Protokoll
+#### 1.2 Protokoll
 
-<span dir="">Protokoll wird erstellt</span> zu offiziellen Meetings mit:
+Es muss bei jedem stattfinden Meeting Protokoll geführt werden. Das Team wechselt sich intern mit der Protokollführung ab. Das [Template](meeting_minutes\Template_Minutes.docx) ist im Wiki Repository abgelegt. Das Protokoll muss folgende Punkte beinhalten:
 
-Zeit, Anwesende, Protokollführer, Grober Inhalt des Meetings, Beschlüsse, Feststellungen & Action Items
+* Zeit
+* Anwesende 
+* Protokollführer
+* Grober Inhalt des Meetings
+* Beschlüsse, Feststellungen & Action Items
 
-* Review + Freigabe durch QB
-* Ablage und Verlinkung in der Wiki
+Nach Fertigstellung des Protokolls muss dieses...
+* Vom QB freigegeben werden
+* Im Wiki Repository abgelegt und in der [Terminübersicht](Termine.md) verlinkt werden
 
-## **<span dir="">02 Repository</span>**
+## 2.0 Repository
 
-#### 0201 - Verzeichnisstruktur
+#### 2.1 README
 
-#### 0202 - [README.md](http://README.md)
+Die [README.md](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/blob/prod/README.md) Datei ist der Einstiegspunkt für den Besucher unseres Repositories und muss deswegen die folgende Punkte abgedeckt haben
 
-<span dir="">Das </span>[<span dir="">README.md</span>](http://README.md)<span dir=""> muss geupdatet werden. Einerseits eine geupdatete Verzeichnisstruktur, nachdem die Frage #3a beantwortet wurde und andereseits eine kurze Installationsanleitung, die kurz und grob beschreibt wie man die App zum laufen bringt.</span>
+* Kurze Beschreibung der App
+* Installationsanleitung
+* Überblick der Verzeichnisstruktur
+  
+Die oben gennanten Punkte müssen im produktiven Branch stets zu dem aktuellen Stand der Applikation passsen.
 
-#### 0203 - .gitignore
+#### 2.2 Branches
 
-<span dir="">Die .gitignore Datei sollte verbessert werden. Ich konnte kurzfristig nicht den branch wechseln, weil der .idea Ordner gelistet worden ist.</span>
+Im Repository wird nach dem [Git-Flow Branching Modell](https://www.bluesource.at/blog/detail/git-flow) gearbeitet. Eine genauere Erklärung ist im README zu finden. Alle neu angelegten branches für features, fixes, etc. müssen aus dem Development-Branch stammen. Deswegen die folgenden Schritte beachten:
 
-#### 0204 - Branches
+`git checkout dev` 
+`git branch feature/new-cool-stuff` 
+`git checkout feature/new-cool-stuff`
 
-<span dir="">Arbeiten mit Branches Wenn ihr einen neuen Branch erstellen wollt für ein feature, macht das bitte aus dem dev branch heraus:</span>
+#### 2.3 Commits
 
-`git checkout dev`<span dir=""> </span>`git branch feature/new-cool-stuff`<span dir=""> </span>`git checkout feature/new-cool-stuff`
+Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-History ausschlaggebend. 
+
+* Alle Commit Messages sollten einen ähnlichen Aufbau haben. Eine gute Vorgehensweise ist [hier](https://cbea.ms/git-commit/) zufinden. Im Wesentlichen muss die Commit Message in folgende Satzstruktur eingefügt werden können: `If applied, this commit will >>commit msg<<.`
+    >**Beispiel:**
+    Der Entwickler hat einen Schreibfehler im README verbessert. Der folgende Commit-Befehl ist zu verwenden:
+    `git commit -m "Fix Typo in README"`
+
+
+* Commits decken im besten Fall nur einen einzelnen Teil der Änderung ab. Ein Entwickler muss somit im Laufe seiner Session mehr mals commiten. Beim Arbeiten mit dem Terminal kann der Dateipfad übergeben werden
+  
+   >**Beispiel** (weiterführend): 
+    Der Entwickler hat bevor er den Schreibfehler im README gefunden und verbessert hat, auch noch andere Datein bearbeitet. Es ist nun wichtig nicht alle seine Änderungen auf ein Mal zu commiten. Der folgenden Commit-Befehl ist zu verwenden:
+   `git commit -m "Fix Typo in README" ./README.md`
 
 ## 03 Issues
 
