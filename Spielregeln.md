@@ -56,16 +56,10 @@ Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-Hist
     Der Entwickler hat bevor er den Schreibfehler im README gefunden und verbessert hat, auch noch andere Datein bearbeitet. Es ist nun wichtig nicht alle seine Änderungen auf ein Mal zu commiten. Der folgenden Commit-Befehl ist zu verwenden:<br>
    `git commit -m "Fix Typo in README" ./README.md`
 
-## 03 Issues
+## 3.0 Issues
 
-## 04 Wiki
+## 4.0 Wiki
 
-#### <span dir="">0401 Dokumenten Management</span>
+#### 4.1 Dokumenten Management
 
-<span dir="">Alle </span>Dokumente werden in der gitlab Wiki abgelegt.
-
-Die Dokumente werden sichtbar verlinkt, damit man schnell und einfach auf sie zugreifen kann
-
-## 05 Teamwork
-
-Pünktlichkeit, Respekt, etc.
+## 5.0 Teamwork
