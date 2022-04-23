@@ -10,7 +10,7 @@
 | E_2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Kunde |
 | E_3 | Interpretation der Daten | Kunde |
 | E_4 | Interaktionen zwischen Antenne und Feldstärke | Samuel Kern (Team) |
-| E_5 | Anzeige der Daten über Antenne und Feldstärke |  |
+| E_5 | Anzeige der Daten über Antenne und Feldstärke | Kunde |
 
 ## User Stories
 
