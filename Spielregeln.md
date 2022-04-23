@@ -8,7 +8,7 @@ Protokoll spätestens 3 Tage nach Meeting kurze Benachrichtigung per E-Mail an K
 
 #### 1.2 Protokoll
 
-Es muss bei jedem stattfinden Meeting Protokoll geführt werden. Das Team wechselt sich intern mit der Protokollführung ab. Das [Template](meeting_minutes\Template_Minutes.docx) ist im Wiki Repository abgelegt. Das Protokoll muss folgende Punkte beinhalten:
+Es muss bei jedem stattfinden Meeting Protokoll geführt werden. Das Team wechselt sich intern mit der Protokollführung ab. Das [Template](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/meeting_minutes/Template_Minutes.docx) ist im Wiki Repository abgelegt. Das Protokoll muss folgende Punkte beinhalten:
 
 * Zeit
 * Anwesende 
@@ -18,7 +18,7 @@ Es muss bei jedem stattfinden Meeting Protokoll geführt werden. Das Team wechse
 
 Nach Fertigstellung des Protokolls muss dieses...
 * Vom QB freigegeben werden
-* Im Wiki Repository abgelegt und in der [Terminübersicht](Termine.md) verlinkt werden
+* Im Wiki Repository abgelegt und in der [Terminübersicht](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/meeting_minutes/Termine.md) verlinkt werden
 
 ## 2.0 Repository
 
@@ -36,24 +36,24 @@ Die oben gennanten Punkte müssen im produktiven Branch stets zu dem aktuellen S
 
 Im Repository wird nach dem [Git-Flow Branching Modell](https://www.bluesource.at/blog/detail/git-flow) gearbeitet. Eine genauere Erklärung ist im README zu finden. Alle neu angelegten branches für features, fixes, etc. müssen aus dem Development-Branch stammen. Deswegen die folgenden Schritte beachten:
 
-`git checkout dev` 
-`git branch feature/new-cool-stuff` 
+`git checkout dev` <br>
+`git branch feature/new-cool-stuff` <br>
 `git checkout feature/new-cool-stuff`
 
 #### 2.3 Commits
 
 Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-History ausschlaggebend. 
 
-* Alle Commit Messages sollten einen ähnlichen Aufbau haben. Eine gute Vorgehensweise ist [hier](https://cbea.ms/git-commit/) zufinden. Im Wesentlichen muss die Commit Message in folgende Satzstruktur eingefügt werden können: `If applied, this commit will >>commit msg<<.`
-    >**Beispiel:**
-    Der Entwickler hat einen Schreibfehler im README verbessert. Der folgende Commit-Befehl ist zu verwenden:
+* Alle Commit Messages sollten einen ähnlichen Aufbau haben. Eine gute Vorgehensweise ist [hier](https://cbea.ms/git-commit/) zufinden. Im Wesentlichen muss die Commit Message in folgende Satzstruktur eingefügt werden können: <br> `If applied, this commit will >>commit msg<<.`
+    >**Beispiel:** <br>
+    Der Entwickler hat einen Schreibfehler im README verbessert. Der folgende Commit-Befehl ist zu verwenden: <br>
     `git commit -m "Fix Typo in README"`
 
 
 * Commits decken im besten Fall nur einen einzelnen Teil der Änderung ab. Ein Entwickler muss somit im Laufe seiner Session mehr mals commiten. Beim Arbeiten mit dem Terminal kann der Dateipfad übergeben werden
   
-   >**Beispiel** (weiterführend): 
-    Der Entwickler hat bevor er den Schreibfehler im README gefunden und verbessert hat, auch noch andere Datein bearbeitet. Es ist nun wichtig nicht alle seine Änderungen auf ein Mal zu commiten. Der folgenden Commit-Befehl ist zu verwenden:
+   >**Beispiel** (weiterführend): <br>
+    Der Entwickler hat bevor er den Schreibfehler im README gefunden und verbessert hat, auch noch andere Datein bearbeitet. Es ist nun wichtig nicht alle seine Änderungen auf ein Mal zu commiten. Der folgenden Commit-Befehl ist zu verwenden:<br>
    `git commit -m "Fix Typo in README" ./README.md`
 
 ## 03 Issues
