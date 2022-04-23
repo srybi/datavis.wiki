@@ -18,7 +18,7 @@ Es muss bei jedem stattfinden Meeting Protokoll geführt werden. Das Team wechse
 
 Nach Fertigstellung des Protokolls muss dieses...
 * Vom QB freigegeben werden
-* Im Wiki Repository abgelegt und in der [Terminübersicht](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/meeting_minutes/Termine.md) verlinkt werden
+* Im Wiki Repository abgelegt und in der [Terminübersicht](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Termine.md) verlinkt werden
 
 ## 2.0 Repository
 
