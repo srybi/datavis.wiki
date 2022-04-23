@@ -70,6 +70,9 @@
 | Risiko | Beschreibung | Auswirkung | Schadenshöhe | Eintrittswhsk | Maßnahme | Owner | Datum | Status |  |  |
 |--------|--------------|------------|--------------|---------------|----------|-------|-------|--------|--|--|
 | Meteor | Ein Meteor schlägt ein | Wir sterben alle | Mittel | Hoch |  |  |  |  |  |  |
+| Know-How | Es ist nicht genügend Know-How im Bereich der 3D Darstellung vorhanden | Qualitätseinbuße  | 3 | 3 | Self-Study |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 
 
