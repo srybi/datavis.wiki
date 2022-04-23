@@ -56,4 +56,4 @@
 ### Aktuelle Frustrationen
 
 - Produktkataloge sind in 2D
-- Produktpräsentationen sind aktuell entweder trocken oder sehr aufwendig (Präsentation der 2D Diagramme VS  Präsentation eines Videos) 
+- Produktpräsentationen sind aktuell trocken und nicht interaktiv (Präsentation der 2D Diagramme VS  Präsentation eines Videos) 
