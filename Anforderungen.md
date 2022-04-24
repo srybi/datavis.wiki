@@ -68,5 +68,8 @@
 | US_503 | Perfomance Indikatoren | Als Nutzer will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | L | C | Team | - Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br> - Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz) <br> - Die KPIs werden je nach Qualität eingefärbt  <br>- Die KPIs können ein- und ausgeblendet werden |
 
 ## Nichtfunktionale Anforderungen:
-- Moeglichst geringe Abweichung zwischen Darstellung der Feldstärke in CST und in der AR Applikation
-- Der Nutzer soll nur eine App nutzen müssen -> Die Interpretation der Daten muss in der gleichen App geschehen.
+
+| ID | Name | Beschreibung |
+| ------ | ------ | ------ |
+| NF_01| Abweichung der AR Darstellung | Moeglichst geringe Abweichung zwischen Darstellung der Feldstärke in CST und in der AR Applikation|
+| NF_02 | Eine App | Der Nutzer soll nur eine App nutzen müssen. Die Interpretation der Daten muss in der gleichen App geschehen |
