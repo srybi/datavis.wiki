@@ -1,5 +1,7 @@
 [[_TOC_]]
 
+[Anforderungen PDF - 23.04](resources/Anforderungen_23.04.pdf)
+
 ## Epics
 
 > IDs der Epics: Prefix 'E\_' Aufsteigend Nummeriert
