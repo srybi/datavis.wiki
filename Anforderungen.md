@@ -1,7 +1,7 @@
 [[_TOC_]]
 
 
-Anforderungen PDF Format Stand 23.04.[Hier](resources/Anforderungen_23.04.pdf)
+Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
 ## Epics
 
