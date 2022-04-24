@@ -1,43 +1,4 @@
-<style>
-.wrapper {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-gap: 10px;
-  grid-auto-rows: minmax(200px, auto);
-  border: 1px dashed white;
-  padding: 10px;
-  background-color:
-}
-.elem{
-  padding: 8px;
-  border: 1px solid gray;
-  justify-content: center;
-}
-.picture {
-  grid-column: 1 / 3;
-  grid-row: 1;
-}
-.who {
-  grid-column: 2 / 4;
-  grid-row: 1 / 3;
-}
-.goals: 1;
-  grid-row: 2 / 5;
-}
-.behaviours {
-  grid-column: 3;
-  grid-row: 3;
-}
-.needs {
-  grid-column: 2;
-  grid-row: 4;
-}
-.frustrations {
-  grid-column: 3;
-  grid-row: 4;
-}
 
-</style>
 | Stakeholder | Rolle | Kommentar |
 |-------------|-------|-----------|
 | **Ericsson** Tobias Mann | Fachlicher Ansprechpartner | Hauptansprechpartner des Projekts |
