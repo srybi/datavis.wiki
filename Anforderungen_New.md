@@ -1,0 +1,50 @@
+# Anforderungen
+
+## Epics
+
+> IDs der Epics: Prefix 'E\_' Aufsteigend Nummeriert
+
+| ID | Name | Quelle |
+|----|------|--------|
+| E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
+| E_2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Team |
+| E_3 | Interpretation der Daten | Team |
+| E_4 | Interaktionen zwischen Antenne und Feldstärke | Team |
+| E_5 | Anzeige der Daten über Antenne und Feldstärke | Kunde |
+
+## User Stories
+
+> IDs der User Stories:
+>
+> - Prefix 'US\_'
+> - Erste Ziffer entspricht Nummer des zugehörigen Epics
+> - Ziffern 2 und 3 sind aufsteigend nummeriert
+
+> Komplexität: Kleidergrößen(XS bis XXL)
+
+> Priorität: M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
+
+| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
+|----|------|--------------|-------------|-----------|--------|--------------------|
+| US_101 | Positionierung der Antenne im Raum | Als Nutzer will ich das Modell der Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | S | M | Tobias Mann | - Nutzer kann die ebene Fläche auf der das Objekt platziert wird vorher frei wählen. <br> - Nutzer kann die Position der Antenne aendern. |
+| US_105 | Farbliche Darstellung der Feldstärke | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | M | M | Tobias Mann  | - Die Darstellung der Feldstärke ist farblich <br>- Die Farbe ändert sich mit der Abnahme der Feldstärke <br> - (Optional) Der Nutzer kann auf einen Modus für starken Kontrast umschalten |
+| US_106 | Form der Visualisierung der Feldstärken | Als Nutzer will ich die Signalstärke im Raum als (Koordinaten-)Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen. | XL | M | Tobias Mann | - Der Nutzer kann wechseln zwischen der Darstellung als Schleier oder Punkt <br>- (Optional) Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen <br>- Die Punkte werden als Vektorpfeile dargestellt |
+| US_107 | Gleichzeitige Darstellung mehrerer Antennen und Felstärken | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen, um sie vergleichen zu können. | M | S | Tobias Mann | - Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br> - Es darf die gleiche Antenne mehrmals platziert werden  <br>- Die Feldstärke und die Antenne dürfen sich überschneiden |
+| US_108 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | M | M | Phillip Gentner | - Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt <br>- Die Antenne dient als Ankerpunkt für die Feldstärke |
+| US_201 | Hochladen von Rohdaten | Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | S | M | Tobias Mann | - Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br> - Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br> - Der Nutzer kann mehrere Dateien auf einmal auswählen <br> - Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können <br> - Es gibt die Möglichkeit mehrere .ffs Dateien pro Antennenmodell hochzuladen. |
+| US_202 | Nutzung ohne Rohdaten | Als Kunde will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | S | C | Team | - Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken<br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
+| US_204 | Einstellung von Parametern | Als Nutzer will ich die Parameter der angezeigten Feldstärke anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | L-XL | C | Team  | - Die Parameter erscheinen erst, wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App stehen eine begrenzte Auswahl an Parameter zur Verfügung, die durch Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern |
+| US_302 | Speicherung des 3D-Modells | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | S | S | Team | - Möglichkeit ein 3D Modell abzuspeichern<br> - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. |
+| US_304 | Übersetzung der CAD Dateien | Als Nutzer will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
+| US_305 | Interpretation der .ffs Dateien | Als Nutzer will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
+| US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | XS | S | Team | - Feldstärken über Toggle ein- und ausblendbar |
+| US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke angemessen groß (im Vergleich zur Realgröße) ist, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | S | M | Phillip Gentner | - (Optional) Beim initialen Laden deckt die angezeigt Feldstärke den gesamten Bildschrim ab <br> - Entfernt/Nähert sich der Nutzter von der dargestellten Antenne, wird die dargestellte Feldstärke kleiner/größer. |
+| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | L | C | Phillip Gentner | Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung |
+| US_406 | Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | M | S | Tobias Mann | - Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider) |
+| US_501 | Anweisungen in der App | Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | Team | - Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
+| US_502 | Basisdaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | M | S | Team | - Es ist ein Info Icon vorhanden.<br> - Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br> - Duale Darstellung von Feldstärke und Metadaten <br> - Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt. |
+| US_503 | Perfomance Indikatoren | Als Nutzer will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | L | C | Team | - Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br> - Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz) <br> - Die KPIs werden je nach Qualität eingefärbt  <br>- Die KPIs können ein- und ausgeblendet werden |
+
+## Nichtfunktionale Anforderungen:
+- Moeglichst geringe Abweichung zwischen Darstellung der Feldstärke in CST und in der AR Applikation
+- Der Nutzer soll nur eine App nutzen müssen -> Die Interpretation der Daten muss in der gleichen App geschehen.
