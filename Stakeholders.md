@@ -54,8 +54,6 @@
 
 ## Persona
 
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVO69t3ec=/?moveToViewport=-1322,-479,2896,1398" frameBorder="0" scrolling="no" allowFullScreen></iframe>
-
 <div class="wrapper">
  <div class="elem"><img src="resources/persona.jpg" width="300"/></div>
   <div class="elem">
