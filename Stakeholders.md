@@ -6,7 +6,7 @@
   grid-auto-rows: minmax(200px, auto);
   border: 1px dashed white;
   padding: 10px;
-  background-color: 
+  background-color:
 }
 .elem{
   padding: 8px;
@@ -54,67 +54,6 @@
 
 ## Persona
 
+![Persona](resources/Persona.jpg)
 
-
-<div class="wrapper">
- <div class="elem"><img src="resources/persona.jpg" width="300"/></div>
-  <div class="elem">
-  <h2>Wer?</h3>
-
-- Biographie:
-  - Technisches Studium/Ausbildung
-  - 5 Jahre Erfahrung im RF-Engineering
-  - Kundenorientierter Produktmanager bei Ericsson
-  - Versiert im Umgang mit Smartphones
-  - Weiß was im Bereich Simulationstechnik im Einsatz ist. Ist aber kein Experte.
-  
-- Demographie:
-  - Alter: 35 - 40
-  - Persönlichkeit:
-    - Extrovertiert
-    - Legt viel Wert auf sein Äußeres
-    - Softskills: Kundenkommunikation, Präsentation
-  </div>
-  <div class="elem">
-
-<h2>Eigentliche Ziele</h2>
-  - Bessere Überzeugung der Kunden mithilfe der AR Applikation <br/>
-  - Ablöse der 2D-Diagramme durch eine bessere Visualisierung <br/>
-  - Nutzung der spielerischen und interaktiven Methodik der AR
-  </div>
-  <div class="elem">
-  <h2>Behaviours </h2>
-
-- Befindet sich auf der MWC(Mobile World Congress) Messe
-  - Begrenzter Platz
-  - Wenig Zeit um die Aufmerksamkeit der Kunden zu gewinnen
-- Eigenschaften:
-  - Ist effizienzgetrieben beim präsentieren der Produkte
-  - Interessiert an neuen Technologien, die ihm das Präsentieren erleichtern
-  </div>
-  <div class="elem">
-  <h2>Bedürfnisse</h2>
-<p> 
-- Hohe Anforderungen an die Usability der App  
-
-- Professionelles und eindrucksvolles Aussehen der App
-- Wunsch eines einwandfreien Ablaufs der Präsentation </p>
-</div>
-  <div class="elem">
-  <h2>Aktuelle Frustrationen</h2>
-  <p> - Produktkataloge sind in 2D
-- Produktpräsentationen sind aktuell trocken und nicht interaktiv (Präsentation der 2D Diagramme VS  Präsentation eines Videos) </p>
-
-
-  </div>
-</div>
-
-
-
-
-
-  
-
-
-
-
+[HIER](https://miro.com/welcomeonboard/blg5WFZ6ajhXYWZ5NkJvdWpaZ1ZkNWtjYVNucm9TRTlSTUV2Rko4bG5GQ1pHRXB3SVhPcFhmaEFKTWNGV0plaXwzMDc0NDU3MzYwMDM1MDQ1NTQ5?share_link_id=357383774022) Persona editieren
