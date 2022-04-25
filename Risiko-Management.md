@@ -55,7 +55,7 @@
 
 <span dir="">Die Höhe des Risikos berechnet sich aus _Schadenshöhe \* Eintrittswahrscheinlichkeit_, siehe Risikomatrix.</span>
 
-![Riskomatrix](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/resources/Riskomatrix.png)
+![Riskomatrix](resources/Riskomatrix.png)
 
 <span dir="">Je nach Art und Höhe des Risikos wird eine Risikomaßnahme ausgearbeitet. Diese basiert auf einer Risikobewältigungsstrategie:</span>
 
@@ -70,6 +70,9 @@
 | Risiko | Beschreibung | Auswirkung | Schadenshöhe | Eintrittswhsk | Maßnahme | Owner | Datum | Status |  |  |
 |--------|--------------|------------|--------------|---------------|----------|-------|-------|--------|--|--|
 | Meteor | Ein Meteor schlägt ein | Wir sterben alle | Mittel | Hoch |  |  |  |  |  |  |
+| Know-How | Es ist nicht genügend Know-How im Bereich der 3D Darstellung vorhanden | Qualitätseinbuße  | 3 | 3 | Self-Study |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 
 
