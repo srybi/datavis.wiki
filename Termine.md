@@ -14,12 +14,12 @@
 </tr>
 <tr>
 <td>25.03.2022</td>
-<td>Erster Coaching Termin 11:00</td>
+<td>Erster Coaching Termin</td>
 <td>-</td>
 </tr>
 <tr>
 <td>25.03.2022</td>
-<td>Erster Kundentermin (Thomas Mann) 15:00</td>
+<td>Erster Kundentermin (Thomas Mann)</td>
 <td>
 
 [Protokoll](meeting_minutes/Meeting_Minutes_25.03.pdf)
@@ -45,7 +45,7 @@
 </tr>
 <tr>
 <td>09.04.2022</td>
-<td>Teammeeting - Brainstorming UE02 10:00</td>
+<td>Teammeeting - Brainstorming UE02</td>
 <td>
 
 [Protokoll](meeting_minutes/Meeting_Minutes_09.04.pdf)
@@ -92,9 +92,20 @@
 <td>25.04.2022</td>
 <td>Ü2 Anforderungen/User Stories</td>
 <td>
+
 [Protokoll](meeting_minutes/Meeting_Minutes_25.04.pdf)
 </td>
 </tr>
+
+<tr>
+<td>26.04.2022</td>
+<td>Kundengespräch - Nachbesprechung Jourfix</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_26.04.pdf)
+</td>
+</tr>
+
 <tr>
 <td>02.05.2022</td>
 <td>Ü3 Anforderungsanalyse und Planung</td>
