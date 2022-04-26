@@ -62,4 +62,14 @@ Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-Hist
 
 #### 4.1 Dokumenten Management
 
+<<<<<<< HEAD
 ## 5.0 Teamwork
+=======
+<span dir="">Alle </span> Dokumente werden an entsprechender Stelle in der gitlab Wiki abgelegt.
+
+Die Dokumente sind sichtbar zu verlinken, damit man schnell und einfach auf sie zugreifen kann
+
+## 05 Teamwork
+
+Falls ein Teammitglied bei einem Meeting oder Standup nicht teilnehmen konnte, wird er zeitnahe über Discord über den (neuen) Stand des Projektes informiert.
+>>>>>>> 004877888ad84e5644b24a7fddf409c95cb16540
