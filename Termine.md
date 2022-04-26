@@ -78,12 +78,21 @@
 [Protokoll](meeting_minutes/Meeting_Minutes_20.04.pdf)
 </td>
 </tr>
+<tr>
+
+<td>23.04.2022</td>
+<td>Teammeeting - Anforderungsbespechrung, JF Vorbereitung</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_23.04.pdf)
+</td>
+</tr>
 
 <tr>
 <td>25.04.2022</td>
 <td>Ü2 Anforderungen/User Stories</td>
 <td>
-
+[Protokoll](meeting_minutes/Meeting_Minutes_25.04.pdf)
 </td>
 </tr>
 <tr>

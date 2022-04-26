@@ -6,29 +6,8 @@
 
 <span dir="">Darstellung von Ericsson Antennen sowie deren Feldstärke soll abseits der bereits vorhandenen Diagramme zusätzlich als 3D-Modell im Raum visualisiert werden.​​ Die Visualisierung der Antenne und der Feldstärke soll mithilfe einer Augmented Reality App in die physische Welt integrierbar sein.</span>
 
-**Konzeption:**
-
-* <span dir="">Technische & Funktionale Anforderungen​</span>
-* <span dir="">Identifikation und Evaluation von geeigneter Software, Libraries und anderen Elementen</span>
-
-**Applikation:**
-
-* Android Applikation​
-* <span dir="">AR-Implementation mit 3D Visualisierung​</span>
-* <span dir="">Darstellung von CAD Daten​</span>
-* <span dir="">Übersetzung und Darstellung von .STEP- und .ffs-Daten</span>
-
-**Zukunftsvision:**
-
-* <span dir="">Scalinglösungen​</span>
-* <span dir="">Großraum -simulationen (Stadtgebiet)​</span>
-* <span dir="">Andere Anwendungsgebiete, z.B. im Bereich Kundendemonstration​</span>
-* <span dir="">Erste Bewertungen der Umsetzungsfähigkeit</span>
-
-</div>---
-
 ### Team:
-| Entwickler | Rolle | Emai |
+| Entwickler | Rolle | Email |
 |------------|-------|------|
 | Tassilo Heinemann | Projektleiter | [tassilo.heinemann@stud.th-rosenheim.de](mailto:tassilo.heinemann@stud.th-rosenheim.de) |
 | Dominik Kauth | Technischer Architekt | [Dominik.Kauth@stud.th-rosenheim.de](mailto:Dominik.Kauth@stud.th-rosenheim.de) |
