@@ -1,15 +1,18 @@
-### [Home](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Home)
+### [datavis](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Home)
 
 ---
 
 #### **Projektdokumentation**
-
+##### Fachlich
 * [Rollen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Rollen)
+* [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
+* [Persona](./Personas.md)
+* [Risk Management](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Risiko-Management)
+
+##### Technisch
 * [Anforderungen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Anforderungen)
 * Datenmodell
 * [Diagramme](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Diagramme)
-* [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
-* [Risk Management](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Risiko-Management)
 * Genutzte Technologien/Lizenzen
 * [Glossar](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
 
