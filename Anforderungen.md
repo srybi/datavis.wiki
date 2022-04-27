@@ -17,15 +17,16 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
 ## User Stories
 
-> IDs der User Stories:
->
+> **IDs der User Stories:** <br>
 > - Prefix 'US\_'
 > - Erste Ziffer entspricht Nummer des zugehörigen Epics
 > - Ziffern 2 und 3 sind aufsteigend nummeriert
 
-> Komplexität: Kleidergrößen(XS bis XXL)
+> **Komplexität:** <br>Kleidergrößen(XS bis XXL)
 
-> Priorität: M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
+> **Priorität:** <br>M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
+
+> **Mögliche [Personas](./Personas.md) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
 
 ### Epic 1
 
@@ -41,17 +42,17 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
-| US_201 | Hochladen von Rohdaten | Als Simulationsingenieur will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | S | M | Tobias Mann | - Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br> - Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br> - Der Nutzer kann mehrere Dateien auf einmal auswählen <br> - Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können <br> - Es gibt die Möglichkeit mehrere .ffs Dateien pro Antennenmodell hochzuladen. |
-| US_202 | Nutzung ohne Rohdaten | Als Kunde will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | S | C | Team | - Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken<br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
-| US_204 | Einstellung von Parametern | Als Nutzer will ich die Parameter der angezeigten Feldstärke anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | L-XL | C | Team  | - Die Parameter erscheinen erst, wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App stehen eine begrenzte Auswahl an Parameter zur Verfügung, die durch Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern |
+| US_201 | Hochladen von Rohdaten | Als Vorbereiter will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | S | M | Tobias Mann | - Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br> - Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br> - Der Nutzer kann mehrere Dateien auf einmal auswählen <br> - Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können <br> - Es gibt die Möglichkeit mehrere .ffs Dateien pro Antennenmodell hochzuladen. |
+| US_202 | Nutzung ohne Rohdaten | Als Nutzer will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | S | C | Team | - Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken<br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
+| US_204 | Einstellung von Parametern | Als Präsentator will ich die Parameter der angezeigten Feldstärke anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | L-XL | C | Team  | - Die Parameter erscheinen erst, wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App stehen eine begrenzte Auswahl an Parameter zur Verfügung, die durch Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern |
 
 ### Epic 3
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
-| US_302 | Speicherung des 3D-Modells | Als Nutzer will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | S | S | Team | - Möglichkeit ein 3D Modell abzuspeichern<br> - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. |
-| US_304 | Übersetzung der CAD Dateien | Als Nutzer will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
-| US_305 | Interpretation der .ffs Dateien | Als Nutzer will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
+| US_302 | Speicherung des 3D-Modells | Als Vorbereiter will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | S | S | Team | - Möglichkeit ein 3D Modell abzuspeichern<br> - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. |
+| US_304 | Übersetzung der CAD Dateien | Als Vorbereiter will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
+| US_305 | Interpretation der .ffs Dateien | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
 
 ### Epic 4
 
@@ -66,7 +67,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
-| US_501 | Anweisungen in der App | Als Nutzer will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | Team | - Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
+| US_501 | Anweisungen in der App | Als Kunde will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | Team | - Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
 | US_502 | Basisdaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | M | S | Team | - Es ist ein Info Icon vorhanden.<br> - Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br> - Duale Darstellung von Feldstärke und Metadaten <br> - Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt. |
 | US_503 | Perfomance Indikatoren | Als Nutzer will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | L | C | Team | - Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br> - Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz) <br> - Die KPIs werden je nach Qualität eingefärbt  <br>- Die KPIs können ein- und ausgeblendet werden |
 
