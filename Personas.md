@@ -5,10 +5,10 @@
 
 ## Kunde
 
-![Kunde](resources/Persona_Kathi.png)
+![Kunde](resources/Persona_Kathi.PNG)
 
 ## Vorbereiter
 
-![Vorbereiter](resources/Persona_Volker.png)
+![Vorbereiter](resources/Persona_Volker.PNG)
 
 
