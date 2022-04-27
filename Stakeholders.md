@@ -1,5 +1,3 @@
-## Stakeholder
-
 | Stakeholder | Rolle | Kommentar |
 |-------------|-------|-----------|
 | **Ericsson** Tobias Mann | Fachlicher Ansprechpartner | Hauptansprechpartner des Projekts |

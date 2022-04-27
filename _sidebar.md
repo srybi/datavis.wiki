@@ -6,7 +6,7 @@
 ##### Fachlich
 * [Rollen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Rollen)
 * [Stakeholders](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Stakeholders)
-* [Persona](./Personas.md)
+* [Persona](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Personas)
 * [Risk Management](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Risiko-Management)
 
 ##### Technisch
