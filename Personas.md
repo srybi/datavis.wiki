@@ -1,4 +1,14 @@
-## Presenter
-![Persona](resources/Persona.png)
+> Zum Editieren der Personas, besuchen Sie das [Miro-Board](https://miro.com/welcomeonboard/blg5WFZ6ajhXYWZ5NkJvdWpaZ1ZkNWtjYVNucm9TRTlSTUV2Rko4bG5GQ1pHRXB3SVhPcFhmaEFKTWNGV0plaXwzMDc0NDU3MzYwMDM1MDQ1NTQ5?share_link_id=357383774022).
 
-[HIER](https://miro.com/welcomeonboard/blg5WFZ6ajhXYWZ5NkJvdWpaZ1ZkNWtjYVNucm9TRTlSTUV2Rko4bG5GQ1pHRXB3SVhPcFhmaEFKTWNGV0plaXwzMDc0NDU3MzYwMDM1MDQ1NTQ5?share_link_id=357383774022) Persona editieren
+## Präsenter
+![Präsenter](resources/Persona_Peter.png)
+
+## Kunde
+
+![Kunde](resources/Persona_Kathi.png)
+
+## Vorbereiter
+
+![Vorbereiter](resources/Persona_Volker.png)
+
+
