@@ -3,17 +3,17 @@
 
 Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
-## Epics
+## Themes
 
-> IDs der Epics: Prefix 'E\_' Aufsteigend Nummeriert
+> IDs der Themes: Prefix 'T\_' Aufsteigend Nummeriert
 
 | ID | Name | Quelle |
 |----|------|--------|
-| E_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
-| E_2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Team |
-| E_3 | Interpretation der Daten | Team |
-| E_4 | Interaktionen zwischen Antenne und Feldstärke | Team |
-| E_5 | Anzeige der Daten über Antenne und Feldstärke | Kunde |
+| T_1 | Anzeigen der Antenne und Feldstärke in AR | Kunde |
+| T_2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Team |
+| T_3 | Interpretation der Daten | Team |
+| T_4 | Interaktionen zwischen Antenne und Feldstärke | Team |
+| T_5 | Anzeige der Daten über Antenne und Feldstärke | Kunde |
 
 ## User Stories
 
@@ -28,7 +28,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
 > **Mögliche [Personas](./Personas.md) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
 
-### Epic 1
+### Theme 1
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
@@ -38,7 +38,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 | US_107 | Gleichzeitige Darstellung mehrerer Antennen und Felstärken | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen, um sie vergleichen zu können. | M | S | Tobias Mann | - Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br> - Es darf die gleiche Antenne mehrmals platziert werden  <br>- Die Feldstärke und die Antenne dürfen sich überschneiden |
 | US_108 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | M | M | Phillip Gentner | - Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt <br>- Die Antenne dient als Ankerpunkt für die Feldstärke |
 
-### Epic 2
+### Theme 2
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
@@ -46,7 +46,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 | US_202 | Nutzung ohne Rohdaten | Als Nutzer will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | S | C | Team | - Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken<br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
 | US_204 | Einstellung von Parametern | Als Präsentator will ich die Parameter der angezeigten Feldstärke anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | L-XL | C | Team  | - Die Parameter erscheinen erst, wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App stehen eine begrenzte Auswahl an Parameter zur Verfügung, die durch Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern |
 
-### Epic 3
+### Theme 3
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
@@ -54,7 +54,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 | US_304 | Übersetzung der CAD Dateien | Als Vorbereiter will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
 | US_305 | Interpretation der .ffs Dateien | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
 
-### Epic 4
+### Theme 4
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
@@ -63,7 +63,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 | US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | L | C | Phillip Gentner | Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung |
 | US_406 | Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | M | S | Tobias Mann | - Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider) |
 
-### Epic 5
+### Theme 5
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
