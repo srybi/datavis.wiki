@@ -15,7 +15,7 @@
 * [Diagramme](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Diagramme)
 * Genutzte Technologien/Lizenzen
 * [Glossar](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
-* [Rahmenbedingungen und Technologien](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Rahmenbedingungen-und-Technologien)
+* [Rahmenbedingungen und Technologien](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Technisch/Rahmenbedingungen-und-Technologien)
 
 #### **Teamwork**
 
