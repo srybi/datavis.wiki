@@ -1,8 +1,8 @@
 [[_TOC_]]
 
 
-Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
-Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2.md)
+Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf) <br>
+Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 
 ## Themes
 
