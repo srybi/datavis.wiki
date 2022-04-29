@@ -27,7 +27,7 @@ Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 
 > **Priorität:** <br>M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
 
-> **Mögliche [Personas](./Personas.md) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
+> **Mögliche [Personas](./Personas) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
 
 ### Theme 1
 
