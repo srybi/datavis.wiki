@@ -2,6 +2,7 @@
 
 
 Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
+Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2.md)
 
 ## Themes
 
@@ -33,7 +34,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
 | US_101 | Positionierung der Antenne im Raum | Als Nutzer will ich das Modell der Antenne frei im Raum platzieren können, um verschiedene Sichtweisen auf die Antenne zu haben. | S | M | Tobias Mann | - Nutzer kann die ebene Fläche auf der das Objekt platziert wird vorher frei wählen. <br> - Nutzer kann die Position der Antenne aendern. |
-| US_105 | Farbliche Darstellung der Feldstärke | Als Nutzer will ich die Signalstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | M | M | Tobias Mann  | - Die Darstellung der Feldstärke ist farblich <br>- Die Farbe ändert sich mit der Abnahme der Feldstärke <br> - (Optional) Der Nutzer kann auf einen Modus für starken Kontrast umschalten |
+| US_105 | Farbliche Darstellung der Feldstärke | Als Nutzer will ich die Feldstärke farblich dargestellt bekommen, um die Feldstärke besser zu verstehen. | M | M | Tobias Mann  | - Die Darstellung der Feldstärke ist farblich <br>- Die Farbe ändert sich mit der Abnahme der Feldstärke <br> - (Optional) Der Nutzer kann auf einen Modus für starken Kontrast umschalten |
 | US_106 | Form der Visualisierung der Feldstärken | Als Nutzer will ich die Signalstärke im Raum als (Koordinaten-)Punkt und als Schleier angezeigt bekommen, um ein tieferes Verständnis der Feldstärke zu erreichen. | XL | M | Tobias Mann | - Der Nutzer kann wechseln zwischen der Darstellung als Schleier oder Punkt <br>- (Optional) Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen <br>- Die Punkte werden als Vektorpfeile dargestellt |
 | US_107 | Gleichzeitige Darstellung mehrerer Antennen und Felstärken | Als Nutzer will ich mehrere Antennen und ihre zugehörigen Feldstärken gleichzeitig anzeigen, um sie vergleichen zu können. | M | S | Tobias Mann | - Wenn eine Antenne bereits platziert wurde, wird dem Nutzer die Möglichkeit geboten eine weitere zu platzieren <br> - Es darf die gleiche Antenne mehrmals platziert werden  <br>- Die Feldstärke und die Antenne dürfen sich überschneiden |
 | US_108 | Kombinierte Darstellung von Antenne und Feldstärke | Als Nutzer will ich, dass die Antenne und die Feldstärke kombiniert (kombinierte 3D Modelle) dargestellt werden. | M | M | Phillip Gentner | - Leicht transparente Darstellung des Feldes, sodass die Antenne sichtbar bleibt <br>- Die Antenne dient als Ankerpunkt für die Feldstärke |
@@ -67,7 +68,7 @@ Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf)
 
 | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
-| US_501 | Anweisungen in der App | Als Kunde will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | Team | - Es gibt eine Hilfe Funktion, die den Nutzer bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
+| US_501 | Anweisungen in der App | Als Kunde will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | Team | - Es gibt eine Hilfe Funktion, die den Kunden bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
 | US_502 | Basisdaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | M | S | Team | - Es ist ein Info Icon vorhanden.<br> - Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br> - Duale Darstellung von Feldstärke und Metadaten <br> - Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt. |
 | US_503 | Perfomance Indikatoren | Als Nutzer will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | L | C | Team | - Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br> - Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz) <br> - Die KPIs werden je nach Qualität eingefärbt  <br>- Die KPIs können ein- und ausgeblendet werden |
 
