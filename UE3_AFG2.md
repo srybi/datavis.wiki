@@ -9,6 +9,8 @@ Platzierung der Antenne auf einer vertikalen Ebene (z.B. Wand). Ich schätze, da
 |----|------|--------------|-------------|-----------|--------|--------------------|
 | US_102 | Positionierung der Antenne an der Wand | Als Nutzer möchte ich die Antenne an einer verticalen Ebene positionieren können, um ...| M | S | Stefan | - Beim Platzieren der Antenne wird dem Nutzer auch die Möglichkeit gebote eine vertikale Ebene auszuwählen <br> - Der Nutzer kann die vertikale Position der Antenne im Nachhinein ändern |
 
+DK: In neue Userstory auslagern
+
 ## US_105
 
 **Umbennenung der Beschreibung:** <br>
@@ -23,6 +25,9 @@ Eventuell muss hier der Begriff komplett angepasst werden (siehe [Protokoll 26.0
 **Anmerkung:** <br>
 Ich glaube, dass das Aktzenpanzkriterium *(Optional) Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen* die Anforderung selber sprengt. Entweder wir löschen diesen Aktzeptanz punkt oder lagern diesen in eine neue UserStory aus.
 
+DK: In neue Userstory auslagern (Punkte, Schleier und Pfeile)
+
+
 ## US_107
 
 **Ausnahme:** <br>
@@ -33,6 +38,9 @@ Die Überschneidung der Antennen bzw. deren Feldstärken muss auf jeden Fall aus
 | US_109 | Überschneidung der Darstellungsobjekte | Als Nutzer möchte ich das die Antennen und die Feldstärken sich überschneiden dürfen, um eine Vergleich feststellen zu können. | L | S | Stefan | - Die Platzierung der Antennen darf sich überschneiden <br> - etc... |
 
 > Eventuell sogar in zwei UserStories
+
+DK: In neue Userstory auslagern
+
 
 ## US_201
 
@@ -46,6 +54,15 @@ Die einzige Anmerkung, die ich dazu habe ist das letzte Aktzeptanzkriterium. Wen
 
 > Zusammenhand mit US_406
 
+DK:
+Die Stuktur der Datei werden wir nicht verändern können. 
+Unsere App soll 3D Modelle auf Basis von .ffs Datein anzeigen. 
+Um welches Modell/Tilt es sich handelt sollte im Dateinamen stehen. 
+Ales andere wird komplexer. 
+
+oder in US_302 wird die Speicherung der Modelle erwähnt. 
+Mann kann evtl. beim Speichen extra Datan mitgemen: Tilt, Frequenz etc. 
+
 ## US_204
 
 Wahrscheinlich müssen wir hier je nach Parameter eine eigene UserStory definieren, also:
@@ -55,9 +72,17 @@ Wahrscheinlich müssen wir hier je nach Parameter eine eigene UserStory definier
 
 > Zusammenhand mit US_406
 
+DK: Pro Paramater eine Userstory 
+
 ## Thema 3 & 4
 
 Find ich soweit alles okay.
+
+# US_405
+DK: Logaritmische und Lineare Ansicht jeweils in Userstorys aufteilen,
+
+# US_502
+DK: Pro Dasis Datei einen UserStory 
 
 # US_503
 
@@ -66,3 +91,5 @@ Find ich soweit alles okay.
  | ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
 |----|------|--------------|-------------|-----------|--------|--------------------|
 | US_504 | Farbliche Darstellung der KPIs | Als Nutzer möchte ich die angezeigten KPIs abhängig von ihrer Qualität farblich gekennzeichnet haben, um diese intuitive beurteilen zu können | M | C | Tobias Mann | Hier könnten dann die Grenzwerte der Farben rein  |
+
+DK: Pro KPI eine Userstory
