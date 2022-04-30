@@ -10,11 +10,14 @@ Platzierung der Antenne auf einer vertikalen Ebene (z.B. Wand). Ich schätze, da
 | US_102 | Positionierung der Antenne an der Wand | Als Nutzer möchte ich die Antenne an einer verticalen Ebene positionieren können, um ...| M | S | Stefan | - Beim Platzieren der Antenne wird dem Nutzer auch die Möglichkeit gebote eine vertikale Ebene auszuwählen <br> - Der Nutzer kann die vertikale Position der Antenne im Nachhinein ändern |
 
 DK: In neue Userstory auslagern
+TH: Neue User Story, sehr geringe Prio und Kompl
 
 ## US_105
 
 **Umbennenung der Beschreibung:** <br>
 Signalstärke -> Feldstärke
+
+TH: Stimme zu, Feldstärke ist professioneller
 
 
 Eventuell muss hier der Begriff komplett angepasst werden (siehe [Protokoll 26.04.](./meeting_minutes/Meeting_Minutes_26.04.pdf))
@@ -26,7 +29,7 @@ Eventuell muss hier der Begriff komplett angepasst werden (siehe [Protokoll 26.0
 Ich glaube, dass das Aktzenpanzkriterium *(Optional) Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen* die Anforderung selber sprengt. Entweder wir löschen diesen Aktzeptanz punkt oder lagern diesen in eine neue UserStory aus.
 
 DK: In neue Userstory auslagern (Punkte, Schleier und Pfeile)
-
+TH: Same
 
 ## US_107
 
@@ -40,6 +43,7 @@ Die Überschneidung der Antennen bzw. deren Feldstärken muss auf jeden Fall aus
 > Eventuell sogar in zwei UserStories
 
 DK: In neue Userstory auslagern
+TH: Wir können eine Überschneidung mit grafischem Effekt als User Story anlegen. Dann bitte aber mit Low Prio und Hohe Komplexität
 
 
 ## US_201
@@ -80,6 +84,7 @@ Find ich soweit alles okay.
 
 # US_405
 DK: Logaritmische und Lineare Ansicht jeweils in Userstorys aufteilen,
+TH: Würde sagen Linear als Basis, dann Log als extra Userstory
 
 # US_502
 DK: Pro Dasis Datei einen UserStory 
@@ -93,3 +98,4 @@ DK: Pro Dasis Datei einen UserStory
 | US_504 | Farbliche Darstellung der KPIs | Als Nutzer möchte ich die angezeigten KPIs abhängig von ihrer Qualität farblich gekennzeichnet haben, um diese intuitive beurteilen zu können | M | C | Tobias Mann | Hier könnten dann die Grenzwerte der Farben rein  |
 
 DK: Pro KPI eine Userstory
+TH: Evtl als Epic aufnehmen
