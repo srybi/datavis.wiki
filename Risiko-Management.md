@@ -1,4 +1,4 @@
-# [Risikoregister ](https://1drv.ms/x/s!AlatAoDL7Bj8gQphJqE7FjIi4WC0?e=Q9fj0d)
+# [Risikoregister](https://1drv.ms/x/s!AlatAoDL7Bj8gQphJqE7FjIi4WC0?e=Q9fj0d)
 
 [Hier ](https://1drv.ms/x/s!AlatAoDL7Bj8gQphJqE7FjIi4WC0?e=Q9fj0d)klicken für das Risikoregister
 
@@ -68,6 +68,6 @@
 3. **Vermindern**<span dir=""> – Eintrittswahrscheinlichkeit und/oder die Schadenshöhe des Risikos zu minimieren, darunter fallen Maßnahmen wie Coaching/Self Study</span>
 4. **<span dir="">Übertragen</span>** <span dir="">– Das Risiko wird an Dritte übertragen </span>
 
-<span dir="">Die Risiken und zugeordnete Risikomaßnahmen werden in dem Risikoregister in einer Exceldatei abgelegt und während des gesamten Projektablaufes überwacht, verfolgt, ergänzt und aktualisiert.</span>
+<span dir="">Die Risiken und zugeordnete Risikomaßnahmen werden in dem Risikoregister in einer Exceldatei (sorry Stefan) abgelegt und während des gesamten Projektablaufes überwacht, verfolgt, ergänzt und aktualisiert.</span>
 
 Risiken werden von Maßnahmen adressiert. Diese sind entweder gekennzeichnet und innerhalb des Excelworkplans auf Sheet "Maßnahmen" gelistet, oder sie sind direkt neben dem Risiko aufgeführt. Direkte Maßnahmen sind einem Verantwortlichen Owner und einem Datum der Durchführung zugeteilt.
