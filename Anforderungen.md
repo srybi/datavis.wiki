@@ -62,8 +62,8 @@ Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 |----|------|--------------|-------------|-----------|----|--------|--------------------|
 | US_302 | Speicherung des 3D-Modells | Als Vorbereiter will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | S | S | 2 | Team | - Möglichkeit ein 3D Modell abzuspeichern<br> - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. |
 | US_304 | Übersetzung der CAD Dateien | Als Vorbereiter will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | N/A | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
-| US_305 | Interpretation der .ffs Dateien lin Darstellung | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | 13 | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
-| US_306 | log Darstellung |  | S | M | 5 |  |  |
+| US_305 | Interpretation der .ffs Dateien in linearer Darstellung | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken linear darstellen zu können. | XL | M | 13 | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
+| US_306 | Interpretation der .ffs Dateien in logaritmischer Darstellung  | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken logaritmisch darstellen zu können. | S | M | 5 |  |  |
 
 ### Theme 4
 
@@ -72,8 +72,8 @@ Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 | US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | XS | S | 5 | Team | - Feldstärken über Toggle ein- und ausblendbar |
 | US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke angemessen groß (im Vergleich zur Realgröße) ist, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | S | M | 8 | Phillip Gentner | - (Optional) Beim initialen Laden deckt die angezeigt Feldstärke den gesamten Bildschrim ab <br> - Entfernt/Nähert sich der Nutzter von der dargestellten Antenne, wird die dargestellte Feldstärke kleiner/größer. |
 | US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | L | C | 1 | Phillip Gentner | Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung |
-| US_406 |  Parameter verschiedene Frequenzen Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | M | S | 5 | Tobias Mann | - Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider) |
-| US_407 | Parameter Tilt |  | S | M | 8 |  | von 204 |
+| US_406 |  Parameter verschiedene Frequenzen | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | M | S | 5 | Tobias Mann | - Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider) |
+| US_407 | Parameter Tilt |  | S | M | 8 |  Tobias Mann  |  |
 
 
 ### Theme 5
