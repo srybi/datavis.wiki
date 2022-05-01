@@ -8,3 +8,7 @@
 # Technologien
 - **[Sceneform](https://developers.google.com/sceneform)** ([Apache-2.0 License](https://www.apache.org/licenses/LICENSE-2.0))
 - **Programmiersprache:** Java
+
+
+# Fazit
+Aus der Sceneform Apache Lizenz ergeben sich keine weiteren Verpflichtungen(keine Copyleft).
