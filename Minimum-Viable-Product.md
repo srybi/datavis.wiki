@@ -40,12 +40,12 @@
 
 ### Theme 3
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
+| ID | Name |
+|----|------|
 | US_305 | Interpretation der .ffs Dateien in linearer Darstellung |
 
 ### Theme 4
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
+| ID | Name |
+|----|------|
 | US_404 | Skalierung der Feldstärke |
