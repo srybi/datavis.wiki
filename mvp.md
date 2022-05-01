@@ -1,4 +1,3 @@
-[[_TOC_]]
 
 ## Themes
 
@@ -10,7 +9,6 @@
 | T_2 | Integration der Daten in die App (Auswahl durch User oder automatisiert) | Team |
 | T_3 | Interpretation der Daten | Team |
 | T_4 | Interaktionen zwischen Antenne und Feldstärke | Team |
-| T_5 | Anzeige der Daten über Antenne und Feldstärke | Kunde |
 
 ## User Stories
 
