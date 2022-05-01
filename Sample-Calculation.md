@@ -1,0 +1,50 @@
+
+## Umrechung: Polarkoordinaten → kartesische Koordinaten
+
+![1920px-Kugelkoord-def.svg.png](SEP%20Do%20a%20sample%20calculation%20d7ea0f04468f406dba937124660c5acf/1920px-Kugelkoord-def.svg.png)
+
+![Bildschirmfoto 2022-05-01 um 18.54.29.png](SEP%20Do%20a%20sample%20calculation%20d7ea0f04468f406dba937124660c5acf/Bildschirmfoto_2022-05-01_um_18.54.29.png)
+
+## Intensität
+
+$$
+r = \sqrt[2]{ Re(\varphi)^2 + Im(\varphi)^2 + Re(\theta)^2 + Im(\theta)^2} 
+$$
+
+## Richtung der Polarisation und die dazugehörige Intensität
+
+---
+
+### Phi Richtung:
+
+$$
+r_\varphi = \sqrt[2]{ Re(\varphi)^2 + Im(\varphi)^2}    
+$$
+
+### Theta Richtung:
+
+$$
+r_\theta = \sqrt[2]{ Re(\theta)^2 + Im(\theta)^2}
+$$
+
+---
+
+![Beispielsdatensatz aus einer .ffs Datei](SEP%20Do%20a%20sample%20calculation%20d7ea0f04468f406dba937124660c5acf/Bildschirmfoto_2022-05-01_um_18.48.48.png)
+
+Beispielsdatensatz aus einer .ffs Datei
+
+### Gegebene Werte
+
+$$
+\varphi = 0.000 \newline \theta = 0.000 \newline Re(E_\theta) = -6.38457481e-04 \newline Im(E_\theta) = 2.62951339e-03 \newline Re(E_\varphi) = -6.38223195e-04 \newline Im(E_\varphi) = 2.62900861e-03
+$$
+
+## Berechnete Werte
+
+$$
+r = \sqrt[2]{ (-0,000638457481)^2 + (0,00262951339)^2 +  \newline (-0,000638223195)^2 + (0,00262900861)^2 }  = \sqrt[2]{ 0,000000407627955 + 0,000006914340668 + 0,000000407328847 + 0,000006911686271} = 0,003826353844 \newline 
+$$
+
+$$
+r_\varphi = \sqrt[2]{ (-0,000638223195)^2 + (0,00262900861)^2 }  = \sqrt[2]{ 0,000000407328847 + 0,000006911686271} = 0,002705367833 
+$$
