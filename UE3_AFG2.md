@@ -109,3 +109,7 @@ LS: Wir sollten mit Herrn Mann ruecksprache halten, welche daten ueber eine ante
 DK: Pro KPI eine Userstory <br>
 TH: Evtl als Epic aufnehmen <br>
 LS: Die Berechnung(falls noeting) als User Story in die Interpretation der ffs dateien
+
+| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
+|----|------|--------------|-------------|-----------|--------|--------------------|
+| US_30X | Berechnung von Parameter X | Als Kunde möchte ich, dass Paramter X aus der .ffs Datei berechnet wird, um ... | S | S | Leo | - Paramter X wird aus den Werten der .ffs Datei berechnet <br> - Paramter X wird für die gegebene .ffs Datei persistiert. - Die Persistierung erfolgt immer nach dem gleichen Schema, sodass die Visualisierung darauf zugreifen kann. |
