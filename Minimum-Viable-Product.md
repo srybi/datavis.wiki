@@ -17,12 +17,6 @@
 > - Erste Ziffer entspricht Nummer des zugehörigen Epics
 > - Ziffern 2 und 3 sind aufsteigend nummeriert
 
-> **Komplexität:** <br>Kleidergrößen(XS bis XXL)
-
-> **Priorität:** <br>M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
-
-> **Mögliche [Personas](./Personas) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
-
 ### Theme 1
 
 | ID | Name |
@@ -40,12 +34,12 @@
 
 ### Theme 3
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
+| ID | Name |
+|----|------|
 | US_305 | Interpretation der .ffs Dateien in linearer Darstellung |
 
 ### Theme 4
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
+| ID | Name |
+|----|------|
 | US_404 | Skalierung der Feldstärke |
