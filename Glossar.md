@@ -141,5 +141,21 @@ HIER BESCHREIBUNG
 </td>
 </tr>
 
+<tr>
+<td>Lineare Darstellung der Feld Stärke</td>
+<td>
+
+HIER BESCHREIBUNG
+</td>
+<td>
+
+<tr>
+<td>Logaritmische Darstellung der Feldstärke</td>
+<td>
+
+HIER BESCHREIBUNG
+</td>
+<td>
+
 </table>
 
