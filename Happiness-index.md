@@ -7,8 +7,8 @@
 | 14 Kick-off | :grin: | :grin: | :grin: | :blush: | :grin: |
 | 15 | :blush: | :blush: | :blush: | :blush: | :blush: |
 | 16 Ostern | :blush: | :blush: | :blush: | :blush:  | :blush: |
-| 17 UE2 Jour Fixe | :grin: |  |  | :grin: | :grin:  |
-| 18 |  |  |  |  |  |
+| 17 UE2 Jour Fixe: Anforderungen| :grin: | :blush: |  | :grin: | :grin:  |
+| 18 UE2 Jour Fixe: Analyse & Plannung|  |  |  |  |  |
 | 19 |  |  |  |  |  |
 | 20 |  |  |  |  |  |
 
