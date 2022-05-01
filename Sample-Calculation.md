@@ -1,9 +1,9 @@
 
 ## Umrechung: Polarkoordinaten → kartesische Koordinaten
 
-![1920px-Kugelkoord-def.svg.png](SEP%20Do%20a%20sample%20calculation%20d7ea0f04468f406dba937124660c5acf/1920px-Kugelkoord-def.svg.png)
+![Koordinaten](resources/Koordinaten_Formeln.png)
 
-![Bildschirmfoto 2022-05-01 um 18.54.29.png](SEP%20Do%20a%20sample%20calculation%20d7ea0f04468f406dba937124660c5acf/Bildschirmfoto_2022-05-01_um_18.54.29.png)
+![Kugel](resources/kugel.png)
 
 ## Intensität
 
@@ -29,7 +29,7 @@ r_\theta = \sqrt[2]{ Re(\theta)^2 + Im(\theta)^2}
 
 ---
 
-![Beispielsdatensatz aus einer .ffs Datei](SEP%20Do%20a%20sample%20calculation%20d7ea0f04468f406dba937124660c5acf/Bildschirmfoto_2022-05-01_um_18.48.48.png)
+![Beispielsdatensatz aus einer .ffs Datei](resources/Beispielsdatensatz.png)
 
 Beispielsdatensatz aus einer .ffs Datei
 
