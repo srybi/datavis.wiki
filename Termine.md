@@ -107,6 +107,15 @@
 </tr>
 
 <tr>
+<td>01.05.2022</td>
+<td>Teammeeting - Abschluss UE03</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_01.05.pdf)
+</td>
+</tr>
+
+<tr>
 <td>02.05.2022</td>
 <td>Ü3 Anforderungsanalyse und Planung</td>
 <td>
