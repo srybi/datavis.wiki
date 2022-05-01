@@ -39,7 +39,7 @@ r_\theta = \sqrt[2]{ Re(\theta)^2 + Im(\theta)^2}
 ### Gegebene Werte
 
 ```math
-\varphi = 0.000 \newline \theta = 0.000 \newline Re(E_\theta) = -6.38457481e-04 \newline Im(E_\theta) = 2.62951339e-03 \newline Re(E_\varphi) = -6.38223195e-04 \newline Im(E_\varphi) = 2.62900861e-03
+\varphi = 0.000 \newline \bold{\theta} = 0.000 \newline Re(E_\theta) = -6.38457481e-04 \newline Im(E_\theta) = 2.62951339e-03 \newline Re(E_\varphi) = -6.38223195e-04 \newline Im(E_\varphi) = 2.62900861e-03
 ```
 
 ### Berechnete Werte
