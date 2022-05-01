@@ -7,9 +7,9 @@
 
 ## Intensität
 
-$$
+```math
 r = \sqrt[2]{ Re(\varphi)^2 + Im(\varphi)^2 + Re(\theta)^2 + Im(\theta)^2} 
-$$
+```
 
 ## Richtung der Polarisation und die dazugehörige Intensität
 
@@ -17,15 +17,15 @@ $$
 
 ### Phi Richtung:
 
-$$
+```math
 r_\varphi = \sqrt[2]{ Re(\varphi)^2 + Im(\varphi)^2}    
-$$
+```
 
 ### Theta Richtung:
 
-$$
+```math
 r_\theta = \sqrt[2]{ Re(\theta)^2 + Im(\theta)^2}
-$$
+```
 
 ---
 
@@ -35,16 +35,16 @@ Beispielsdatensatz aus einer .ffs Datei
 
 ### Gegebene Werte
 
-$$
+```math
 \varphi = 0.000 \newline \theta = 0.000 \newline Re(E_\theta) = -6.38457481e-04 \newline Im(E_\theta) = 2.62951339e-03 \newline Re(E_\varphi) = -6.38223195e-04 \newline Im(E_\varphi) = 2.62900861e-03
-$$
+```
 
 ## Berechnete Werte
 
-$$
-r = \sqrt[2]{ (-0,000638457481)^2 + (0,00262951339)^2 +  \newline (-0,000638223195)^2 + (0,00262900861)^2 }  = \sqrt[2]{ 0,000000407627955 + 0,000006914340668 + 0,000000407328847 + 0,000006911686271} = 0,003826353844 \newline 
-$$
+```math
+r = \sqrt[2]{ (-0,000638457481)^2 + (0,00262951339)^2 +  \newline (-0,000638223195)^2 + (0,00262900861)^2 } \newline = \sqrt[2]{ 0,000000407627955 + 0,000006914340668 + 0,000000407328847 + 0,000006911686271} = 0,003826353844 \newline 
+```
 
-$$
+```math
 r_\varphi = \sqrt[2]{ (-0,000638223195)^2 + (0,00262900861)^2 }  = \sqrt[2]{ 0,000000407328847 + 0,000006911686271} = 0,002705367833 
-$$
+```
