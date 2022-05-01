@@ -11,6 +11,7 @@ Platzierung der Antenne auf einer vertikalen Ebene (z.B. Wand). Ich schätze, da
 
 DK: In neue Userstory auslagern
 TH: Neue User Story, sehr geringe Prio und Kompl
+LS: +1
 
 ## US_105
 
@@ -29,7 +30,8 @@ Eventuell muss hier der Begriff komplett angepasst werden (siehe [Protokoll 26.0
 Ich glaube, dass das Aktzenpanzkriterium *(Optional) Der Nutzer kann sowohl Schleier- aus auch Punktdarstellung gleichzeitig anzeigen* die Anforderung selber sprengt. Entweder wir löschen diesen Aktzeptanz punkt oder lagern diesen in eine neue UserStory aus.
 
 DK: In neue Userstory auslagern (Punkte, Schleier und Pfeile)
-TH: Same
+TH: Same <br>
+LS: ggf. müssen wir das anpassen auf die Erkenntnisse aus dem letzten Kundengespräch. Möglichkeit: 3 darstellungsmodi/User stories: Globus mit Farben(Intensität), Verformter Globus mit Farben(Intensität), Verformter Globus mit Farben(Richtung der Polarisation), ?noch etwas?
 
 ## US_107
 
@@ -43,7 +45,9 @@ Die Überschneidung der Antennen bzw. deren Feldstärken muss auf jeden Fall aus
 > Eventuell sogar in zwei UserStories
 
 DK: In neue Userstory auslagern
-TH: Wir können eine Überschneidung mit grafischem Effekt als User Story anlegen. Dann bitte aber mit Low Prio und Hohe Komplexität
+TH: Wir können eine Überschneidung mit grafischem Effekt als User Story anlegen. Dann bitte aber mit Low Prio und Hohe Komplexität <br>
+LS: Ueberschneidung wie vorgeschlagen auslagern
+
 
 
 ## US_201
@@ -65,7 +69,9 @@ Um welches Modell/Tilt es sich handelt sollte im Dateinamen stehen.
 Ales andere wird komplexer. 
 
 oder in US_302 wird die Speicherung der Modelle erwähnt. 
-Mann kann evtl. beim Speichen extra Datan mitgemen: Tilt, Frequenz etc. 
+Mann kann evtl. beim Speichen extra Datan mitgemen: Tilt, Frequenz etc.  <br>
+
+LS: noch ergänzend: Beim Upload der Daten könnte man dem Nutzer ermöglichen, zu wählen zu welcher Antenne er die Feldstärke zuordnen will und welchen Parameter diese Datei behandelt(Tilt, etc.)
 
 ## US_204
 
@@ -76,18 +82,21 @@ Wahrscheinlich müssen wir hier je nach Parameter eine eigene UserStory definier
 
 > Zusammenhand mit US_406
 
-DK: Pro Paramater eine Userstory 
+DK: Pro Paramater eine Userstory <br>
+LS: +1
 
 ## Thema 3 & 4
 
 Find ich soweit alles okay.
 
 # US_405
-DK: Logaritmische und Lineare Ansicht jeweils in Userstorys aufteilen,
-TH: Würde sagen Linear als Basis, dann Log als extra Userstory
+DK: Logaritmische und Lineare Ansicht jeweils in Userstorys aufteilen, <br>
+TH: Würde sagen Linear als Basis, dann Log als extra Userstory <br>
+LS: Die log bzw lin skalierung sollte auch in dem theme zur interpretation auftauchen, e.g.: Logarithmische Interpretation und Lineare Interpretation . 2 User Stories. In Theme 4 nur eine Story zum wechseln der ansichten
 
 # US_502
 DK: Pro Dasis Datei einen UserStory 
+LS: Wir sollten mit Herrn Mann ruecksprache halten, welche daten ueber eine antenne anzeigenswert sind.
 
 # US_503
 
@@ -97,5 +106,6 @@ DK: Pro Dasis Datei einen UserStory
 |----|------|--------------|-------------|-----------|--------|--------------------|
 | US_504 | Farbliche Darstellung der KPIs | Als Nutzer möchte ich die angezeigten KPIs abhängig von ihrer Qualität farblich gekennzeichnet haben, um diese intuitive beurteilen zu können | M | C | Tobias Mann | Hier könnten dann die Grenzwerte der Farben rein  |
 
-DK: Pro KPI eine Userstory
-TH: Evtl als Epic aufnehmen
+DK: Pro KPI eine Userstory <br>
+TH: Evtl als Epic aufnehmen <br>
+LS: Die Berechnung(falls noeting) als User Story in die Interpretation der ffs dateien
