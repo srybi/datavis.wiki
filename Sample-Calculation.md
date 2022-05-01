@@ -1,9 +1,14 @@
+[[TOC]]
+
 
 ## Umrechung: Polarkoordinaten → kartesische Koordinaten
 
-![Koordinaten](resources/Koordinaten_Formeln.png)
+<img src="resources/Koordinaten_Formeln.png" width="50%" />
 
-![Kugel](resources/kugel.png)
+
+## Kartesisches Koordinatensystem
+
+<img src="resources/kugel.png" width="50%" />
 
 ## Intensität
 
@@ -12,8 +17,6 @@ r = \sqrt[2]{ Re(\varphi)^2 + Im(\varphi)^2 + Re(\theta)^2 + Im(\theta)^2}
 ```
 
 ## Richtung der Polarisation und die dazugehörige Intensität
-
----
 
 ### Phi Richtung:
 
@@ -27,11 +30,11 @@ r_\varphi = \sqrt[2]{ Re(\varphi)^2 + Im(\varphi)^2}
 r_\theta = \sqrt[2]{ Re(\theta)^2 + Im(\theta)^2}
 ```
 
----
+## Beispielsdatensatz aus einer .ffs Datei
 
 ![Beispielsdatensatz aus einer .ffs Datei](resources/Beispielsdatensatz.png)
 
-Beispielsdatensatz aus einer .ffs Datei
+
 
 ### Gegebene Werte
 
@@ -39,7 +42,7 @@ Beispielsdatensatz aus einer .ffs Datei
 \varphi = 0.000 \newline \theta = 0.000 \newline Re(E_\theta) = -6.38457481e-04 \newline Im(E_\theta) = 2.62951339e-03 \newline Re(E_\varphi) = -6.38223195e-04 \newline Im(E_\varphi) = 2.62900861e-03
 ```
 
-## Berechnete Werte
+### Berechnete Werte
 
 ```math
 r = \sqrt[2]{ (-0,000638457481)^2 + (0,00262951339)^2 +  \newline (-0,000638223195)^2 + (0,00262900861)^2 } \newline = \sqrt[2]{ 0,000000407627955 + 0,000006914340668 + 0,000000407328847 + 0,000006911686271} = 0,003826353844 \newline 
