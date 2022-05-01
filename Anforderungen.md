@@ -48,40 +48,41 @@ Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 
 ### Theme 2
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
-| US_201 | Hochladen von Rohdaten | Als Vorbereiter will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | S | M | Tobias Mann | - Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br> - Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br> - Der Nutzer kann mehrere Dateien auf einmal auswählen <br> - Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können <br> - Es gibt die Möglichkeit mehrere .ffs Dateien pro Antennenmodell hochzuladen. |
-| US_202 | Nutzung ohne Rohdaten | Als Nutzer will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | S | C | Team | - Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken<br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
-| US_204 | Einstellung von Parametern | Als Präsentator will ich die Parameter der angezeigten Feldstärke anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | L-XL | C | Team  | - Die Parameter erscheinen erst, wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App stehen eine begrenzte Auswahl an Parameter zur Verfügung, die durch Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern |
+
+| ID | Name | Beschreibung | Komplexität | Priorität | SP | Quelle | Akzeptanzkriterien |
+|----|------|--------------|-------------|-----------|----|--------|--------------------|
+| US_201 | Hochladen von Rohdaten | Als Vorbereiter will ich Rohdaten in die App hochladen, um diese visuell darzustellen. | S | M | 2 | Tobias Mann | - Der Nutzer kann Dateien die auf dem Speicher des Smartphones liegen auswählen <br> - Es werden nur bestimmte Dateiformate zugelassen (.stp, .ffs) <br> - Der Nutzer kann mehrere Dateien auf einmal auswählen <br> - Die App speichert den Pfad zu diesen Dateien um sie übersetzen zu können <br> - Es gibt die Möglichkeit mehrere .ffs Dateien pro Antennenmodell hochzuladen. |
+| US_202 | Nutzung ohne Rohdaten | Als Nutzer will ich keine Rohdaten in die App hochladen müssen, um die App zu benutzen. | S | C | 3 | Team | - Die App bietet eine vordefinierte Auswahl an Antennen und ihren zugeordneten Feldstärken<br>- Der Nutzer kann seine Auswahl treffen und die Antenne zusammen mit ihrer Feldstärke betrachten |
+| US_204 | Einstellung von Parametern | Als Präsentator will ich die Parameter der angezeigten Feldstärke anpassen, um die Änderung der Feldstärke bei verschiedenen Parametern zu vergleichen. | L-XL | C | 8 | Team  | - Die Parameter erscheinen erst, wenn bereits eine Antenne mit ihrer Feldstärke dargestellt ist <br> - In der App stehen eine begrenzte Auswahl an Parameter zur Verfügung, die durch Interaktion angepasst werden können <br> - Die Feldstärke der ausgewählten Antenne verändert sich anhand der Interaktion mit den Parametern |
 
 
 ### Theme 3
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
-| US_302 | Speicherung des 3D-Modells | Als Vorbereiter will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | S | S | Team | - Möglichkeit ein 3D Modell abzuspeichern<br> - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. |
-| US_304 | Übersetzung der CAD Dateien | Als Vorbereiter will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
-| US_305 | Interpretation der .ffs Dateien lin Darstellung | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
-| US_306 | log Darstellung |  | S | M |  |  |
+| ID | Name | Beschreibung | Komplexität | Priorität | SP | Quelle | Akzeptanzkriterien |
+|----|------|--------------|-------------|-----------|----|--------|--------------------|
+| US_302 | Speicherung des 3D-Modells | Als Vorbereiter will ich das generierte 3D Modell abspeichern können, um lange Renderingzeiten zu vermeiden. | S | S | 2 | Team | - Möglichkeit ein 3D Modell abzuspeichern<br> - Möglichkeit ein gespeichertes 3D Modell aus dem lokalen Speicher darzustellen. |
+| US_304 | Übersetzung der CAD Dateien | Als Vorbereiter will ich, dass die CAD Dateien übersetzt werden, um die Antennen darstellen zu können. | L | S | N/A | Team | - CAD/.step Datein müssen aus dem lokalen Speicher auswählbar sein. <br>- Die App muss .step Datein direkt in eine Darstellbare Form (.glb) konvertieren können. |
+| US_305 | Interpretation der .ffs Dateien lin Darstellung | Als Vorbereiter will ich, dass die .ffs Dateien interpretiert werden, um die Feldstärken darstellen zu können. | XL | M | 13 | Team | - .ffs Datein müssen aus dem lokalen Speicher auswählbar sein. <br> - Die App muss die .ffs Datein direkt in eine Darstellbare Form konvertieren können. |
+| US_306 | log Darstellung |  | S | M | 5 |  |  |
 
 ### Theme 4
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
-| US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | XS | S | Team | - Feldstärken über Toggle ein- und ausblendbar |
-| US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke angemessen groß (im Vergleich zur Realgröße) ist, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | S | M | Phillip Gentner | - (Optional) Beim initialen Laden deckt die angezeigt Feldstärke den gesamten Bildschrim ab <br> - Entfernt/Nähert sich der Nutzter von der dargestellten Antenne, wird die dargestellte Feldstärke kleiner/größer. |
-| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | L | C | Phillip Gentner | Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung |
-| US_406 |  Parameter verschiedene Frequenzen Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | M | S | Tobias Mann | - Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider) |
-| US_407 | Parameter Tilt |  | S | M |  | von 204 |
+| ID | Name | Beschreibung | Komplexität | Priorität | SP | Quelle | Akzeptanzkriterien |
+|----|------|--------------|-------------|-----------|----|--------|--------------------|
+| US_401 | Deaktivierbarkeit der Feldstärke | Als Nutzer will ich die Darstellung der Feldstärken an- und ausschalten, um auch die Antenne alleine betrachten zu können. | XS | S | 5 | Team | - Feldstärken über Toggle ein- und ausblendbar |
+| US_404 | Skalierung der Feldstärke | Als Nutzer will ich, dass die Darstellung der Feldstärke angemessen groß (im Vergleich zur Realgröße) ist, um jederzeit einen ganzheitlichen Überblick über die Feldstärke zu haben. | S | M | 8 | Phillip Gentner | - (Optional) Beim initialen Laden deckt die angezeigt Feldstärke den gesamten Bildschrim ab <br> - Entfernt/Nähert sich der Nutzter von der dargestellten Antenne, wird die dargestellte Feldstärke kleiner/größer. |
+| US_405 | Logarithmische und Lineare Darstellung | Als Nutzer will ich zwischen einer linearen und logarithmischen Darstellung der Feldstärke wechseln, um die Ausbreitung der Feldstärke in verschiedenen Situationen effektiv darstellen zu können. | L | C | 1 | Phillip Gentner | Unmittelbarer, über Toggle gesteuerter Wechsel zwischen linearer und logarithmischer Darstellung |
+| US_406 |  Parameter verschiedene Frequenzen Mehrere Feldstärken pro Antenne | Als Nutzer will ich zu einer Antenne mehrere zugehörige Feldstärken anzeigen können, um verschiedenen Feldstärken einer Antenne visuell zu vergleichen. | M | S | 5 | Tobias Mann | - Einer Antenne können mehrere .ffs-Datein zugeordnet werden <br>- Durch eine Interaktion kann zwischen den verschiedenen Feldstärken gewechselt werden (Slider) |
+| US_407 | Parameter Tilt |  | S | M | 8 |  | von 204 |
 
 
 ### Theme 5
 
-| ID | Name | Beschreibung | Komplexität | Priorität | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|--------|--------------------|
-| US_501 | Anweisungen in der App | Als Kunde will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | Team | - Es gibt eine Hilfe Funktion, die den Kunden bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
-| US_502 | Basisdaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | M | S | Team | - Es ist ein Info Icon vorhanden.<br> - Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br> - Duale Darstellung von Feldstärke und Metadaten <br> - Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt. |
-| US_503 & E_1 | Perfomance Indikatoren | Als Nutzer will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | L | C | Team | - Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br> - Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz) <br> - Die KPIs werden je nach Qualität eingefärbt  <br>- Die KPIs können ein- und ausgeblendet werden |
+| ID | Name | Beschreibung | Komplexität | Priorität | SP | Quelle | Akzeptanzkriterien |
+|----|------|--------------|-------------|-----------|----|--------|--------------------|
+| US_501 | Anweisungen in der App | Als Kunde will ich Anweisung/Hinweis erhalten, um zu wissen wie die Applikation bedient werden muss. | S | S | 1 | Team | - Es gibt eine Hilfe Funktion, die den Kunden bei der Bedienung der App unterstützt.- Zum jedem wesentlichen Interaktionselement existiert ein Tooltip |
+| US_502 | Basisdaten von Antenne und Feldstärke | Als Nutzer will ich Daten über die Objekte angezeigt bekommen, um bei Bedarf schnell Informationen zu den angezeigten Objekten zu erhalten. | M | S | 2 | Team | - Es ist ein Info Icon vorhanden.<br> - Beim Klick auf das Info Icon werden dem Nutzer Daten über die aktuell angezeigte Antenne sowie Feldstärke angezeigt <br> - Duale Darstellung von Feldstärke und Metadaten <br> - Es werden Daten wie: Modell der Antenne, Sendeleistung, Frequenz, etc. angezeigt. |
+| US_503 & E_1 | Perfomance Indikatoren | Als Nutzer will ich die KPIs: Gauge Länge, Winkel, Peak und den Gain sehen, um die Effektivität der Antenne und deren Feldstärke beurteilen zu können. | L | C | N/A | Team | - Die App kann KPIs der gerade angezeigten Feldstärke anzeigen <br> - Die KPIs ändern sich abhänging von der dargestellten Feldstärke (Änderung der Frequenz) <br> - Die KPIs werden je nach Qualität eingefärbt  <br>- Die KPIs können ein- und ausgeblendet werden |
 
 ## Nichtfunktionale Anforderungen:
 
