@@ -19,6 +19,7 @@ LS: +1
 Signalstärke -> Feldstärke
 
 TH: Stimme zu, Feldstärke ist professioneller
+
 DK: Aufteilen nach Sphere, Schleier und Vektoren
 
 
