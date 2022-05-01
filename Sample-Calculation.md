@@ -35,7 +35,7 @@ Beispielsdatensatz aus einer .ffs Datei
 
 ### Gegebene Werte
 
-``math
+```math
 \varphi = 0.000 \newline \theta = 0.000 \newline Re(E_\theta) = -6.38457481e-04 \newline Im(E_\theta) = 2.62951339e-03 \newline Re(E_\varphi) = -6.38223195e-04 \newline Im(E_\varphi) = 2.62900861e-03
 ```
 
