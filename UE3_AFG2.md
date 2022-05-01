@@ -20,6 +20,8 @@ Signalstärke -> Feldstärke
 
 TH: Stimme zu, Feldstärke ist professioneller
 
+DK: Aufteilen nach Sphere, Schleier und Vektoren
+
 
 Eventuell muss hier der Begriff komplett angepasst werden (siehe [Protokoll 26.04.](./meeting_minutes/Meeting_Minutes_26.04.pdf))
 
