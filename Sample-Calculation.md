@@ -1,14 +1,14 @@
 [[_TOC_]]
 
 
-## Umrechung: Polarkoordinaten → kartesische Koordinaten
-
-<img src="resources/Koordinaten_Formeln.png" width="50%" />
-
-
 ## Kartesisches Koordinatensystem
 
-<img src="resources/kugel.png" width="50%" />
+<img src="resources/kugel.png" width="40%" />
+
+## Umrechung: Polarkoordinaten → kartesische Koordinaten
+
+<img src="resources/Koordinaten_Formeln.png" width="40%" />
+
 
 ## Intensität
 
