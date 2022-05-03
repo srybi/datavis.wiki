@@ -27,7 +27,10 @@ Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 
 > **Priorität:** <br>M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
 
-> **Storyoints:** Je nach Aufwand wurden Storypoints(SP) nach fibonacci (1, 2, 3, 5, 8, 13, 21, 34, 55) vergeben. 
+> **Storyoints:**
+> - Je nach Aufwand wurden Storypoints (SP) nach Fibonacci (1, 2, 3, 5, 8, 13) vergeben.
+> - Als Mittelwert dient die US_101
+> - **Komplexität != Aufwand**, da eine US mit geringer Komplexität, trotzt dem einen hohen Aufwand benötigen kann.
 
 > **Mögliche [Personas](./Personas) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
 
