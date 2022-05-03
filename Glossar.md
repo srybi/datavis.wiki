@@ -85,7 +85,18 @@ Binäres glTF für schnellere Ladezeiten
 "Graphics Language Transmission Format" <br/> Lizenzfreie Spezifikation für die effiziente Übertragung und das Laden von 3D-Szenen und -Modellen durch Engines und Anwendungen
 </td>
 <td>
+
 [glTF-Link](https://www.khronos.org/gltf/)
+
+</td>
+</tr>
+
+<tr>
+<td>HPBW</td>
+<td>Half Power Beam Widht</td>
+<td>
+
+[Beschreibung](https://www.everythingrf.com/community/what-is-half-power-beam-width)
 </td>
 </tr>
 <tr>
