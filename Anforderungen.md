@@ -3,7 +3,8 @@
 
 Anforderungen im PDF Format: [ Stand 23.04.](resources/Anforderungen_23.04.pdf) <br>
 Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
-
+## Disclaimer
+Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, da wir im Laufe des Projektes bzw. besonders im Laufe der Entwicklung sicherlich einiges anpassen müssen. Alle Anpassungen werden jedoch in einem der Jourfixe genauer erläutert.
 ## Themes
 
 > IDs der Themes: Prefix 'T\_' Aufsteigend Nummeriert
@@ -27,7 +28,10 @@ Anmerkungen zur Überarbeitung: [Übung 3, Aufgabe 2](UE3_AFG2)
 
 > **Priorität:** <br>M/S/C/W - MoSCoW (Must have, Should have, Could have, Won't have)
 
-> **Storyoints:** Je nach Aufwand wurden Storypoints(SP) nach fibonacci (1, 2, 3, 5, 8, 13, 21, 34, 55) vergeben. 
+> **Storyoints:**
+> - Je nach Aufwand wurden Storypoints (SP) nach Fibonacci (1, 2, 3, 5, 8, 13) vergeben.
+> - Als Mittelwert dient die US_101
+> - **Komplexität != Aufwand**, da eine US mit geringer Komplexität, trotzt dem einen hohen Aufwand benötigen kann.
 
 > **Mögliche [Personas](./Personas) der Beschreibungen:** <br> Präsenter, Kunde, Vorbereiter, Nutzer (= Präsenter oder Kunde)
 
