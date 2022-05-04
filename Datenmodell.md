@@ -10,7 +10,7 @@
 | Attribut | Attributtyp | Beschreibung |
 | -------- | --------- | -------- |
 | Feld_ID | ID | Automatisch generierter Wert |
-| Messwerte | Menge an .ffs Zeile | |
+| Messwerte | Liste an .ffs Zeilen | |
 | kartesische Koordinaten | Eine Menge an Punkten im 3D Raum | Wird aus den Messwerten berechnet |
 | Intensität | Double | |
 | Frequenz | Hertz | |
@@ -40,4 +40,4 @@
 ## Zustandsdiagramm
 **Feldstärke:**
 
-RAW -> Interpretiert -> Dargestellt
+![Feldstärken_Zustandsdiagramm](resources/diagrams/DM_Zustandsdiagramm_ffs.drawio.png)
