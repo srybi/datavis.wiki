@@ -1,8 +1,7 @@
-## Standup am 30.03
-
-- Vorzeigen Ergebnisse zur Präsentation
-- Absprache zur Präsentation
-- Kundengespräch vorbereitet
+## Besprechung 04.05
+- Neues Label im Dev-Board: **Redo**, als Auffangbecken für Issues die nicht im Spring n abgeschlossen werden konnten und im Sprint n+1 wieder aufgenommen werden. 
+- Tobias Mann muss die Korrektheit der fachlichen Daten/Attributstype bestätigen
+- Tasslio macht fertig, siehe Issue !28
 
 ## Besprechung 02.05
 
@@ -11,3 +10,10 @@ Dominik, Leo, Tassilo
 - Brainstorming, siehe [Miro-Board](https://miro.com/welcomeonboard/aUlaTGJTQ3hlRlVrQUdiRkM4UnZ5S2FsQU56QVdmTTJ6ZTJnUmRIUU5weFJwUGMwQkZBOXRiUmhuMEtTYVJHdHwzNDU4NzY0NTIxNDI5ODAxODIy?share_link_id=828847785935)
 - Festlegen Packagestruktur
 - Vorbereitung Teammeeting
+
+
+## Standup am 30.03
+
+- Vorzeigen Ergebnisse zur Präsentation
+- Absprache zur Präsentation
+- Kundengespräch vorbereitet
