@@ -7,8 +7,8 @@
 | 14 Kick-off | :grin: | :grin: | :grin: | :blush: | :grin: |
 | 15 | :blush: | :blush: | :blush: | :blush: | :blush: |
 | 16 Ostern | :blush: | :blush: | :blush: | :blush:  | :blush: |
-| 17 UE2 Jour Fixe: Anforderungen| :grin: | :blush: | :blush: | :blush: | :grin:  |
-| 18 UE2 Jour Fixe: Analyse & Plannung|  |  |  |  |  |
+| 17 Analyse & Plannung| :neutral_face: | :blush: | :blush: | :blush: | :grin:  |
+| 18 Datenmodell und erste Story| :blush: |  |  |  |  |
 | 19 |  |  |  |  |  |
 | 20 |  |  |  |  |  |
 
