@@ -1,4 +1,6 @@
-> Alle hiervorkommenden Fachbegriffe werden genauer im [Glossar](Glossar.md) definiert.
+> Hier genannte Fachbegriffe werden hinsichtlich ihrer fachlichen Bedeutung im [Glossar](Glossar.md) genauer ausgeführt.
+> 
+[[_TOC_]]
 
 # Überblicksdiagramm
 
@@ -10,14 +12,14 @@
 | Attribut | Attributtyp | Beschreibung |
 | -------- | --------- | -------- |
 | Feld_ID | ID | Automatisch generierter Wert |
-| Messwerte | Liste an .ffs Zeilen | |
+| Messwerte | Liste an .ffs Zeilen | siehe [Beispieldatensätze](Sample-Calculation.md#beispielsdatensatz-aus-einer-ffs-datei)|
 | kartesische Koordinaten | Eine Menge an Punkten im 3D Raum | Wird aus den Messwerten berechnet |
-| Intensität | Double | |
-| Frequenz | Hertz | |
-| Tilt | Winkel |  |
-| HPBW | Winkel |  |
-| Gain | Double |  |
-| RAS-Metadaten | Tripel von Watt | |
+| Intensität | Eine Menge an Skalaren | Aus Messwerten berechneter Skalar zur Einfärbung der Koordinaten|
+| Frequenz | Hertz | Einzelner, der Feldstärke zugeordneter Wert |
+| Tilt | Winkel | Einzelner, der Feldstärke zugeordneter Wert  |
+| HPBW | Winkel | Aus Messwerten berechneter Winkel |
+| Gain | Double | Aus Messwerten berechneter Wert |
+| RAS-Metadaten | Tripel von Watt | Aus .ffs Datei übernommene Daten; <br> Radiated, Accepted, Stimulated Power; <br> gemessen jeweils in Watt|
 
 ### Antenne
 
@@ -31,10 +33,10 @@
 | -------- | --------- | -------- |
 | ID | String | Fachliche Identität |
 | .ffs Zeilen | Phi : Double <br> Theta: Double <br> Re(E_Theta): BigDecimal <br> Im(E_Theta): BigDecimal <br> Re(E_Phi): BigDecimal <br> Im(E_Phi): BigDecimal | siehe [Beispieldatensätze](Sample-Calculation.md#beispielsdatensatz-aus-einer-ffs-datei) |
-| Punkten im 3D Raum | x : Double <br> y : Double <br> z : Double  | (mögliche Einschränkung ?!) |
-| Hertz | BigDecimal | (mögliche Einschränkung ?!) |
-| Winkel | Double | (mögliche Einschränkung ?!) |
-| Watt | BigDecimal | (mögliche Einschränkung ?!) | 
+| Punkten im 3D Raum | x : Double <br> y : Double <br> z : Double  | (mögliche Einschränkung tbd) |
+| Hertz | BigDecimal | (mögliche Einschränkung tbd) |
+| Winkel | Double | <360° |
+| Watt | BigDecimal | (mögliche Einschränkung tbd) | 
 
 
 ## Zustandsdiagramm
