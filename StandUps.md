@@ -1,7 +1,7 @@
 ## Besprechung 04.05
 - Neues Label im Dev-Board: **Redo**, als Auffangbecken für Issues die nicht im Spring n abgeschlossen werden konnten und im Sprint n+1 wieder aufgenommen werden. 
 - Tobias Mann muss die Korrektheit der fachlichen Daten/Attributstype bestätigen
-- Tasslio macht fertig, siehe Issue !28
+- Tassilo vervollständigt Glossar zusammen mit issue 28
 
 ## Besprechung 02.05
 
