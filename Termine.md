@@ -135,6 +135,17 @@
 </td>
 </tr>
 <tr>
+
+<tr>
+<td>07.05.2022</td>
+<td>Teemmeeting - Wöchentliche Absprache </td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_07.05.pdf)
+</td>
+</tr>
+<tr>
+
 <td>09.05.2022</td>
 <td>Ü4 Datenmodell, erste Story</td>
 <td>
