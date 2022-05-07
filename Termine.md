@@ -141,7 +141,7 @@
 <td>Teemmeeting - Wöchentliche Absprache </td>
 <td>
 
-[Protokoll](meeting_minutes/Meeting_Minutes_07.05.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_07.05 Teammeeting.pdf)
 </td>
 </tr>
 <tr>
