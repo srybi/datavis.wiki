@@ -64,21 +64,21 @@ Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-Hist
 
 ## 5.0 Teamwork
 
-Die Dokumente sind sichtbar zu verlinken, damit man schnell und einfach auf sie zugreifen kann
+- Die Dokumente sind sichtbar zu verlinken, damit man schnell und einfach auf sie zugreifen kann
 
 
-Falls ein Teammitglied bei einem Meeting oder Standup nicht teilnehmen konnte, wird er zeitnahe über Discord über den (neuen) Stand des Projektes informiert.
+- Falls ein Teammitglied bei einem Meeting oder Standup nicht teilnehmen konnte, wird er zeitnahe über Discord über den (neuen) Stand des Projektes informiert.
 
-Die zum JF-fertigzustellende Arbeit ist spätestens am Samstag der Woche zu besprechen, damit eventuelle Änderungen bis zu einem finalen Review spätestens am Sonntag durchgeführt werden können.
+- Die zum JF-fertigzustellende Arbeit ist spätestens am Samstag der Woche zu besprechen, damit eventuelle Änderungen bis zu einem finalen Review spätestens am Sonntag durchgeführt werden können.
 
 
-Es wird zwischen Teammeetings, Besprechungen und Standups unterschieden:
+- Es wird zwischen Teammeetings, Besprechungen und Standups unterschieden:
 
-Teammeetings erfordern normalerweise die Anwesenheit aller und werden mit normalem Protokoll geführt.
+_Teammeetings _erfordern normalerweise die Anwesenheit aller und werden mit normalem Protokoll geführt. 
  
-Besprechungen sind terminierte und spontan entstandene Meetings zwischen zwei oder mehr Mitgliedern. Sie werden stichpunktartig in "Standups" festgehalten
+_Besprechungen _sind terminierte und spontan entstandene Meetings zwischen zwei oder mehr Mitgliedern. Sie werden stichpunktartig in "Standups" festgehalten
 
-Standups sind 15-minütige agile Meetings. Mitglieder präsentieren kurz ihre geleistete Arbeit und halten den Stand selbständig in "Standups" fest.
+_Standups _sind 15-minütige agile Meetings. Mitglieder präsentieren kurz ihre geleistete Arbeit und halten den Stand selbständig in "Standups" fest.
 
 
 
