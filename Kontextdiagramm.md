@@ -1,5 +1,3 @@
-##  Kontextdiagram
-
 Hauptquelle der Feldstärkedaten ist die Simulationssoftware Simulia CST.\
 Hauptquelle der CAD Daten ist die Produktdesignsoftware PTC Creo. \
 Beide Datenformate können im [Repository](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/tree/prod/Data) eingesehen werden.

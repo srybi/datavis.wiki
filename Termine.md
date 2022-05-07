@@ -119,10 +119,33 @@
 <td>02.05.2022</td>
 <td>Ü3 Anforderungsanalyse und Planung</td>
 <td>
-[Roadmap](presentations/02.05 Roadmap.pdf)
+
+[Roadmap](presentations/02.05%20Roadmap.pdf)
+
+[Protokoll](meeting_minutes/Meeting_Minutes_02.05.pdf)
+</td>
+</tr>
+
+<tr>
+<td>03.05.2022</td>
+<td>Teemmeating - Start der Übung 4</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_03.05.pdf)
 </td>
 </tr>
 <tr>
+
+<tr>
+<td>07.05.2022</td>
+<td>Teemmeeting - Wöchentliche Absprache </td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_07.05 Teammeeting.pdf)
+</td>
+</tr>
+<tr>
+
 <td>09.05.2022</td>
 <td>Ü4 Datenmodell, erste Story</td>
 <td>
