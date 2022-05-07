@@ -12,7 +12,7 @@
 ##### Technisch
 * [Anforderungen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Anforderungen)
 * [MVP](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Minimum-Viable-Product)
-* Datenmodell
+* [Datenmodell](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/datenmodell)
 * [Kontextdiagramm](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Kontextdiagramm)
 * [Formeln und Beispiele](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Sample-Calculation)
 * [Glossar](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
