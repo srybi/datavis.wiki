@@ -8,7 +8,7 @@
 | 15 | :blush: | :blush: | :blush: | :blush: | :blush: |
 | 16 Ostern | :blush: | :blush: | :blush: | :blush:  | :blush: |
 | 17 Analyse & Plannung| :neutral_face: | :blush: | :blush: | :blush: | :grin:  |
-| 18 Datenmodell und erste Story| :blush: | :blush: |  |  |  |
+| 18 Datenmodell und erste Story| :blush: | :blush: |  |  | :grin: |
 | 19 |  |  |  |  |  |
 | 20 |  |  |  |  |  |
 
