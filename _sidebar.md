@@ -18,6 +18,10 @@
 * [Glossar](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Glossar)
 * [Rahmenbedingungen und Technologien](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Technisch/Rahmenbedingungen-und-Technologien)
 
+### Entwicklung
+
+* [Technischer Durchstich](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Technischer-Durchstich)
+
 #### **Teamwork**
 
 * [Kontaktdaten](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/home#team)
