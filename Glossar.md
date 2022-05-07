@@ -12,7 +12,9 @@ Weitere technische Beschreibungen und Formeln im Zusammenhang mit .ffs Dateien s
 <tr>
 <td> 
 
-$\theta$ Theta
+```math
+\theta \vartheta
+```
 
 </td>
 <td>
@@ -24,7 +26,10 @@ Zenit-Winkel der Sphärenkoordinaten
 <tr>
 <td>
 
-$\phi$ Phi
+```math
+\phi \varphi
+``` 
+
 
 </td>
 <td>
@@ -180,7 +185,7 @@ Deutsch: Strahlungsintensität oder: Intensität
 Die Intensity in einer bestimmten Richtung ist definiert als die von einer Antenne pro Raumwinkeleinheit abgestrahlte Leistung. 
 <td>
 
-[Beschreibung](https://www.everythingrf.com/community/what-is-half-power-beam-width)
+[Wikipedia](https://de.wikipedia.org/wiki/Intensit%C3%A4t_(Physik))
 </td>
 </tr>
 
@@ -192,7 +197,7 @@ Auch: Isotrope Antenne
 Idealisierte Referenz-Antenne die in alle Richtungen verlustlos gleich abstrahlt zur Messung von Gain in dBi
 <td>
 
-[Beschreibung](https://www.everythingrf.com/community/what-is-half-power-beam-width)
+
 </td>
 </tr>
 
