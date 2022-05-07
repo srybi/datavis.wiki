@@ -1,4 +1,4 @@
-> Alle hiervorkommenden Fachbegriffe werden genauer im [Glossar](Glossar.md) definiert.
+> Alle hiervorkommenden Fachbegriffe werden genauer im [Glossar](Glossar) definiert.
 
 # Überblicksdiagramm
 
@@ -12,9 +12,9 @@
 | Feld_ID | ID | Automatisch generierter Wert |
 | Messwerte | Liste an .ffs Zeilen | |
 | kartesische Koordinaten | Eine Menge an Punkten im 3D Raum | Wird aus den Messwerten berechnet |
-| Intensität | Double | |
-| Frequenz | Hertz | |
-| Tilt | Winkel |  |
+| Intensität | Double | Wird aus den Messwerten berechnet |
+| Frequenz | Hertz | Innerhalb der .ffs-Datei definiert |
+| Tilt | Winkel | Durch den Dateinamen definiert |
 | HPBW | Winkel |  |
 | Gain | Double |  |
 | RAS-Metadaten | Tripel von Watt | |
