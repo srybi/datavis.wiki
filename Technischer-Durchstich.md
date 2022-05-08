@@ -6,4 +6,6 @@
 
 ## Userstories & Erkentnisse
 
-> Hier kommt der One Slider hin
+![Technischer Durchstich](presentations/technischer_durchstich.pdf)
+
+![Zeitmessung](resources/Zeitmessung.jpeg)
