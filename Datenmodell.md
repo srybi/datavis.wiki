@@ -15,11 +15,11 @@
 | Feld_ID | ID | Automatisch generierter Wert |
 | Messwerte | Liste an .ffs Zeilen | siehe [Beispieldatensätze](Sample-Calculation.md#beispielsdatensatz-aus-einer-ffs-datei)|
 | kartesische Koordinaten | Eine Menge an Punkten im 3D Raum | Wird aus den Messwerten berechnet |
-| Intensitäten | Eine Menge an Skalaren | Aus Messwerten berechneter Skalar zur Einfärbung der Koordinaten|
+| Intensitäten | Eine Menge an Skalaren | Aus Messwerten berechneter Skalar<br>Gibt die Stärke der Verformung und/oder Einfärbung der Koordinaten an|
 | Frequenz | Hertz | Einzelner, der Feldstärke zugeordneter Wert |
 | Tilt | Winkel | Einzelner, der Feldstärke zugeordneter Wert  |
 | HPBW | Winkel | Aus Messwerten berechneter Winkel |
-| Gain | Double | Aus Messwerten berechneter Wert |
+| Gain | Skalar | Aus Messwerten berechneter Wert |
 | RAS-Metadaten | Tripel von Watt | Aus .ffs Datei übernommene Daten; <br> Radiated, Accepted, Stimulated Power; <br> gemessen jeweils in Watt|
 
 ### Antenne
@@ -36,6 +36,7 @@
 | .ffs Zeilen | Phi : Double <br> Theta: Double <br> Re(E_Theta): BigDecimal <br> Im(E_Theta): BigDecimal <br> Re(E_Phi): BigDecimal <br> Im(E_Phi): BigDecimal | siehe [Beispieldatensätze](Sample-Calculation.md#beispielsdatensatz-aus-einer-ffs-datei) |
 | Punkten im 3D Raum | x : Double <br> y : Double <br> z : Double  | (mögliche Einschränkung tbd) |
 | Hertz | BigDecimal | (mögliche Einschränkung tbd) |
+| Skalar |  Double | |
 | Winkel | Double | [0°; 360°[ |
 | Watt | BigDecimal | (mögliche Einschränkung tbd) | 
 
