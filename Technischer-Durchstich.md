@@ -6,6 +6,11 @@
 
 ## Userstories & Erkentnisse
 
-![Technischer Durchstich](presentations/technischer_durchstich.pdf)
+![Technischer Durchstich](presentations/Technischer_Durchstich_09.05.jpg)
+
+Siehe auch: [.pdf Link](presentations/Technischer_Durchstich_09.05.pdf)
+
+###Zeitmessung
+Messung der Performance  der Applikation zum ersten Erkenntnisgewinn. Stand: technischer Durchstich 07.05. bei der Darstellung von 20220331_Felddaten_Beispiel.ffs
 
 ![Zeitmessung](resources/Zeitmessung.jpeg)
