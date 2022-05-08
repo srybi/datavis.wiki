@@ -191,7 +191,7 @@ Nicht verwechseln, oft wird von Intensität der gesamten Antenne gesprochen, als
 
 <td>
 
-[Weiterführend]([Strahlungsintensität](https://www.biancahoegel.de/wissen/strahlung/strahlungsintensitaet.html))
+[Weiterführend](https://www.biancahoegel.de/wissen/strahlung/strahlungsintensitaet.html)
 
 </td>
 </tr>
