@@ -42,6 +42,7 @@ Azimut-Winkel der Sphärenkoordinaten
 </td>
 </tr>
 
+<tr>
 <td>Beam</td>
 <td>Haupt-Strahlungsrichtung für die Antenna. Umgangssprachlich auch die Hauptkeule einer Antenne</td>
 <td>
