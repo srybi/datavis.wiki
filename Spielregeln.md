@@ -59,9 +59,13 @@ Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-Hist
 
 ## 3.0 Issues
 
+In Protokollen festgehaltene Action Items werden als Issues aufgenommen. Jedes Teammitglied ist für sein zugewiesenes Issue verantwortlich, kontrolliert und schließt es selber. 
+
 ## 4.0 Wiki
 
 #### 4.1 Dokumenten Management
+
+Alle notwendigen Dokumente werden entweder in im Repository der Wiki abgelegt oder über onedrive für jeden sichtbar dargestellt
 
 ## 5.0 Teamwork
 
