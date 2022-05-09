@@ -150,6 +150,7 @@
 <td>Ü4 Datenmodell, erste Story</td>
 <td>
 
+[Protokoll](meeting_minutes/Meeting_Minutes_09.05.pdf)
 </td>
 </tr>
 <tr>
