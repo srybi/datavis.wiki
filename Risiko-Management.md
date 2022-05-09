@@ -20,7 +20,7 @@
 <tr>
 <td>
 
-**<span dir="">Projekt Manager</span>**
+**<span dir="">Projekt Leiter</span>**
 </td>
 <td>
 
