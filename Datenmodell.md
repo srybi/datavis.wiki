@@ -13,6 +13,7 @@
 | Attribut | Attributtyp | Beschreibung |
 | -------- | --------- | -------- |
 | Feld_ID | ID | Automatisch generierter Wert |
+| Datei | .ffs Datei | Dateipfad der .ffs Datei |
 | Messwerte | Liste an .ffs Zeilen | siehe [Beispieldatensätze](Sample-Calculation.md#beispielsdatensatz-aus-einer-ffs-datei)|
 | kartesische Koordinaten | Eine Menge an Punkten im 3D Raum | Wird aus den Messwerten berechnet |
 | Intensitäten | Eine Menge an Skalaren | Aus Messwerten berechneter Skalar<br>Gibt die Stärke der Verformung und/oder Einfärbung der Koordinaten an|
