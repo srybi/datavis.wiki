@@ -8,7 +8,7 @@
 # Technologien
 - **[Sceneform](https://developers.google.com/sceneform)** ([Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0))
 - **Programmiersprache:** Java
-- **Datenbank:** [Room](https://developer.android.com/reference/androidx/room/package-summary)
+- **Datenbank:** [SQlite](https://de.wikipedia.org/wiki/SQLite) mit Abstraktionslayer [Room](https://developer.android.com/reference/androidx/room/package-summary)
 
 
 # Fazit
