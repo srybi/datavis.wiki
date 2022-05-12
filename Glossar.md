@@ -44,7 +44,8 @@ Azimut-Winkel der Sphärenkoordinaten
 
 <tr>
 <td>Beam</td>
-<td>Haupt-Strahlungsrichtung für die Antenna. Umgangssprachlich auch die Hauptkeule einer Antenne</td>
+<td>Deutsch: (Sende)-Keule. Lokale, oder globale Maxima der Strahlung, die die Richtcharakteristik darstellen. <br>
+Antennendiagramme werden oft logarithmisch in Dezibel aufgetragen, da die Nebenkeulen um mehrere Größenordnungen kleiner sein können als die Hauptkeule und bei linearer Auftragung nicht zu erkennen wären. </td>
 <td>
 
 [Weiterführender Artikel](https://verkotan.com/2021/beamforming-antennas-how-they-work-and-are-tested/)
@@ -61,7 +62,7 @@ Azimut-Winkel der Sphärenkoordinaten
 </tr>
 <tr>
 <td>CST</td>
-<td>CST Studio Suite - Zur Entwicklung, Analyse und Optimierung elektromagnetischer (EM) Komponenten und Systeme.</td>
+<td>CST Studio Suite - Zur Entwicklung, Analyse und Optimierung elektromagnetischer (EM) Komponenten und Systeme. <br> Hier genutzt vor allem zur numerischen Simulation u.a. von RF (radio frequency) Problemen</td>
 <td>
 
 [CST-Link](https://www.3ds.com/de/produkte-und-services/simulia/produkte/cst-studio-suite/)
@@ -73,7 +74,7 @@ Azimut-Winkel der Sphärenkoordinaten
 <td>
 
 Deutsch: Richtcharakteristik  ![Formula](https://wikimedia.org/api/rest_v1/media/math/render/svg/0ad4d7f2f75336eb8460fda52de85f499d2a1bb1)
-Das Verhältnis zwischen der Strahlungsintensität in einer bestimmten Richtung der Antenne und der über alle Richtungen gemittelten Strahlungsintensität. <br>(Parameter für: "Wohin strahlt die Antenne?")
+Das Verhältnis zwischen der Strahlungsintensität in einer bestimmten Richtung der Antenne und der über alle Richtungen gemittelten Strahlungsintensität. <br>(Parameter ‚Directivity‘ nicht für: "Wohin strahlt die Antenne?" sondern für: "Wie stark bevorzugt die Antenne ihre Vorzugsrichtung?" oder "Wie stark bündelt die Antenne ihre Sendeleistung?")
 <td>
 
 [Wikipedia](https://en.wikipedia.org/wiki/Directivity)
@@ -142,7 +143,7 @@ Für uns: die Frequenz der elektromagnetischer Wellen, gemessen in MHz
 <td>Gain</td>
 <td>
 
-Deutsch: Antennengewinn G - `G = D * n` mit Richtfaktor D und Wirkungsgrad n der Antenne.
+Deutsch: Antennengewinn G - `G = D * n` mit Directivity(Richtfaktor) D und Wirkungsgrad n der Antenne.
 
 Angegeben in Dezibel dB
 <td>
@@ -180,6 +181,17 @@ Binäres glTF für schnellere Ladezeiten
 [Beschreibung](https://www.everythingrf.com/community/what-is-half-power-beam-width)
 </td>
 </tr>
+
+<tr>
+<td>Hauptkeule</td>
+<td>Ausgeprägtester "Beam" der Antenne, beabsichtige Vorzugsrichtung.
+<td>
+
+[Veranschaulichung](https://www.wikiwand.com/de/Antennengewinn#Anwendung_und_Vorteile)
+
+</td>
+</tr>
+
 <tr>
 <td>Intensity</td>
 <td>
@@ -201,7 +213,7 @@ Nicht verwechseln, oft wird von Intensität der gesamten Antenne gesprochen, als
 <td>
 
 Auch: Isotrope Antenne
-Idealisierte Referenz-Antenne die in alle Richtungen verlustlos gleich abstrahlt zur Messung von Gain in dBi
+Fiktive, idealisierte Referenz-Antenne die in alle Richtungen verlustlos gleich abstrahlt, als Bezugsgröße / Referenzgröße für Gain-Angaben in dB_i
 <td>
 
 [Weiterführend](https://www.radartutorial.eu/06.antennas/Isotroper%20Kugelstrahler.de.html)
@@ -222,6 +234,17 @@ Unterscheidung zwischen Hauptkeule, Nebenkeulen und anderen.
 [Wikipedia](https://en.wikipedia.org/wiki/Radiation_pattern)
 </td>
 </tr>
+
+<tr>
+<td>Multi-Beam Antenna</td>
+<td>Antenne mit mehreren (oftmals steuerbaren, üblicherweise gleichberechtigten) Vorzugsrichtungen</td>
+<td>
+
+[Veranschaulichung](https://www.semanticscholar.org/paper/An-Effective-Design-Procedure-of-Multibeam-Phased-Chou/34ed8407a0c15bbcfe40c1c77160aab146f1fc60)
+
+</td>
+</tr>
+
 <tr>
 <td>.obj</td>
 <td>Verbreitetes Datenformat zur Speicherung von 3D Geometrie. Lesbar in sceneform, AR Core, Unity</td>
