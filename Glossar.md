@@ -197,9 +197,9 @@ Binäres glTF für schnellere Ladezeiten
 <td>
 
 Deutsch: Strahlungsintensität oder: Intensität
-Die Intensity in einer bestimmten Richtung ist definiert als die von einer Antenne pro Raumwinkeleinheit abgestrahlte Leistung. <br> **Achtung!** Intensität ist für uns *nur* eine Komponente des Vektors der die Feldstärke ausmacht. <br><br>
+Die Intensity in einer bestimmten Richtung ist definiert als die von einer Antenne pro Raumwinkeleinheit abgestrahlte Leistung. <br> **Achtung!** Intensität ist für uns *nur* eine Komponente eines Vektors, dessen Vektorschar die Feldstärke ausmacht. (Siehe [Formeln](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Sample-Calculation) )<br>
 
-Nicht verwechseln, oft wird von Intensität der gesamten Antenne gesprochen, als Flächenleistungsdichte in V/m gemessen
+Kann auch angegeben werden in Leistung pro Raumwinkel [W/sr] oder die E-Feldstärke [V/m] oder die magnetische Flußdichte [T]
 
 <td>
 
