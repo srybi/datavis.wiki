@@ -67,6 +67,13 @@ In Protokollen festgehaltene Action Items werden als Issues aufgenommen. Jedes T
 
 Alle notwendigen Dokumente werden entweder in im Repository der Wiki abgelegt oder über onedrive für jeden sichtbar dargestellt
 
+#### 4.2 Verlinkungen
+
+Folgende Syntax für Page-Links innerhalb der Wiki nutzen: 
+```md
+[Link zur page](Page)  # nicht die komplette URL verwenden
+```
+
 ## 5.0 Teamwork
 
 - Die Dokumente sind sichtbar zu verlinken, damit man schnell und einfach auf sie zugreifen kann
