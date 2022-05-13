@@ -21,6 +21,10 @@
 #### Entwicklung
 
 * [Technischer Durchstich](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Technischer-Durchstich)
+* [Sprint # 1](Sprint1)
+* [Sprint # 2](Sprint2)
+* [Sprint # 3](Sprint3)
+* [Sprint # 4](Sprint4)
 
 #### Teamwork
 
