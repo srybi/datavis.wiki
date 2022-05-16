@@ -128,7 +128,7 @@
 
 <tr>
 <td>03.05.2022</td>
-<td>Teemmeating - Start der Übung 4</td>
+<td>Teemmeeting - Start der Übung 4</td>
 <td>
 
 [Protokoll](meeting_minutes/Meeting_Minutes_03.05.pdf)
@@ -153,6 +153,17 @@
 [Protokoll](meeting_minutes/Meeting_Minutes_09.05.pdf)
 </td>
 </tr>
+
+<tr>
+
+<td>16.05.2022</td>
+<td>Meeting mit Hr. Mann - Datenimport </td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_16.05.pdf)
+</td>
+</tr>
+
 <tr>
 <td>23.05.2022</td>
 <td>Ü5 GUI, Entwicklung erster Sprint</td>
