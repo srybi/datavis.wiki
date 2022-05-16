@@ -259,5 +259,17 @@ Unterscheidung zwischen Hauptkeule, Nebenkeulen und anderen.
 [Wikipedia](https://de.wikipedia.org/wiki/Yagi-Uda-Antenne)
 </td>
 </tr>
+<tr>
+<td>URI (Android)</td>
+<td>
+
+<span dir="">Eine </span>**URI**<span dir=""> identifiziert eine Ressource auf dem Android Phone. Ähnlich wie eine URI im Web.</span>
+</td>
+<td>
+
+[Wikipedia](https://de.wikipedia.org/wiki/Uniform_Resource_Identifier) <br>
+[Android Developer](https://developer.android.com/reference/java/net/URI)
+</td>
+</tr>
 
 </table>
