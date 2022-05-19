@@ -165,6 +165,18 @@
 </tr>
 
 <tr>
+
+<td>19.05.2022</td>
+<td>Teammeeting Zwischenbesprechung </td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_19.05.pdf)
+</td>
+</tr>
+
+
+
+<tr>
 <td>23.05.2022</td>
 <td>Ü5 GUI, Entwicklung erster Sprint</td>
 <td>
