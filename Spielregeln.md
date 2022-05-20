@@ -41,6 +41,9 @@ Im Repository wird nach dem [Git-Flow Branching Modell](https://www.bluesource.a
 `git branch feature/new-cool-stuff` \
 `git checkout feature/new-cool-stuff`
 
+19.05: Das 4-Augen Prinzip um auf den Dev-Branch zu mergen wird aufgehoben. Ein voller Review findet nicht statt und somit stellt dies nur ein Hindernis dar.
+Das 4-Augen Prinzip für den Prod-Branch bleibt bestehen.
+
 #### 2.3 Commits
 
 Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-History ausschlaggebend.
