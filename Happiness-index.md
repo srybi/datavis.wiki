@@ -9,7 +9,7 @@
 | 16 Ostern | :blush: | :blush: | :blush: | :blush:  | :blush: |
 | 17 Analyse & Plannung| :neutral_face: | :blush: | :blush: | :blush: | :grin:  |
 | 18 Datenmodell und erste Story| :blush: | :blush: | :blush: | :blush: | :grin: |
-| 19 GUI | :blush:|  |  |  |  |
+| 19 GUI | :blush:| :blush: | :blush: | :grin: | :grin: |
 | 20 Sprint #1| :neutral_face: | |  |  |  | 
 | 20 Sprint #2| | |  |  |  | 
 | 20 Sprint #3| | |  |  |  | 
