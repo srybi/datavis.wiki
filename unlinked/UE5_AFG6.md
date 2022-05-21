@@ -58,9 +58,8 @@ Optional: Nullfill, Phi/Theta max, ... siehe Glossar
 > LS: Neue Userstory: Interpretation der gesamten .ffs Dateien direkt beim Datenimport <br>
 > -> danach atomare Feldstaerke in SQL DB speichern <br>
 > Vorteil: Kein Zugriff auf die Datei bei jeder Änderung der Frequenz/Tilt über Slider <br>
-> Nachteil: Extrem viele Datensaetze. Beispiel: aktuelle ffs Dateien(Synth ...):3Tilts
-<br> 
-> 11 Frequenzen, 65k samples => ca. 1.5Mio Datensätze
+> Nachteil: Extrem viele Datensaetze. Beispiel: aktuelle ffs Dateien(Synth ...): <br>
+> ** 3 Tilts, 11 Frequenzen, 65k samples => ca. 1.5Mio Datensätze **
 
 
 
