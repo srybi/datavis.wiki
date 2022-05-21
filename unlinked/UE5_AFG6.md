@@ -55,10 +55,12 @@ Optional: Nullfill, Phi/Theta max, ... siehe Glossar
 |----|------|--------------|-------------|-----------|----|--------|--------------------|
 | US_504 | Import der Metadaten | Als Vorbereiter will ich die Metadaten der Antenne und Felstärke in die App importieren können, um | M | S | 5 | ? | - Das akzeptierte Dateiformat ist .json <br> - Es existiert ein Datenmodell das zur Strutuk der .json datei passt <br> - Es gibt die Möglichkeit eine Template Datei herunterzuladen |
 
-> LS: Neue Userstory: Interpretation der gesamten .ffs Dateien direkt beim Datenimport 
-> -> danach atomare Feldstaerke in SQL DB speichern
-> Vorteil: Kein Zugriff auf die Datei bei jeder Änderung der Frequenz/Tilt über Slider
-> Nachteil: Extrem viele Datensaetze. Beispiel: aktuelle ffs Dateien(Synth ...): 3 Tilts, 11 Frequenzen, 65k samples => ca. 1.5Mio Datensätze
+> LS: Neue Userstory: Interpretation der gesamten .ffs Dateien direkt beim Datenimport <br>
+> -> danach atomare Feldstaerke in SQL DB speichern <br>
+> Vorteil: Kein Zugriff auf die Datei bei jeder Änderung der Frequenz/Tilt über Slider <br>
+> Nachteil: Extrem viele Datensaetze. Beispiel: aktuelle ffs Dateien(Synth ...):3Tilts
+<br>
+> 11 Frequenzen, 65k samples => ca. 1.5Mio Datensätze
 
 
 
