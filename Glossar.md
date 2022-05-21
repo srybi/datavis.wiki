@@ -295,4 +295,211 @@ Unterscheidung zwischen Hauptkeule, Nebenkeulen und anderen.
 </td>
 </tr>
 
+
+</table>
+
+
+### Tool-Output - Synth_Array_Data
+
+Tool-Output der 3D-Antennen-Daten mit automatisch generierten Metadaten.
+(Kommentare Tobias Mann in Klammern)
+
+**Struktur**:
+1 Ordner (Synth_Array_Data)
+n Feldstärken (.ffs) Dateien
+Jede .ffs Datei enthält m Frequenzen
+35 Metadaten-Dateien (.csv)
+
+**Metadaten**:
+Eine Matrix: 1. Spalte gibt Frequenzen, 1. Zeile gibt den Tilt, der Rest gibt die jeweiligen Messwerte
+Besonderheit: Unendlich (Inf) ((CPR0dB)) und negative Zahlen möglich
+
+<table>
+<tr>
+<th>Item</th>
+<th>Beschreibung</th>
+<th>Relevanz</th>
+</tr>
+
+<tr>
+<td>
+Synth_Array_T[nn]
+</td>
+<td>
+Feldstärken <br> [nn] - Beabsichtigter Tilt „Wieviel ° unter dem Horizont ist das Intensitätsmaximum?“
+</td>
+<td>
+Hauptbestandteil
+</td>
+</tr>
+
+
+
+<tr>
+<td>
+CPR_Compliance_10dB<br>CPR_Compliance_15dB<br>CPR_L3dB<br>CPR_L10dB<br>CPR_R3dB<br>CPR_R10dB<br>CPR60m<br>CPR60p
+</td>
+<td> <b>Unklar</b><br>
+Auswertungen für bestimmte Raumwinkel <br> ("Wie stark die +45° polarisierte Antenne -45° polarisierte Anteile ausstrahlt und umgekehrt") 
+</td>
+<td>
+Unwichtig
+</td>
+</tr>
+
+
+<tr>
+<td>
+Directivity_dBi<br>
+</td>
+<td>
+Siehe Directivity oben
+</td>
+<td>
+Wichtig
+</td>
+</tr>
+
+<tr>
+<td>
+HHPBW_deg<br>
+H10dBBW_deg
+</td>
+<td>
+Horizontale Breite der Hauptkeule; definiert über die Halbe Leistung gegenüber dem Maximum -3dB <br>
+H10dBBW_deg - 10% der Leistung gegenüber dem Maximum -10dB
+</td>
+<td>
+Wichtig
+</td>
+</tr>
+<tr>
+<td>
+VHPBW_deg
+</td>
+<td>
+Wie HHPBW_deg, aber Vertikal
+</td>
+<td>
+Wichtig
+</td>
+</tr>
+
+<tr>
+<td>
+Nullfill_dB
+</td>
+<td>
+<b>Unklar</b><br>
+(Wie ‚taub‘ ist die Antenne bei den Minima zwischen den Keulen?“) – nur, wenn Ihr damit was machen wollt.
+</td>
+<td>
+Optional
+</td>
+</tr>
+
+<tr>
+<td>
+Phi_max<br>Theta_max
+</td>
+<td>
+<b>Unklar</b><br>
+Richtung in die die Hauptkeule zeigt
+</td>
+<td>
+Hilfreich
+</td>
+</tr>
+
+<tr>
+<td>
+SLS_20hor_dB<br>SLS_20main_dB<br>SLS_30hor_dB<br>SLS_30main_dB<br>SLS_first_dB<br>SLS_MaxAll_dB<br>SLS_Sec_151_210overHor<br>SLS_Sec_211_260overHor<br>SLS_Sec_261_280overHor<br>SLS_Sec_281overHor_Main<br>SLS_Sec_Main_30overHor
+</td>
+<td>
+Messwerte für verschiedene Raumwinkel: „Wie stark ist die stärkste Nebenkeule in diesem Bereich, bezogen auf die Hauptkeule?“
+</td>
+<td>
+Hilfreich
+</td>
+</tr>
+
+<tr>
+<td>
+SPR
+</td>
+<td>
+???
+</td>
+<td>
+?
+</td>
+</tr>
+
+<tr>
+<td>
+Squint_deg.csv
+</td>
+<td>
+<b>Unklar</b><br>
+<i>Die Abweichung von der Strahlrichtung (delta Theta), der so genannte "beam squint" ist Funktion der Frequenz und des Winkels Theta</i><br>
+
+„Wie stark schielt die Antenne?“ … wenn der Downtilt nicht perfekt vertikal arbeitet  – muß nicht, kann aber vielleicht hübsch dargestellt werden.
+</td>
+<td>
+Optional
+</td>
+</tr>
+
+<tr>
+<td>
+Tilt_deg<br>TiltDeviation_deg
+</td>
+<td>
+Tilt_deg: Wahrer Tilt<br>
+TiltDeviation_deg: Tilt_deg - Tilt[nn]
+</td>
+<td>
+Wichtig
+</td>
+</tr>
+
+
+<tr>
+<td>
+Total_power_30deg
+</td>
+<td>
+<b>Unklar</b><br>
+ (haben damit zu tun, wieviel die Antenne nach rückwärts strahlt. Genau rückwärts bzw. in bestimmten Raumwinkeln. Das ist für uns interessant, ich muß aber nochmal nachfragen, wie die Werte genau zu interpretieren sind.)
+</td>
+<td>
+Hilfreich
+</td>
+</tr>
+
+<tr>
+<td>
+VBTR
+</td>
+<td>
+<b>Unklar</b><br>
+ (haben damit zu tun, wieviel die Antenne nach rückwärts strahlt. Genau rückwärts bzw. in bestimmten Raumwinkeln. Das ist für uns interessant, ich muß aber nochmal nachfragen, wie die Werte genau zu interpretieren sind.)
+</td>
+<td>
+?
+</td>
+</tr>
+
+<tr>
+<td>
+Vcut_HorizontDelta_dB
+</td>
+<td>
+???
+</td>
+<td>
+</td>
+?
+</tr>
+
 </table>

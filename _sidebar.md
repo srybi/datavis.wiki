@@ -14,9 +14,17 @@
 * [MVP](Minimum-Viable-Product)
 * [Datenmodell](Datenmodell)
 * [Kontextdiagramm](Kontextdiagramm)
+* [GUI](GUI)
 * [Formeln und Beispiele](Sample-Calculation)
 * [Glossar](Glossar)
 * [Rahmenbedingungen und Technologien](Technisch/Rahmenbedingungen-und-Technologien)
+
+##### Teamwork
+
+* [Kontaktdaten](Home#team)
+* [Happiness Index](/Happiness-index)
+* [Spielregeln](Spielregeln)
+
 
 #### Entwicklung
 
@@ -26,14 +34,9 @@
 * [Sprint #3](Sprint3)
 * [Sprint #4](Sprint4)
 
-#### Teamwork
-
-* [Kontaktdaten](Home#team)
-* [Happiness Index](/Happiness-index)
-* [Spielregeln](Spielregeln)
 
 
-#### Termine
+#### Termine, Protokolle
 
 * [Übersicht](Termine)
 * [Standups](StandUps)
