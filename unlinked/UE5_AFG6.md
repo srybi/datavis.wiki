@@ -59,7 +59,7 @@ Optional: Nullfill, Phi/Theta max, ... siehe Glossar
 > -> danach atomare Feldstaerke in SQL DB speichern <br>
 > Vorteil: Kein Zugriff auf die Datei bei jeder Änderung der Frequenz/Tilt über Slider <br>
 > Nachteil: Extrem viele Datensaetze. Beispiel: aktuelle ffs Dateien(Synth ...):3Tilts
-<br>
+<br> 
 > 11 Frequenzen, 65k samples => ca. 1.5Mio Datensätze
 
 
