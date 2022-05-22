@@ -81,7 +81,11 @@ Das **Problem B** entsteht offensichtlich wegen der großen Maße an AR-Objekten
 **ALL-IN-ALL:** Wir sind uns diesen Problemen bewussten und arbeiten daran diese zu lösen. 
 
 #### Kompatibilität unterschiedlicher Android Versionen
-.tbd
+
+ActivityResultLauncher<Intent> wird in einem Fragment aufgerufen. (ergebnis des Dateiwählers) <br>
+Unter Android 11 & 12 Kein Problem. <br>
+Unter Android 9 wird das Result nicht bis in das Fragment durchgereicht. <br>
+Lösung: Result in der Activity behandel. <br>
 
 #### Mathematische Ungenauigkei
 Dank unserer explorativen Tests ist uns aufgefallen, dass wir die Winkelgrade für `Theta` und `Phi` falsch interpretiert haben (Grad statt Radiate). Ähnlich wie in einer Matheklausur hat es das Ergebnis deutlich verschlechtert. <br>
