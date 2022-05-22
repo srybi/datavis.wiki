@@ -80,9 +80,9 @@ Das **Problem B** entsteht offensichtlich wegen der großen Maße an AR-Objekten
 
 **ALL-IN-ALL:** Wir sind uns diesen Problemen bewussten und arbeiten daran diese zu lösen. 
 
-**Kompatibilität unterschiedlicher Android Versionen**
+##### Kompatibilität unterschiedlicher Android Versionen
 .tbd
 
-**Mathematische Ungenauigkeit**
+##### Mathematische Ungenauigkei
 Dank unserer explorativen Tests ist uns aufgefallen, dass wir die Winkelgrade für `Theta` und `Phi` falsch interpretiert haben (Grad statt Radiate). Ähnlich wie in einer Matheklausur hat es das Ergebnis deutlich verschlechtert. <br>
 Außerdem ist das Ergebnis der programatischen Berechnung von `sin(0)` nicht exakt 0. Ob dieser Fakt unser Ergebniss ebenfalls verschlechtert können wir momentan nicht sagen. 
