@@ -90,3 +90,16 @@ Lösung: Result in der Activity behandel. <br>
 #### Mathematische Ungenauigkei
 Dank unserer explorativen Tests ist uns aufgefallen, dass wir die Winkelgrade für `Theta` und `Phi` falsch interpretiert haben (Grad statt Radiate). Ähnlich wie in einer Matheklausur hat es das Ergebnis deutlich verschlechtert. <br>
 Außerdem ist das Ergebnis der programatischen Berechnung von `sin(0)` nicht exakt 0. Ob dieser Fakt unser Ergebniss ebenfalls verschlechtert können wir momentan nicht sagen. 
+
+#### JNI Global Reference Table Overflow
+
+Bei den **neuen ** .ffs Datein haben wir festgestellt, dass wir in eine JNI (Java Native Interface) Exeption laufen. 
+<br>
+JNI ERROR (app bug): global reference table overflow (max=51200)global reference table dump:
+<br>
+<br>
+Ab ca. 2500 Spheren wird dieser Fehler ausgelöst. 
+Problem ist: 1 Frequenz hat ~ 65.000 Koordinaten Punkte 
+<br>
+Lösung: (Vermutung) Nicht mehr 65.000 einzelne Objekte erzeugen, sondern 1 großes Objekt. 
+
