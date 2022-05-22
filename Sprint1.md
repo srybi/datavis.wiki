@@ -20,5 +20,20 @@
 **Velocity (Summe der SP):** 35
 
 ## Ist
+- US_305: .ffs mit mehreren Frequenzen kann gelesen werden und die erste Frequenz wird, Die Anzahl der Frequenzen und die Anzahl der Samples werden auch schon gelesen. Anzahl der Samples werden jedoch nur einmal berechnet.  --> REDO
+
+- US_113: haste selber gemacht
+
+- (Unit Test geschrieben, die händisch gerechnete Werte mit den automatisch berechneten werten vergleichen)
+
 
 ## Erkenntnisse
+
+- US_305: Unterschieldihce .ffs Header, und wir vergleichen ob sie ungefähr gleich sind
+- Es sind zuviele Datenpunkte. Beim Betätigen des Sliders muss der gesamte Vorgang noch einmal durch gegeangen sind. Andere Alternative: Die gesamte Interpretation der Datei geschieht schon beim Import. 
+- Wechselt die Anzahl der Samples je nach frequenz?
+- Für das Farb Mapping der Intensitäten
+- Verschiende Android Versionen: Je nach android version wird ein anderes result handling verwendet (eigenes Issue)
+  
+- deg -> rad
+- bei sin(180°) nicht genau 0 
