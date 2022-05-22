@@ -53,7 +53,7 @@
   
 ## Erkenntnisse
 
-##### Das Problem mit den .step Datein
+#### Das Problem mit den .step Datein
 Um dem Nutzer die Möglichkeit zubieten .step Datein in die Applikation hochzuladen und diese dann in .glb Datein für die AR Darstellung umzuwandel, müssten wir zwischen einer der folgenden Alternativen wählen.
 1. Wir implementieren einen vollständigen Converter, der (ähnlich wie für die .ffs Datein) die .step Datein in unser gewünschtes Format umwandelt.
 2. Wir nutzen externe Bibliotheken, um den Umwandlungsprozess "auszulagern".
@@ -62,27 +62,27 @@ Nach Absprache mit Herrn Tobias Mann haben wir uns gegen beide dieser Alternativ
 
 Eine dritte, noch nicht genannte Alternative ist das Nutzen eines Drittprogrammes, das lokal auf einem Rechner verwendet werden kann, um diese Umwandlung vorzunehmen. Wir empfehlen dabei das Progamm [CAD Exchanger](https://cadexchanger.com/products/gui/). Dieses wurde bereits verwendet, um die bereitgestellte Dummy-Antenne in das .glb Format umzuwandeln. **Das Team und Herr Tobias Mann haben sich darauf geeignet es bei dieser Alternative zu belassen.** Dadurch wird die [US_304](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/18) obsolete.
 
-##### Inkonsistenzen in den .ffs Datein
+#### Inkonsistenzen in den .ffs Datein
 Um die .ffs Datein, die mehrere Frequzen beinhalten, richtig zu interpretieren, müssen wir uns an die gegebenen Header der Datei orientieren.,
 Uns ist jedoch aufgefallen, dass unterschiedlicher .ffs Datein auch unterschiedliche Headers besitzten. Hier ein Beispiel (Typo in `#theta`):
 > **Header der Sample Größe in der ersten .ffs Datei:** <br>
 // >> Total #phi samples, total #theta samples 
-<br>
-**Header der Sample Größe in der neusten .ffs Datei:** <br>
-// >> Total #phi Sample, total #theata samples
+
+> **Header der Sample Größe in der neusten .ffs Datei:** <br>
+  // >> Total #phi Sample, total #theata samples
 
 Als Lösung für dieses Problem nutzen wir die [Levenshtein Distance](https://en.wikipedia.org/wiki/Levenshtein_distance), um zu prüfen ob die Header *ungefähr* identisch sind und wenn ja wird dieser Typo ignoriert.
 
-##### Langer Ladeprozess und schwache Performance
+#### Langer Ladeprozess und schwache Performance
 Bei der neusten .ffs Datei sind für eine einzelne Frequezn **65.000 Messwerte** zu interpretieren. Das sorgt einerseits für **A)** eine relative (im Vergleich zu den anderen Prozessschritten) hoche Ladezeit der Sphären und andererseits für **B)** eine schwach Performance der AR Darstellung. <br>
 Als Lösungsvorschlag für **Problem A** schlagen wir vor, den Interpretationsprozesses (im Ladeprozess beinhaltet) direkt **nach dem Import der .ffs Datei** stattfinden zulassen. Die Informationen der Spähren (Koordinaten, Intensität) werden zusätzlich in der Datenbank abgespeichert und beim initialen Laden bzw. beim Wechseln der Frequezen von dort ausgelesen. <br> 
 Das **Problem B** entsteht offensichtlich wegen der großen Maße an AR-Objekten, die momentan bei uns in der App dargestellt werden. Uns ist aufgefallen, dass viele **Spähren sich überlappen** (vermutlich auch wegen unserer Sklaierung) und diese eigentlich garnicht angezeigt werden müssen, um die Feldstärke sauber darzustellen. Eventuell können wir die Performance durch das nicht Anzeigen von sicher überlappenden Spähren verbessern. 
 
 **ALL-IN-ALL:** Wir sind uns diesen Problemen bewussten und arbeiten daran diese zu lösen. 
 
-##### Kompatibilität unterschiedlicher Android Versionen
+#### Kompatibilität unterschiedlicher Android Versionen
 .tbd
 
-##### Mathematische Ungenauigkei
+#### Mathematische Ungenauigkei
 Dank unserer explorativen Tests ist uns aufgefallen, dass wir die Winkelgrade für `Theta` und `Phi` falsch interpretiert haben (Grad statt Radiate). Ähnlich wie in einer Matheklausur hat es das Ergebnis deutlich verschlechtert. <br>
 Außerdem ist das Ergebnis der programatischen Berechnung von `sin(0)` nicht exakt 0. Ob dieser Fakt unser Ergebniss ebenfalls verschlechtert können wir momentan nicht sagen. 
