@@ -174,6 +174,17 @@
 </td>
 </tr>
 
+<tr>
+
+<td>21.05.2022</td>
+<td>Teammeeting Wöchentliche Absprache </td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_21.05.pdf)
+</td>
+</tr>
+
+
 
 
 <tr>
