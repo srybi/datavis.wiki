@@ -31,8 +31,8 @@
 - .glb und .ffs Datein können in der App in **einer** Maske hochgeladen werden. Das System speichert die **Verknüpfung** dieser beiden Datein.
 - Der Nutzer kann wie gewohnt, eine Feldstäke auswählen, um diese dann in AR darzustellen. In der Landing Page können noch nicht die hochgeladenen Antennen ausgewählt werden, wie eigentlich geplant (siehe [GUI](GUI)).
 - Eine .ffs Datei mit mehren Frequenzen kann **gelesen** werden. Die Anzahl der Frequenzen und die Anzahl der Samples wird zwar **berechnet**, jedoch wird nur die erste Frequenz **tatsächlich abgebildet**.
-- Die Feldstärke wird - *fast schon wie in CST* - in AR abgebildet. Dabei werden die einzelnen Spähren **abhängig ihrer Intensität** passend eingefärbt. Das Farb-Mapping findet ebenfalls wie in CST statt. Größte Intensität bildet die Obergrenze. Die Untergrenze wird abhängig vom Logarithmus berechnet.
-    > Untergrenze = Obergrenze - Logarithmus Basis
+- Die Feldstärke wird - *fast schon wie in CST* - in AR abgebildet. Dabei werden die einzelnen Spähren **abhängig ihrer Intensität** passend eingefärbt. Das Farb-Mapping findet ebenfalls wie in CST statt. Größte Intensität bildet die Obergrenze. 
+    > Untergrenze = Obergrenze - 1
 - Die Skalierung der Spähren und der Antenne findet nicht dynamisch statt, es wurden stattdessen Skalierungsfaktoren im Code hinterlegt. 
 - Es wurden **Unit Test** geschrieben, die die Berechnungen der Spähren Koordinaten mit einem erwarteten Wert vergleichen.
 
