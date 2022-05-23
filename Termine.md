@@ -192,8 +192,10 @@
 <td>Ü5 GUI, Entwicklung erster Sprint</td>
 <td>
 
+[Protokoll](meeting_minutes/Meeting_Minutes_23.05.pdf)
 </td>
 </tr>
+
 <tr>
 <td>30.05.2022</td>
 <td>Ü6 Weiterentwicklung zweiter Sprint</td>
