@@ -12,8 +12,11 @@
 - Teamteilung -> gut
 - Mid Sprint kam eine große  Änderung von Herr Mann rein. Wir haben versucht diesen Change im Sprint zu umgehen. Dieses Thema wird auch im nächsten Sprint noch krass umgangen
 - Überarbeitung der Userstories und Aktzeptanzkriterien dauert super lang
+- JourFix nach Sprint Text war overkill
+
   
 # Maßnahmen
+- Weniger Plappern, bzw. bessere JourFIx planung
 - Um doppelte Pflege der Anforderungen zuvermeiden, wird die Anforderungsliste als Wiki Page minimiert und Alle AK nur noch im Issue gepflegt.
 - Definition of Ready überarbeiten
 - Kommentaren im Code
