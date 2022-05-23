@@ -51,8 +51,8 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 ### Theme 2
 
 
-| ID | Name | Beschreibung | Komplexität | Priorität | SP | Quelle | Akzeptanzkriterien |
-|----|------|--------------|-------------|-----------|----|--------|--------------------|
+| ID | Name |
+|----|------|
 | [US_201](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/12) | Hochladen von Rohdaten |
 | [US_202](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/13) | Nutzung ohne Rohdaten |
 | [US_204](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/15) | Beschreibung der .ffs Datei |
