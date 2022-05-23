@@ -87,7 +87,10 @@ Das Verhältnis zwischen der Strahlungsintensität in einer bestimmten Richtung 
 
 A<span dir="">bwärtsneigung der Strahlrichtung einer Mobilfunkantenne</span>.
 
-Mechanisch, aber auch elektrisch durch <span dir="">Änderung der elektrischen Eigenschaften</span> möglich
+Mechanisch, aber auch elektrisch durch <span dir="">Änderung der elektrischen Eigenschaften</span> möglich. Der Tilt in Grad beeinflusst die Ausprägung der Feldstärke.
+
+
+Für uns: Eine .ffs Datei und Feldstärke wird einem Tilt zugeordnet. Dieser Tilt wird aus dem Dateinamen ausgelesen. 
 </td>
 <td>
 
@@ -123,7 +126,12 @@ Im Gegensatz zum _Nahfeld_, welches die unmittelbare Nähe der Antenne beschreib
 <tr>
 <td>Frequenz</td>
 <td>
-Für uns: die Frequenz der elektromagnetischer Wellen, gemessen in MHz
+Die Frequenz der elektromagnetischer Wellen, gemessen in MHz. 
+
+Die Feldstärke/das Antennendiagramm stellt die Winkelabhängigkeit der Abstrahlung für eine bestimmte Frequenz dar, d.h. für uns: Die .Feldstärke ist abhängig von der Frequenz.
+
+
+In einer .ffs Datei stehen die Anzahl der Frequenzen und die Frequenzen im Header.
 
 </td>
 <td>
