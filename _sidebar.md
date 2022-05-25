@@ -15,7 +15,7 @@
 * [Datenmodell](Datenmodell)
 * [Kontextdiagramm](Kontextdiagramm)
 * [GUI](GUI)
-* [Formeln und Beispiele](Formlen-und-Beispiele)
+* [Formeln und Beispiele](Formeln-und-Beispiele)
 * [Glossar](Glossar)
 * [Rahmenbedingungen und Technologien](Technisch/Rahmenbedingungen-und-Technologien)
 
