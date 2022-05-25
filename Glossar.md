@@ -411,8 +411,11 @@ Wichtig
 Nullfill_dB
 </td>
 <td>
-<b>Unklar</b><br>
-(Wie ‚taub‘ ist die Antenne bei den Minima zwischen den Keulen?“) – nur, wenn Ihr damit was machen wollt.
+
+Wie sehr werden die "tauben" Stellen der Antenne ausgefüllt.
+
+Theorethisch gibt es bei Antennen zwischen den Keulen Minima-Winkel an denen die Abstrahlung auf Null zu geht. Aus Gründen sind diese Winkel aber unterschiedlich stark "ausgefüllt". 
+
 </td>
 <td>
 Optional
@@ -467,7 +470,7 @@ Squint_deg.csv
 „Wie stark schielt die Antenne?“ … wenn der Downtilt nicht perfekt vertikal arbeitet  – muß nicht, kann aber vielleicht hübsch dargestellt werden.
 </td>
 <td>
-Optional
+Wichtig?
 </td>
 </tr>
 
