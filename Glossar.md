@@ -387,11 +387,14 @@ HHPBW_deg<br>
 H10dBBW_deg
 </td>
 <td>
+<b>Visualisierbar</b><br>
 Horizontale Breite der Hauptkeule; definiert über die Halbe Leistung gegenüber dem Maximum -3dB <br>
 H10dBBW_deg - 10% der Leistung gegenüber dem Maximum -10dB
 </td>
 <td>
-Wichtig
+HHPBW: Sehr wichtig
+
+H10dBBW_deg: Unwichtig
 </td>
 </tr>
 <tr>
@@ -418,7 +421,7 @@ Theorethisch gibt es bei Antennen zwischen den Keulen Minima-Winkel an denen die
 
 </td>
 <td>
-Optional
+Unwichtig
 </td>
 </tr>
 
@@ -427,11 +430,12 @@ Optional
 Phi_max<br>Theta_max
 </td>
 <td>
-<b>Unklar</b><br>
+
 Richtung in die die Hauptkeule zeigt
 </td>
 <td>
 Hilfreich
+(Exaktes anzeigen?)
 </td>
 </tr>
 
@@ -440,10 +444,12 @@ Hilfreich
 SLS_20hor_dB<br>SLS_20main_dB<br>SLS_30hor_dB<br>SLS_30main_dB<br>SLS_first_dB<br>SLS_MaxAll_dB<br>SLS_Sec_151_210overHor<br>SLS_Sec_211_260overHor<br>SLS_Sec_261_280overHor<br>SLS_Sec_281overHor_Main<br>SLS_Sec_Main_30overHor
 </td>
 <td>
+Side Lobe Surpression
+
 Messwerte für verschiedene Raumwinkel: „Wie stark ist die stärkste Nebenkeule in diesem Bereich, bezogen auf die Hauptkeule?“
 </td>
 <td>
-Hilfreich
+Unwichtig
 </td>
 </tr>
 
@@ -464,13 +470,13 @@ SPR
 Squint_deg.csv
 </td>
 <td>
-<b>Unklar</b><br>
+<b>Visualisierbar</b><br>
 <i>Die Abweichung von der Strahlrichtung (delta Theta), der so genannte "beam squint" ist Funktion der Frequenz und des Winkels Theta</i><br>
 
 „Wie stark schielt die Antenne?“ … wenn der Downtilt nicht perfekt vertikal arbeitet  – muß nicht, kann aber vielleicht hübsch dargestellt werden.
 </td>
 <td>
-Wichtig?
+Optional
 </td>
 </tr>
 
@@ -483,7 +489,7 @@ Tilt_deg: Wahrer Tilt<br>
 TiltDeviation_deg: Tilt_deg - Tilt[nn]
 </td>
 <td>
-Wichtig
+Optional - Wichtig
 </td>
 </tr>
 
@@ -497,7 +503,7 @@ Total_power_30deg
  (haben damit zu tun, wieviel die Antenne nach rückwärts strahlt. Genau rückwärts bzw. in bestimmten Raumwinkeln. Das ist für uns interessant, ich muß aber nochmal nachfragen, wie die Werte genau zu interpretieren sind.)
 </td>
 <td>
-Hilfreich
+Optional
 </td>
 </tr>
 
@@ -510,7 +516,7 @@ VBTR
  (haben damit zu tun, wieviel die Antenne nach rückwärts strahlt. Genau rückwärts bzw. in bestimmten Raumwinkeln. Das ist für uns interessant, ich muß aber nochmal nachfragen, wie die Werte genau zu interpretieren sind.)
 </td>
 <td>
-?
+Optional
 </td>
 </tr>
 
