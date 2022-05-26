@@ -97,3 +97,7 @@ _Standups_ sind 15-minütige agile Meetings. Mitglieder präsentieren kurz ihre 
 * Während des Sprint gibt es keine Änderungen am Sprint Backlog
 * Nach Sprint werden die implementierten Änderungen dem Kunden präsentiert und Feedback angenommen
 * Neue Anforderungen / Anforderungsänderungen werden für den nächsten Sprint Backlog gewählt
+
+## 7.0 Coding 
+- Nie im **Try-Catch** nur ein e.printStackTrace(); eintragen, da dieser in Verbose Loggt. Immer mindestens eine Log.Error oder Log.Debug hinzufügen. 
+
