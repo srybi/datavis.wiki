@@ -197,6 +197,15 @@
 </tr>
 
 <tr>
+<td>25.05.2022</td>
+<td>Kundentermin - Absprache Metadaten</td>
+<td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_25.05.pdf)
+</td>
+</tr>
+
+<tr>
 <td>30.05.2022</td>
 <td>Ü6 Weiterentwicklung zweiter Sprint</td>
 <td>
