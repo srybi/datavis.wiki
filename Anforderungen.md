@@ -101,3 +101,14 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 | ------ | ------ | ------ |
 | NF_01| Abweichung der AR Darstellung | Moeglichst geringe Abweichung zwischen Darstellung der Feldstärke in CST und in der AR Applikation|
 | NF_02 | Eine App | Der Nutzer soll nur eine App nutzen müssen. Die Interpretation der Daten muss in der gleichen App geschehen |
+
+## Definition Of Ready
+- Jeder Entwickler versteht die Userstory
+- Die Userstory hat nicht mehr als 13 Storypoints
+- Zur Userstory wurden Akzeptanzkriterien definiert, die die Userstory testbar machen
+- Eventuelle Einschränkungen oder Hindernisse wurden ausgeschlossen
+
+## Definition of Done
+- Build Prozess funktioniert ohne Error
+- Alle Akzeptanzkriterien sind erfüllt
+- Ein zweiter Entwickler bestätigt die Richtigkeit des geschriebenen Codes (Merge Request)
