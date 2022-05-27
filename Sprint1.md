@@ -107,3 +107,40 @@ Problem ist: 1 Frequenz hat ~ 65.000 Koordinaten Punkte
 <br>
 Lösung: (Vermutung) Nicht mehr 65.000 einzelne Objekte erzeugen, sondern 1 großes Objekt. 
 
+## Retrospektive
+
+#### Was lief gut?
+- Die Aufteilung der User Stories, und anderer Aufgaben hat sehr gut funktioniert
+- Auch die Rollenverteilung passt gut und war hilfreich für die Produktivität
+
+
+#### Was haben wir gelernt? 
+
+- Das Team war allgemein zeitlich ziemlich eingeschränkt (40% hatten eine Prüfung & 60% hatten lange Blockveranstaltungen)
+- Die Akzeptanzkriterien waren mangelhaft ausgestaltet - Zu User Stories fehlen Akzeptanzkritieren oder sie sind nicht mehr auf dem neusten Stand der Erkenntnisse
+- Es dauert ein wenig um den Code Anderer zu lesen - Kommentare wären hilfreich
+
+
+#### Was sollten wir nächstes mal anders machen? 
+
+- Wir müssen die Aufgaben besser verteilen, damit jeder ein gleichmäßiges Maß erfüllt (Dominik hatte sehr viel zu tun)
+- Für den neuen Sprint geplanten Userstories und Akzeptanzkriterien sollen noch vor Sprint überarbeiten werden
+
+
+
+#### Was beschäftigt uns noch immer?
+
+- Meetings finden jetzt als Längere Teammeetings und viele spontane Meetings (ähnlich wie Standups) statt
+- Es gab einen großen Change-Request Mid-Sprint von Tobias Mann: Dadurch wurde die Epic der Metadatenanzeige in mehrere Userstories aufgenommen, die viel Aufwand darstellen. Dies haben wir im 1. Sprint umgangen und adressieren es nur teilweise im 2. Sprint, da wir nicht genug Zeit für eine angemessene Planung hatten.
+- Die Überarbeitung der Userstories und der Akzeptanzkritiern dauert sehr lange
+
+
+  
+# Maßnahmen
+- Im Jour Fixe auf das Wesentliche beschränken und die Redezeit besser planen
+- Um die doppelte Pflege der Anforderungen zu vermeiden, wird die Anforderungsliste innerhalb der Wiki minimiert. Die Anforderungen werden auf das Issue-Board verlinkt und nur dort gepflegt.
+- Definition of Ready wird überarbeitet
+- Es wird auf Kommentare im Code geachtet
+- Es gibt eine klare Aufgabenverteilung durch Issues
+- ? Teamaufteilung wenns passt
+- ? Überarbeitung der Spielregeln bzgl. Termine etc.
