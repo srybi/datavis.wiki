@@ -106,9 +106,11 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 - Jeder Entwickler versteht die Userstory
 - Die Userstory hat nicht mehr als 13 Storypoints
 - Zur Userstory wurden Akzeptanzkriterien definiert, die die Userstory testbar machen
+- Die Akzeptanzkriterien sind so definert, dass kein Interpretationsspielraum für die jeweilige Erfüllung entsteht. 
 - Eventuelle Einschränkungen oder Hindernisse wurden ausgeschlossen
 
 ## Definition of Done
 - Build Prozess funktioniert ohne Error
+- Die Applikation kann ohne Error Deployed werden. (Explor. Test)
 - Alle Akzeptanzkriterien sind erfüllt
 - Ein zweiter Entwickler bestätigt die Richtigkeit des geschriebenen Codes (Merge Request)
