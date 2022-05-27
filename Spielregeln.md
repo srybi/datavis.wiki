@@ -60,6 +60,12 @@ Um eine saubere Versionskontrolle zu gewährleisten ist eine saubere Commit-Hist
   > Der Entwickler hat bevor er den Schreibfehler im README gefunden und verbessert hat, auch noch andere Datein bearbeitet. Es ist nun wichtig nicht alle seine Änderungen auf ein Mal zu commiten. Der folgenden Commit-Befehl ist zu verwenden:\
   > `git commit -m "Fix Typo in README" ./README.md`
 
+#### 2.4 Comments
+
+Um den Code für andere Teammitglieder zugänglicher zu machen, ist darauf zu achten Kommentare hinzuzufügen.
+
+Die Ausgestaltung und der Umfang liegt im eigenen Ermessen.
+
 ## 3.0 Issues
 
 In Protokollen festgehaltene Action Items werden als Issues aufgenommen. Jedes Teammitglied ist für sein zugewiesenes Issue verantwortlich, kontrolliert und schließt es selber. 
