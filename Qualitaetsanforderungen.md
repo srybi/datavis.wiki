@@ -69,7 +69,7 @@ Dokumentieren Sie alle Qualitätsanforderungen, welche bisher nicht als Akzeptan
 - l10n: N/A 
 
 ### Berechtigungen, Authentisierung, etc
-- Datavis benötigt und bietet keine Funktionstrennung
+- Datavis benötigt und bietet keine Funktionstrennung. 
 - Auf dem installierten Gerät werden Zugriffsrechte abgefragt: Zugriff auf das FileSystem, Zugriff auf die Kamera
 
 ### User-Interface
