@@ -3,7 +3,7 @@
 ## Besprechung 29.05
 - Ergebnisse
      - Tassilo: Metadaten Objekt ausgebaut und an Datenbank angeschlossen, .csv Dateien können ausgelesen werden und nach Dateiname wird Typ zugewiesen. Schwierigkeit bei den Permissions beim auslesen von .csv Dateien -> gelöst
-     - Dominik
+     - Dominik: Importmaske erweitert. Import von Antennen Datein sowie Feldstärken FFS Datein.  Bugfix der ImportMaske. Datenbank: Funktionen für MainThread sowie BackgroundThread erstellt.
      - Samuel
      - Leo
 - Qualitätsanforderungen angepasst - Nichtfunktionale ins Product Backlog -> Samuel legt User Stories an
