@@ -10,6 +10,15 @@ Protokoll spätestens 3 Tage nach Meeting kurze Benachrichtigung per E-Mail an K
 
 Es muss bei jedem stattfinden Meeting Protokoll geführt werden. Das Team wechselt sich intern mit der Protokollführung ab. Das [Template](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/meeting_minutes/Template_Minutes.docx) ist im Wiki Repository abgelegt. Das Protokoll muss folgende Punkte beinhalten:
 
+#### 1.3 Stand-Ups
+
+> **Disclaimer:** <br>
+> Tatsächliche Stand-Up Meetings, mit den Themen (What have I done? What was the problem? What will I do?) werden im Team nicht durchgeführt. Im Laufe der Sprints hat sich jedoch trotzdem eine Alternativlösung ergeben, die hier dokumentiert wird.
+
+Das Team trifft sich bei Bedarf in kurzen Discord-Sessions, um den Stand der Entwicklung abzusprechen. Um den Aufwand dieser Treffen nicht zu erhöhen, sind Protokolle hier nicht notwendig. Es ist jedoch trotzdem zu empfehlen kurz den Inhalt des Treffens festzuhalten. Entweder auf dem Discord Server oder auf der zur Verfügung gestellten [Wiki-Page](StandUps).
+
+Außerdem ist jeder Entwickler dazu aufgefordert seinen Fortschritt durch eine Chat Message im Channel `#coding` zu dokumentieren. 
+
 * Zeit
 * Anwesende
 * Protokollführer
@@ -66,6 +75,9 @@ Um den Code für andere Teammitglieder zugänglicher zu machen, ist darauf zu ac
 
 Die Ausgestaltung und der Umfang liegt im eigenen Ermessen.
 
+#### 2.5 Coding 
+- Nie im **Try-Catch** nur ein e.printStackTrace(); eintragen, da dieser in Verbose Loggt. Immer mindestens eine Log.Error oder Log.Debug hinzufügen. 
+
 ## 3.0 Issues
 
 In Protokollen festgehaltene Action Items werden als Issues aufgenommen. Jedes Teammitglied ist für sein zugewiesenes Issue verantwortlich, kontrolliert und schließt es selber. 
@@ -104,6 +116,4 @@ _Standups_ sind 15-minütige agile Meetings. Mitglieder präsentieren kurz ihre 
 * Nach Sprint werden die implementierten Änderungen dem Kunden präsentiert und Feedback angenommen
 * Neue Anforderungen / Anforderungsänderungen werden für den nächsten Sprint Backlog gewählt
 
-## 7.0 Coding 
-- Nie im **Try-Catch** nur ein e.printStackTrace(); eintragen, da dieser in Verbose Loggt. Immer mindestens eine Log.Error oder Log.Debug hinzufügen. 
 
