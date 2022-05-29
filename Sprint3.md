@@ -17,3 +17,11 @@
 ## Ist
 
 ## Erkenntnisse
+
+# Vorschlag Tassilo
+
+US_407 Auswahl anhand Tilt
+US_504 Metadaten -> Hauptsächlich UI und Verbesserungen am Code
+US_601 Löschen von Feldstärken 
+US_111 & US_114 Vektorpfeile
+US_401 Deaktivierbarkeit der Feldstärken -> Mehr Steuerung möglich?
