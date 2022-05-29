@@ -40,4 +40,4 @@
 #### Termine, Protokolle
 
 * [Übersicht](Termine)
-* [Standups](StandUps)
+* [Besprechungen & Standups](StandUps)
