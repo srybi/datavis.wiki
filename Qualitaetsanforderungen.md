@@ -19,8 +19,7 @@ Dokumentieren Sie alle Qualitätsanforderungen, welche bisher nicht als Akzeptan
 | Q_4 | Dateityp bei Import einschränken |
 | Q_5 | Ladezeiten anzeigen beim Import der Dateien |
 | Q_6 | Ladezeiten anzeigen beim Rendering |
-| Q_7 | Ladezeiten anzeigen beim Rendering |
-| Q_8 | Import in einem Background Thread durchführen |
+| Q_7 | Import in einem Background Thread durchführen |
 
 ## Performance Epics
 | Id | Name |
