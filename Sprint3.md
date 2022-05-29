@@ -29,6 +29,7 @@ US_401 Deaktivierbarkeit der Feldstärken -> Mehr Steuerung möglich? <br>
 # Vorschlag Dominik
 US_602 Löschen aller Antennen und deren Feldstärken  <br>
 US_601 Löschen einzelner Antennen und Feldstärken <br>
+About und Settings Page erstellen <br>
 
 
 US_407 Auswahl der Feldstärke anhand des Tilts - Tilt slider ist jetzt schon in der mache <br>
