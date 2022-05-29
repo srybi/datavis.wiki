@@ -104,6 +104,7 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 
 ## Definition Of Ready
 - Jeder Entwickler versteht die Userstory
+- Die Userstory ist nach Komplexität abgeschätzt
 - Die Userstory hat nicht mehr als 13 Storypoints
 - Zur Userstory wurden Akzeptanzkriterien definiert, die die Userstory testbar machen
 - Die Akzeptanzkriterien sind so definert, dass kein Interpretationsspielraum für die jeweilige Erfüllung entsteht. 
@@ -113,4 +114,6 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 - Build Prozess funktioniert ohne Error
 - Die Applikation kann ohne Error Deployed werden. (Explor. Test)
 - Alle Akzeptanzkriterien sind erfüllt
+- Relevante Tests sind grün
+- Spielregeln wurden eingehalten
 - Ein zweiter Entwickler bestätigt die Richtigkeit des geschriebenen Codes (Merge Request)
