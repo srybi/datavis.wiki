@@ -26,4 +26,18 @@
 
 ## Ist
 
+| ID | Name | Ist Status |
+|----|------|------------|
+|US_113|Farbliche Darstellung von Sphären|Closed|
+|US_302|Speicherung der interpretierten Polarkoordinaten|Closed|
+|US_305|Interpretation der .ffs Dateien in linearer Darstellung|Closed|
+|US_404|Skalierung der Felstärke|Ongoing|
+|US_405|Logarithmische und Lineare Darstellung|Closed|
+|US_406|Auswahl der Feldstärke anhand der Frequenz|Closed|
+|US_501|Anweisungen in der App|Closed|
+|US_502|Basisdaten von Antenne und Feldstärke|obsolete >> US_503|
+|US_503|Essentielle Daten von Antenne und Feldstärke|Closed|
+
 ## Erkenntnisse
+- Negativ Werte nach dem Logaritmus können gelöscht werden. 
+- Datenbank: RoomDB, benötigt eigene Funktionen für Main und Background Threads.  
