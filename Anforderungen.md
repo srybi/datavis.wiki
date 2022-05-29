@@ -97,10 +97,7 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 
 ## Nichtfunktionale Anforderungen:
 
-| ID | Name | Beschreibung |
-| ------ | ------ | ------ |
-| NF_01| Abweichung der AR Darstellung | Moeglichst geringe Abweichung zwischen Darstellung der Feldstärke in CST und in der AR Applikation|
-| NF_02 | Eine App | Der Nutzer soll nur eine App nutzen müssen. Die Interpretation der Daten muss in der gleichen App geschehen |
+siehe [Qualitätsanforderungen](Qualitaetsanforderungen.md)
 
 ## Definition Of Ready
 - Jeder Entwickler versteht die Userstory

@@ -8,15 +8,16 @@
 * [Stakeholder](Stakeholders)
 * [Personas](Personas)
 * [Risko Management](Risiko-Management)
+* [Glossar](Glossar)
 
 ##### Technisch
 * [Anforderungen](Anforderungen)
-* [MVP](Minimum-Viable-Product)
+* [Qualitätsanforderungen](Qualitaetsanforderungen)
+* [Minimum Viable Product (MVP)](Minimum-Viable-Product)
 * [Datenmodell](Datenmodell)
 * [Kontextdiagramm](Kontextdiagramm)
-* [GUI](GUI)
+* [GUI Design](GUI)
 * [Formeln und Beispiele](Formeln-und-Beispiele)
-* [Glossar](Glossar)
 * [Rahmenbedingungen und Technologien](Technisch/Rahmenbedingungen-und-Technologien)
 
 ##### Teamwork
