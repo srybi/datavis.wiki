@@ -1,11 +1,11 @@
 > Siehe die Spielregeln zu [Standups, Meetings und Besprechungen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Spielregeln)
 
 ## Besprechung 29.05
-Ergebnisse
-    - Tassilo: Metadaten Objekt ausgebaut und an Datenbank angeschlossen, .csv Dateien können ausgelesen werden und nach Dateiname wird Typ zugewiesen. Schwierigkeit bei den Permissions beim auslesen von .csv Dateien -> gelöst
-    - Dominik
-    - Samuel
-    - Leo
+- Ergebnisse
+     - Tassilo: Metadaten Objekt ausgebaut und an Datenbank angeschlossen, .csv Dateien können ausgelesen werden und nach Dateiname wird Typ zugewiesen. Schwierigkeit bei den Permissions beim auslesen von .csv Dateien -> gelöst
+     - Dominik
+     - Samuel
+     - Leo
 - Qualitätsanforderungen angepasst - Nichtfunktionale ins Product Backlog -> Samuel legt User Stories an
 - Qualitätsanforderungen: Größere Verbesserungsansatzpunkte als Epics aufgenommen
 - Präsentation Slides besprochen -> Jeder bearbeitet noch
