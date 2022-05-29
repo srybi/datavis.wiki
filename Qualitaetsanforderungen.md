@@ -18,7 +18,7 @@ Dokumentieren Sie alle Qualitätsanforderungen, welche bisher nicht als Akzeptan
 | [Q_3](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/81) | Errorhandling bei Interpretation |
 | [Q_4](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/82) | Dateityp bei Import einschränken |
 | [Q_5](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/83) | Ladezeiten anzeigen beim Import der Dateien |
-| [Q_6]((https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/84)) | Ladezeiten anzeigen beim Rendering |
+| [Q_6]((https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/84) | Ladezeiten anzeigen beim Rendering |
 | [Q_7](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/85) | Import in einem Background Thread durchführen |
 
 ## Performance Epics
