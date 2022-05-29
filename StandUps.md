@@ -1,5 +1,16 @@
 > Siehe die Spielregeln zu [Standups, Meetings und Besprechungen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Spielregeln)
 
+## Besprechung 29.05
+- Tassilo: Metadaten Objekt ausgebaut und an Datenbank angeschlossen, .csv Dateien können ausgelesen werden und nach Dateiname wird Typ zugewiesen. Schwierigkeit bei den Permissions beim auslesen von .csv Dateien -> gelöst
+- Dominik
+- Samuel
+- Leo
+- Qualitätsanforderungen angepasst - Nichtfunktionale ins Product Backlog -> Samuel legt User Stories an
+- Qualitätsanforderungen: Größere Verbesserungsansatzpunkte als Epics aufgenommen
+- Präsentation Slides besprochen -> Jeder bearbeitet noch
+- Sprint #3 Backlog besprochen und neu abgeschätzt
+
+
 ## Besprechung 04.05
 
 - Neues Label im Dev-Board: **Redo**, als Auffangbecken für Issues die nicht im Spring n abgeschlossen werden konnten und im Sprint n+1 wieder aufgenommen werden.
