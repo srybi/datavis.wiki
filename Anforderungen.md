@@ -92,6 +92,7 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 
 | ID | Name |
 |----|------|
+| US_600 | Als Nutzer möchte ich einen Verwaltungsbereich um Antennen und Feldstärken zu verwalten. (Settings) |
 | [US_601](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/60) | Löschen einzelner Antennen und Feldstärken | Als Vorbereiter will ich in der Startansicht einzelne Antennen oder Feldstärken löschen um die App für den Präsenter vorzubereiten | S | S | 1 | Team | - Antennen und Feldstärken sind einzeln löschbar <br> - Beim Löschen, der Antennen und Feldstärken werden die Einträge der interpretierten Feldstärken gelöscht |
 | [US_602](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/61) | Löschen aller Antennen und deren Feldstärken | Als Vorbereiter will ich in der Startansicht alle Antennen und deren Feldstärken auf einmal löschen können, um die App in den Ausgangszustand zu bringen | S | S | 2 | Team | - Es ist ein Clear Button vorhanden.<br> - Beim Klick auf den Clear Button werden sämtliche Einträge der Datenbank gelöscht <br>  |
 
