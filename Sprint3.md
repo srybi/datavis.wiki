@@ -36,3 +36,15 @@ US_407 Auswahl der Feldstärke anhand des Tilts - Tilt slider ist jetzt schon in
 US_401 Deaktivierbarkeit der Feldstärke - Toggle Feldstärcke  <br>
 US_202 Nutzung ohne Rohdaten - Dummy Daten Hinterlegen  <br>
 US_204 Beschreibung der .ffs Datei <br>
+
+# Plan:
+
+US_202 Nutzung ohne Rohdaten - Dummy Daten Hinterlegen  <br>
+About und Settings Page erstellen <br>
+US_401 Deaktivierbarkeit der Feldstärke - Toggle Feldstärcke  <br>
+US_407 Auswahl der Feldstärke anhand des Tilts - Tilt slider ist jetzt schon in der mache <br>
+US_504 Metadaten -> Hauptsächlich UI und Verbesserungen am Code <br>
+US_601 Löschen von Feldstärken  <br>
+US_602 Löschen aller Antennen und deren Feldstärken  <br>
+
+US_111 & US_114 Vektorpfeile <br> ??
