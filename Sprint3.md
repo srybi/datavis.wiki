@@ -47,4 +47,4 @@ US_504 Metadaten -> Hauptsächlich UI und Verbesserungen am Code <br>
 US_601 Löschen von Feldstärken  <br>
 US_602 Löschen aller Antennen und deren Feldstärken  <br>
 
-US_111 & US_114 Vektorpfeile <br> ??
+US_404 Skalierung der Feldstärke
