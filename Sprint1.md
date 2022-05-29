@@ -142,5 +142,4 @@ Lösung: (Vermutung) Nicht mehr 65.000 einzelne Objekte erzeugen, sondern 1 gro�
 - Definition of Ready wird überarbeitet -> Leo
 - Es wird auf Kommentare im Code geachtet -> Jeder. In [Spielregeln](Spielregeln.md) aufgenommen
 - Es gibt eine klare Aufgabenverteilung durch Issues
-- ? Teamaufteilung wenns passt
-- ? Überarbeitung der Spielregeln bzgl. Termine etc.
+- Überarbeitung der Spielregeln bzgl. Stand-Ups -> Stefan 
