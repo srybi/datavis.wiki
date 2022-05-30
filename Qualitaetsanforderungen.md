@@ -37,7 +37,6 @@ Dokumentieren Sie alle Qualitätsanforderungen, welche bisher nicht als Akzeptan
 
 ### Angriffsszenarien 
 
-- Datavis besitzt keinerlei Onlineverbindungen bzw. Funktionen. 
 - Der einzige Input kann über die Importfunktion erfolgen. Darüber kann versucht werden, nicht vorgesehene Daten zu importieren. (Beschränkung von importierbaren Dateitypen, Abbruch der Importverarbeitung, wenn Daten nicht dem erwarteten Schema folgen)
 - Logdatei lässt Rückschlüsse auf interne App Abläufe zu
 
