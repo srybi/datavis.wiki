@@ -51,6 +51,8 @@
 |US_503|Essentielle Daten von Antenne und Feldstärke|Closed|
 
 ## Erkenntnisse
-- Negativ Werte nach dem Logaritmus können gelöscht werden. 
+[Sprint #2 Präsentation](resources/../presentations/Presentation_Sprint2.pdf)
+
+- Negativwerte bei logarithmischer Darstellungen können gelöscht werden. 
 - Datenbank: RoomDB, benötigt eigene Funktionen für Main und Background Threads.  
-- In der Appliaktion fehlen noch Implementation, die die Usability der Applikation verbessern würden, z.B.: Ladescreen beim Import, Visual Cue für das Bottom Sheet, etc.
+- In der Applikation fehlen noch Features, die die Usability der Applikation verbessern würden, z.B.: Ladescreen beim Import, Visual Cue für das Bottom Sheet, etc.
