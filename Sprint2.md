@@ -40,7 +40,6 @@
 
 | ID | Name | Ist Status |
 |----|------|------------|
-|US_113|Farbliche Darstellung von Sphären|Closed|
 |US_302|Speicherung der interpretierten Polarkoordinaten|Closed|
 |US_305|Interpretation der .ffs Dateien in linearer Darstellung|Closed|
 |US_404|Skalierung der Felstärke|Ongoing|
