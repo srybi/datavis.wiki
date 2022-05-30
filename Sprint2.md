@@ -26,6 +26,13 @@
 
 ## Ist
 
+- Import Maske der Applikation ist voll funktionsfähig. Es können Antennen Modelle (.glb), Metdadatein (.csv) und Feldstärken (.ffs) hochgeladen werden.
+- Nach dem Import der .ffs Datei wird die Feldstärke direkt interpretiert und das Ergebnis in der Datenbank abgespeichert, um die Wartezeit in der AR-Darstellung zu reduzieren. 
+- Es können jegliche .ffs Datein (bis zu ~65k Messwerte) interpretiert und dargestellt werden.
+- Innerhalb der AR-Activität kann der Nutzer durch einen Fling-Up das Bottom-Sheet öffnen (siehe Glossar). 
+- Durch Interaktion mit dem Bottom-Sheet kann der Nutzer den Interpretationsmodus und die Frequenz der zuletzt dargestellten Feldstärke anpassen und die Änderungen direkt in der AR-Darstellung betrachten. 
+- Im Bottom-Sheet wird - abhängig der gerade dargestellten Feldstärke - der HPBW angezeigt. 
+
 | ID | Name | Ist Status |
 |----|------|------------|
 |US_113|Farbliche Darstellung von Sphären|Closed|
@@ -41,3 +48,4 @@
 ## Erkenntnisse
 - Negativ Werte nach dem Logaritmus können gelöscht werden. 
 - Datenbank: RoomDB, benötigt eigene Funktionen für Main und Background Threads.  
+- In der Appliaktion fehlen noch Implementation, die die Usability der Applikation verbessern würden, z.B.: Ladescreen beim Import, Visual Cue für das Bottom Sheet, etc.
