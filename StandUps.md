@@ -4,8 +4,8 @@
 - Ergebnisse
      - Tassilo: Metadaten Objekt ausgebaut und an Datenbank angeschlossen, .csv Dateien können ausgelesen werden und nach Dateiname wird Typ zugewiesen. Schwierigkeit bei den Permissions beim auslesen von .csv Dateien -> gelöst
      - Dominik: Importmaske erweitert. Import von Antennen Datein sowie Feldstärken FFS Datein.  Bugfix der ImportMaske. Datenbank: Funktionen für MainThread sowie BackgroundThread erstellt.
-     - Samuel
-     - Leo
+     - Samuel: Anweisungen in der App umgesetzt. In der Hauptansicht als (?) Button der zu einem neuen Sheet führt.
+     - Leo: Persistierung der .ffs Datei in der Datenbank. Komplizierter/mehr Aufwand als erwartet. Einlesen der .ffs und Wechsel der Frequenzen anhand Slider im Bottom Sheet funktioniert
 - Qualitätsanforderungen angepasst - Nichtfunktionale ins Product Backlog -> Samuel legt User Stories an
 - Qualitätsanforderungen: Größere Verbesserungsansatzpunkte als Epics aufgenommen
 - Präsentation Slides besprochen -> Jeder bearbeitet noch
