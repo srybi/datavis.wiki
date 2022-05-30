@@ -53,6 +53,15 @@ Antennendiagramme werden oft logarithmisch in Dezibel aufgetragen, da die Nebenk
 </tr>
 
 <tr>
+<td>Bottom Sheet</td>
+<td>Grafische Benutzeroberfläche, die ergänzende Inhalte darstellt und an der unteren Seite der mobilen Applikation fixiert ist.</td>
+<td>
+
+[Dokumentation](https://material.io/components/sheets-bottom#usage)
+</td>
+</tr>
+
+<tr>
 <td>CREO</td>
 <td>Simulationssoftware von physischen Prototypen</td>
 <td>
@@ -120,6 +129,17 @@ Die grafische Darstellung der räumlichen Verteilung der abgestrahlten Energie
 Im Gegensatz zum _Nahfeld_, welches die unmittelbare Nähe der Antenne beschreibt und keine Abstrahlung aufweist, ist das _Fernfeld_ das elektromagnetische Feld der Antenne.
 </td>
 <td>
+</td>
+</tr>
+
+<tr>
+<td>Fling-Up</td>
+<td>
+Eine Fingerbewegung des Nutzers mit folgenden Ablauf. Finger am Bildschirm -> Scroll nach Oben -> Während der Scroll Bewegung wird der Finger abgehoben
+</td>
+<td>
+
+[Beschreibung](https://www.informit.com/articles/article.aspx?p=2262133&seqNum=3#:~:text=For%20example%2C%20a%20fling%20gesture,stop%20before%20lifting%20the%20finger).)
 </td>
 </tr>
 
