@@ -63,7 +63,7 @@
 
 #### Was lief gut?
 - Rollenverteilung und Aufteilung lief wie in Sprint #1 gut
-- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](Sprint1#jni-global-reference-table-overflow))
+- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/62)
 - Direkter Kontakt zum Maintainer der SDK Sceneform
 - Kundenkommunikation war positiv; Tobias Mann hat Kollegen im Unternehmen eine Demoversion der App gezeigt
 - Aufeinander aufbauende User Stories wurden gut nacheinander abgearbeitet
@@ -86,7 +86,8 @@
 
 #### Was beschäftigt uns noch immer?
 
-- Performance der Applikation (siehe [Qualitätsanforderungen](Qualitaetsanforderungen.md))
+- Performance der Applikation (siehe [Qualitätsanforderungen](Qualitaetsanforderungen)
+- Skalierung
 - Darstellung als Globus
 - Zukunftsvision der App
   
