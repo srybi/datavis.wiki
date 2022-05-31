@@ -90,6 +90,8 @@
 - Darstellung als Globus
 - Zukunftsvision der App
   
-# Maßnahmen
+### Maßnahmen
+
 - Stefan war das Wochenende blockiert -> Näheres Anschauen vom Code und Protokollen folgende Woche
-- Projekt/Verzeichnisstruktur ist nicht optimal -> Überarbeiten
+- Projekt/Verzeichnisstruktur ist nicht optimal -> Jeder achtet auf Logik
+- Meeting mit Tobias Mann / Philip Genter um Zukunftsvision näher aufzunehmen -> Tassilo
