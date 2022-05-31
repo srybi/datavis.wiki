@@ -10,32 +10,23 @@
 
 | ID | Name | Priority | Story Points |
 |----|------|------|------|
+| US_202 | Nutzung ohne Rohdaten | Middle | 5 |
+| US_407 | Auswahl der Feldstärke anhand des Tilts | High | 8 |
+| US_504 | Wichtige Daten von Antennen und Feldstärken | Middle | 5 |
+| US_601 | Löschen einzelner Antennen und Feldstärken | Middle | 2 |
+| US_602 | Löschen aller gespeicherten Antennen und Feldstärken | Low | 2 |
+| US_603 | Anzeigen aller gespeicherten Antennen und Feldstärken | Middle | 2 |
+| US_604 | Erstellung einer About Page | Low | 2 |
+| US_404  | Skalierung der Feldstärken | High | 8 |
 
 
-**Velocity (Summe der SP):** 
+**Velocity (Summe der SP): 34**
 
 ## Ist
 
 ## Erkenntnisse
 
-# Vorschlag Tassilo
 
-US_407 Auswahl anhand Tilt <br>
-US_504 Metadaten -> Hauptsächlich UI und Verbesserungen am Code <br>
-US_601 Löschen von Feldstärken  <br>
-US_111 & US_114 Vektorpfeile <br>
-US_401 Deaktivierbarkeit der Feldstärken -> Mehr Steuerung möglich? <br>
-
-# Vorschlag Dominik
-US_602 Löschen aller Antennen und deren Feldstärken  <br>
-US_601 Löschen einzelner Antennen und Feldstärken <br>
-About und Settings Page erstellen <br>
-
-
-US_407 Auswahl der Feldstärke anhand des Tilts - Tilt slider ist jetzt schon in der mache <br>
-US_401 Deaktivierbarkeit der Feldstärke - Toggle Feldstärcke  <br>
-US_202 Nutzung ohne Rohdaten - Dummy Daten Hinterlegen  <br>
-US_204 Beschreibung der .ffs Datei <br>
 
 # Plan:
 

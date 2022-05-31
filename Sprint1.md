@@ -136,7 +136,7 @@ Lösung: (Vermutung) Nicht mehr 65.000 einzelne Objekte erzeugen, sondern 1 gro�
 
 
   
-# Maßnahmen
+### Maßnahmen
 - Im Jour Fixe auf das Wesentliche beschränken und die Redezeit besser planen -> Tassilo und Stefan
 - Um die doppelte Pflege der Anforderungen zu vermeiden, wird die Anforderungsliste innerhalb der Wiki minimiert. Die Anforderungen werden auf das Issue-Board verlinkt und nur dort gepflegt. -> Stefan (Done)
 - Definition of Ready wird überarbeitet -> Leo
