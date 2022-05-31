@@ -63,7 +63,7 @@
 
 #### Was lief gut?
 - Rollenverteilung und Aufteilung lief wie in Sprint #1 gut
-- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](Sprint1.md#jni-global-reference-table-overflow))
+- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](Sprint1#jni-global-reference-table-overflow))
 - Direkter Kontakt zum Maintainer der SDK Sceneform
 - Kundenkommunikation war positiv; Tobias Mann hat Kollegen im Unternehmen eine Demoversion der App gezeigt
 - Aufeinander aufbauende User Stories wurden gut nacheinander abgearbeitet
@@ -92,6 +92,5 @@
   
 ### Maßnahmen
 
-- Stefan war das Wochenende blockiert -> Näheres Anschauen vom Code und Protokollen folgende Woche
-- Projekt/Verzeichnisstruktur ist nicht optimal -> Jeder achtet auf Logik
+- Projekt/Verzeichnisstruktur ist nicht optimal und muss überarbeitet werden -> tbd.
 - Meeting mit Tobias Mann / Philip Genter um Zukunftsvision näher aufzunehmen -> Tassilo
