@@ -63,7 +63,7 @@
 
 #### Was lief gut?
 - Rollenverteilung und Aufteilung lief wie in Sprint #1 gut
-- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/62)
+- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/62))
 - Direkter Kontakt zum Maintainer der SDK Sceneform
 - Kundenkommunikation war positiv; Tobias Mann hat Kollegen im Unternehmen eine Demoversion der App gezeigt
 - Aufeinander aufbauende User Stories wurden gut nacheinander abgearbeitet
@@ -93,7 +93,7 @@
   
 ### Maßnahmen
 
-- Wissensübertragung innerhalb des Teams, durch Update Nachrichten (siehe [Spielregeln](Spielregeln) -> Alle
+- Wissensübertragung innerhalb des Teams, durch Update Nachrichten (siehe [Spielregeln](Spielregeln)) -> Alle
 - Bessere Kommunikation bei Verteilung der Issues -> Alle (DONE)
 - Projekt/Verzeichnisstruktur ist nicht optimal und muss überarbeitet werden -> tbd.
 - Meeting mit Tobias Mann / Philip Genter um Zukunftsvision näher aufzunehmen -> Tassilo
