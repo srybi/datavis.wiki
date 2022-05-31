@@ -55,3 +55,41 @@
 - Negativwerte bei logarithmischer Darstellungen können gelöscht werden. 
 - Datenbank: RoomDB, benötigt eigene Funktionen für Main und Background Threads.  
 - In der Applikation fehlen noch Features, die die Usability der Applikation verbessern würden, z.B.: Ladescreen beim Import, Visual Cue für das Bottom Sheet, etc.
+
+
+## Retrospektive
+
+
+
+#### Was lief gut?
+- Rollenverteilung und Aufteilung lief wie in Sprint #1 gut
+- Troubleshooting eines aufgekommenen Blockers ging fix ([Global reference overflow](Sprint1.md#jni-global-reference-table-overflow))
+- Direkter Kontakt zum Maintainer der SDK Sceneform
+- Kundenkommunikation war positiv; Tobias Mann hat Kollegen im Unternehmen eine Demoversion der App gezeigt
+- Aufeinander aufbauende User Stories wurden gut nacheinander abgearbeitet
+- Übergänge der Entwicklung haben gut funktioniert, viel Kommunikation und Hilfeleistung im Team, Besprechungen (statt Standups) sind effektiv
+
+#### Was haben wir gelernt? 
+
+- Sprint war ein wenig überladen
+- Tassilo musste sich einarbeiten in neue Technologie -> Mehr Aufwand als geplant
+- Leo hat zu viel Zeit investiert -> Umfang der Userstory nicht richtig eingeschätzt
+- [Powerpoint-Folien](presentations/Presentation_Sprint2.pdf) beschleunigen den JF, wir haben die Zeit eingehalten!
+- Projekt/Verzeichnisstruktur ist nicht optimal, schwer zum Zurechtfinden
+
+
+#### Was sollten wir nächstes mal anders machen? 
+
+- Kleine User Stories, bessere Umfangsabschätzung
+- Einarbeitung/Lernen bei der Schätzung mehr beachten
+
+
+#### Was beschäftigt uns noch immer?
+
+- Performance der Applikation (siehe [Qualitätsanforderungen](Qualitaetsanforderungen.md))
+- Darstellung als Globus
+- Zukunftsvision der App
+  
+# Maßnahmen
+- Stefan war das Wochenende blockiert -> Näheres Anschauen vom Code und Protokollen folgende Woche
+- Projekt/Verzeichnisstruktur ist nicht optimal -> Überarbeiten
