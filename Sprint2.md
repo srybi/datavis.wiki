@@ -93,5 +93,7 @@
   
 ### Maßnahmen
 
+- Wissensübertragung innerhalb des Teams, durch Update Nachrichten (siehe [Spielregeln](Spielregeln) -> Alle
+- Bessere Kommunikation bei Verteilung der Issues -> Alle (DONE)
 - Projekt/Verzeichnisstruktur ist nicht optimal und muss überarbeitet werden -> tbd.
 - Meeting mit Tobias Mann / Philip Genter um Zukunftsvision näher aufzunehmen -> Tassilo
