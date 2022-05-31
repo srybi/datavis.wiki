@@ -86,7 +86,7 @@
 
 #### Was beschäftigt uns noch immer?
 
-- Performance der Applikation (siehe [Qualitätsanforderungen](Qualitaetsanforderungen)
+- Performance der Applikation (siehe [Qualitätsanforderungen](Qualitaetsanforderungen))
 - Skalierung
 - Darstellung als Globus
 - Zukunftsvision der App

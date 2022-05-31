@@ -141,7 +141,7 @@
 <td>Teemmeeting - Wöchentliche Absprache </td>
 <td>
 
-[Protokoll](meeting_minutes/Meeting_Minutes_07.05 Teammeeting.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_07.05 Teammeating.pdf)
 </td>
 </tr>
 <tr>
@@ -181,6 +181,7 @@
 <td>
 
 [Protokoll](meeting_minutes/Meeting_Minutes_21.05.pdf)
+
 </td>
 </tr>
 
@@ -209,6 +210,10 @@
 <td>30.05.2022</td>
 <td>Ü6 Weiterentwicklung zweiter Sprint</td>
 <td>
+
+[Protokoll](meeting_minutes/Meeting_Minutes_30.05.pdf)
+
+[Präsentation](presentations/Presentation_Sprint2.pdf)
 
 </td>
 </tr>
