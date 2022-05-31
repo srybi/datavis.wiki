@@ -12,7 +12,11 @@ Link zu der Datei in der gitlab Wiki:
 | [datavis_antenna_asm.glb](resources/data/datavis_antenna_asm.glb)  | Manuell konvertierte Beispiel-Antenne        | -     |
 | [20220424_multifrq](resources/data/20220424_multifrq.ffs)   | Ausführlichere .ffs Datei mit mehreren Frequenzen und Feldstärken        | 24.04.2022      |
 | [Synth_Array_Data](resources/data/Synth_Array_Data.zip)   | Ericsson Tool-Export Ordner, von Tobias bereitgestellt        | 19.05.2022      |
-| [a](resources/data/a.ffs)  | Von Tobias ausprobierte Datei - Bug bei der Darstellung gefunden    |    24.05.2022 |
+| [4x3_array_1700MHz_2700MHz_2deg_14deg](resources/data/4x3_array_1700MHz_2700MHz_2deg_14deg.zip)  | Einzelfrequenz-FFS-Dateien, Metadaten, Screenshot mit Antennen-Kurzinfo    |    31.05.2022 |
+| [6x1_array_800MHz_900Mhz_0de_6dega](resources/data/6x1_array_800MHz_900Mhz_0de_6deg.zip) | Einzelfrequenz-FFS-Dateien, Metadaten, Screenshot mit Antennen-Kurzinfo       |    31.05.2022 |
+| [10x1_array_1700MHz_2200MHz_0deg_7deg](resources/data/10x1_array_1700MHz_2200MHz_0deg_7deg.zip)  | Einzelfrequenz-FFS-Dateien, Metadaten, Screenshot mit Antennen-Kurzinfo       |    31.05.2022 |
+| [datavis_antenna_4x3_asm](resources/data/datavis_antenna_4x3_asm.stp)  | primitive-Pseudo-Antenne, in der so ein 4x3-Array stecken könnte…  |    31.05.2022 |
+| [datavis_antenna_6x1_asm](resources/data/6x1_array_800MHz_900Mhz_0de_6deg.zip)  | Gehäuse der Antenne    |    31.05.2022 |
 
 
 ## Kartesisches Koordinatensystem
