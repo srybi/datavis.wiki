@@ -80,13 +80,19 @@ Die Ausgestaltung und der Umfang liegt im eigenen Ermessen.
 
 ## 3.0 Issues
 
-In Protokollen festgehaltene Action Items werden als Issues aufgenommen. Jedes Teammitglied ist für sein zugewiesenes Issue verantwortlich, kontrolliert und schließt es selber. 
+- In Protokollen festgehaltene Action Items werden als Issues aufgenommen. Jedes Teammitglied ist für sein zugewiesenes Issue verantwortlich, kontrolliert und schließt es selber. 
+
+- User Stories werden vor der Bearbeitung noch einmal auf Konsistenz und Vollständigkeit der Akzeptanzkriterien geprüft
+- Qualitätsanforderungen werden als User Story markiert und im Dev Board aufgenommen
+- Bugfixes werden im Dev-Board aufgenommen
+
 
 ## 4.0 Wiki
 
 #### 4.1 Dokumenten Management
 
 Alle notwendigen Dokumente werden entweder in im Repository der Wiki abgelegt oder über onedrive für jeden sichtbar dargestellt
+
 
 #### 4.2 Verlinkungen
 

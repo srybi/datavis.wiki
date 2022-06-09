@@ -1,5 +1,18 @@
 > Siehe die Spielregeln zu [Standups, Meetings und Besprechungen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Spielregeln)
 
+## Besprechung 06.05
+- Dominik: Skalierungsfaktor durch viel ausprobieren herausgefunden (1-0,5 ist gut) Hardgecodeter Skalierungsfaktor wegen merge-conflicts vorläufig drin gelassen obwohl er nicht verwendet wird.
+- Antennenmodell Skalierung muss noch behandelt werden: Frage: Wie misst man Modellgröße?
+- Leo: Management Page für Antennen/Feldstärken/Metadaten angelegt. 
+- Permissions beim Reinladen werden über Android 9 Methode gelöst -> Die Methode is deprecated for Android 11. Leo testet ActivityResultLauncher. Dominik: Intent kann man mit data.extras Strings übergeben
+- (?)- Button in Import und Management Page wäre hilfreich
+- Tassilo: Folder-Read angelegt. Bottom-Sheet zeigt jetzt einzelne Metadaten.
+- Elegantere Lösung statt einzelner Methoden: SQL Request List für alle Metadaten erstellen und als Observable Livedata behandeln
+- Ladezeiten schwer darstellbar da kompletter Screen einfriert
+- Dominik baut Immediate Progressbar ein
+- Error Handling zugewiesen
+- Präsentation für 13.06 noch zu bearbeiten
+
 ## Besprechung 29.05
 - Ergebnisse
      - Tassilo: Metadaten Objekt ausgebaut und an Datenbank angeschlossen, .csv Dateien können ausgelesen werden und nach Dateiname wird Typ zugewiesen. Schwierigkeit bei den Permissions beim auslesen von .csv Dateien -> gelöst
