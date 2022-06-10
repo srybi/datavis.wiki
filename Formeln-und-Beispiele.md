@@ -16,7 +16,7 @@ Link zu der Datei in der gitlab Wiki:
 | [6x1_array_800MHz_900Mhz_0de_6dega](resources/data/6x1_array_800MHz_900Mhz_0de_6deg.zip) | Einzelfrequenz-FFS-Dateien, Metadaten, Screenshot mit Antennen-Kurzinfo       |    31.05.2022 |
 | [10x1_array_1700MHz_2200MHz_0deg_7deg](resources/data/10x1_array_1700MHz_2200MHz_0deg_7deg.zip)  | Einzelfrequenz-FFS-Dateien, Metadaten, Screenshot mit Antennen-Kurzinfo       |    31.05.2022 |
 | [datavis_antenna_4x3_asm](resources/data/datavis_antenna_4x3_asm.stp)  | primitive-Pseudo-Antenne, in der so ein 4x3-Array stecken könnte…  |    31.05.2022 |
-| [datavis_antenna_6x1_asm](resources/data/6x1_array_800MHz_900Mhz_0de_6deg.zip)  | Gehäuse der Antenne    |    31.05.2022 |
+| [datavis_antenna_6x1_asm](resources/data/datavis_antenna_6x1_asm.stp)  | Gehäuse der Antenne    |    31.05.2022 |
 
 
 ## Kartesisches Koordinatensystem
