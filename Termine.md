@@ -222,6 +222,7 @@
 <td>
 
 [Präsentation .pptx](presentations/datavis_Usability%20Test_10.06.pptx)
+
 [Präsentation .pdf](presentation/../presentations/datavis_Usability%20Test_10.06.pdf)
 </td>
 </tr>
