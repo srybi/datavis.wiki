@@ -220,6 +220,10 @@
 <tr>
 <td>13.06.2022</td>
 <td>Ü7 Usability Weißwurstfrühstück</td>
+
+[Präsentation .pptx](presentations/datavis_Usability%20Test_10.06.pptx)
+[Präsentation .pdf](presentation/../presentations/datavis_Usability%20Test_10.06.pdf)
+
 <td>
 
 </td>
