@@ -96,6 +96,13 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 | [US_602](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/61) | Löschen aller Antennen und deren Feldstärken | Als Vorbereiter will ich in der Startansicht alle Antennen und deren Feldstärken auf einmal löschen können, um die App in den Ausgangszustand zu bringen | S | S | 2 | Team | - Es ist ein Clear Button vorhanden.<br> - Beim Klick auf den Clear Button werden sämtliche Einträge der Datenbank gelöscht <br>  |
 | [US_603](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/86) | Anzeigen aller gespeicherten Antennen und Feldstärken |
 
+## Epics
+
+| ID | Name |
+| ------ | ------ |
+| E_01 | Darstellung der Feldstärke als "verformter" Globus |
+
+
 ## Nichtfunktionale Anforderungen:
 
 siehe [Qualitätsanforderungen](Qualitaetsanforderungen.md)
