@@ -43,10 +43,8 @@ Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, d
 | [US_101](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/9) | Positionierung der Antenne im Raum |
 | [US_109](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/33) | Positionierung der Antenne an der Wand | 
 | [US_110](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/34) | Feldstärke als Schar von Sphären anzeigen | 
-| [US_112](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/36) | Feldstärke als "verformter" Globus anzeigen | 
 | [US_113](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/37) | Farbliche Darstellung von Sphären | 
 | [US_114](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/38) | Farbliche Darstellung von Vektorpfeilen | 
-| [US_115](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/39) | Farbliche Darstellung von Globen | 
 | [US_107](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/16) | Gleichzeitige Darstellung mehrerer Antennen und Feldstärken | 
 | [US_108](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/21) | Kombinierte Darstellung von Antenne und Feldstärke |
 
