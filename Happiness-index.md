@@ -12,8 +12,10 @@
 | 19 GUI | :blush:| :blush: | :blush: | :grin: | :grin: |
 | 20 Sprint #1| :neutral_face: | :blush:| :blush: | :grin: | :grin: | 
 | 21 Sprint #2| :blush: | :blush: | :blush: | :grin: | :neutral_face:  | 
-| 22 Sprint #3| | |  |  |  | 
-| 23 Sprint #3| | |  |  |  | 
+| 22 Sprint #3| :blush: | :blush: | :blush: |  | :blush: | 
+| 23 Sprint #3| :blush: | :blush: | :blush: |  | :blush: | 
+| 24 Sprint #4| | |  |  |  | 
+| 25 Ende| | |  |  |  | 
 
 
 
