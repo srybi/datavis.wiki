@@ -1,6 +1,19 @@
 > Siehe die Spielregeln zu [Standups, Meetings und Besprechungen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Spielregeln)
 
-## Besprechung 06.05
+## Besprechung 11.06
+- Absprache Fortschritt
+- Zukunft TODOs: 
+    - Teal Farbe auf Ericsson Blau ändern
+    - Feldstärke rotieren als User Story aufnehmen -> Leo
+    - Word Vorlage für Protokoll Usability Test -> Tassilo
+    - .ppt und Miro Board für Termin Dienstag -> Tassilo
+- Absprache Übungsblatt 7
+- Reevaluierung der Sprint #3 Userstory Weights
+- Reevaluierung der Sprint #3 Qualitätsanforderung Weights
+- Leo übernimmt Erstellung von Slides zu: Sprint Backlog, Velocities und Future Outlook
+
+
+## Besprechung 06.06
 - Dominik: Skalierungsfaktor durch viel ausprobieren herausgefunden (1-0,5 ist gut) Hardgecodeter Skalierungsfaktor wegen merge-conflicts vorläufig drin gelassen obwohl er nicht verwendet wird.
 - Antennenmodell Skalierung muss noch behandelt werden: Frage: Wie misst man Modellgröße?
 - Leo: Management Page für Antennen/Feldstärken/Metadaten angelegt. 
