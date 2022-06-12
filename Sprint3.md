@@ -41,7 +41,7 @@
 | ------ | ------ | ------ |------ |
 | [Q_1](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/79) | Errorhandling bei Datenimport | 2 |  Closed |
 | [Q_2](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/80) | Errorhandling bei Rendering | 2 |  Closed |
-| [Q_3](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/81) | Errorhandling bei Interpretation |  |  Closed |
+| [Q_3](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/81) | Errorhandling bei Interpretation | 3 |  Closed |
 | [Q_4](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/82) | Dateityp bei Import einschränken | 2 |  Closed |
 | [Q_5](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/83) | Ladezeiten anzeigen beim Import der Dateien | 1 |  Obsolete |
 | [Q_6](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/84) | Ladezeiten anzeigen beim Rendering | 1 |  Obsolete |
