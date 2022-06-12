@@ -28,7 +28,7 @@
 
 | ID | Name | Priority | Story Points| Ist Status |
 |----|------|------|------|------|
-| US_202 | Nutzung ohne Rohdaten | Middle | | Closed |
+| US_202 | Nutzung ohne Rohdaten | Middle | 5 | Closed |
 | US_407 | Auswahl der Feldstärke anhand des Tilts | High |  -> 10 | Closed |
 | US_504 | Wichtige Daten von Antennen und Feldstärken | Middle | -> 8 | Closed |
 | US_601 | Löschen einzelner Antennen und Feldstärken | Middle | 2 | Closed |
