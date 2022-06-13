@@ -64,10 +64,20 @@ Klicke [hier](presentations/Sprint3_Slides%20-v1.pdf) um die Präsentation unser
 
 
 #### Was lief gut?
+- Re-Evaluierung der Sprint Velocity
+- Qualitätsanforderungen als Task wahrgenommen
+- Wenig Projektmanagement Overhead
+- Wissensverteilung im Team
 
 #### Was haben wir gelernt? 
-
+- Größer werdende Code-Base sorgt für steigenden Komplexität, wenn man nicht auf die Codequalität achtet. 
+- Einarbeitungszeiten können vermieden werden, wenn Entwickler an ihrem Code weiterentwickeln. Jedoch erhöht sich dadurch auch der [Bus factor](https://en.wikipedia.org/wiki/Bus_factor).
+- Last minute changes sind sehr stressig.
 
 #### Was sollten wir nächstes mal anders machen? 
+- Festlegen eines Sprintabschluss-Termins (inklusive "Code Freeze"), um last minute changes zu vermeiden. 
 
 #### Was beschäftigt uns noch immer?
+- Android Kompatibilität ist ein immer wieder aufkommendes Thema, das hoffentlich im letzten Sprint geklärt wird
+- Refactoring der Code-Base 
+- Überarbeitung der Usability 
