@@ -54,7 +54,7 @@
 **Velocity Gesamt (Summe der SP): 55**
 
 ## Erkenntnisse
-[Ergebnisse](presentations/Ergebnisse_Sprint3.png)
+![Ergebnisse](presentations/Ergebnisse_Sprint3.png)
 
 
 ## Retrospektive
