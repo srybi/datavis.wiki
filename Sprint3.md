@@ -56,7 +56,7 @@
 ## Erkenntnisse
 Klicke [hier](presentations/Sprint3_Slides%20-v1.pdf) um die Präsentation unserer Ergebnisse, sowie das Sprint Planning für Sprint 4 herunterzuladen.
 
-[Ergebnisse](presentations/Ergebnisse_Sprint3.png)
+![Ergebnisse](presentations/Ergebnisse_Sprint3.png)
 
 
 ## Retrospektive
