@@ -54,6 +54,8 @@
 **Velocity Gesamt (Summe der SP): 55**
 
 ## Erkenntnisse
+Klicke [hier](presentations/Sprint3_Slides%20-v1.pdf) um die Präsentation unserer Ergebnisse, sowie das Sprint Planning für Sprint 4 herunterzuladen.
+
 [Ergebnisse](presentations/Ergebnisse_Sprint3.png)
 
 
