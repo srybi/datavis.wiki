@@ -71,3 +71,11 @@ Import -> Import Antenne -> Confirm "Antenne x Importieren?" -> Starte Import ->
 - horizontaler Modus in der ARActivity
 - BUG: Beim Aufrufen der `update()` Funktion wird nicht die bereits dargestellte Antenne gelöscht & ein zweites mal rendert.
 - Dynamische Skalierung der `.glb` Datei
+
+## leost
+
+- Unklar wie man Antenne platziert und was danach möglich ist (verschieben, interaktion durch Bottom Sheet) 
+- Schwierig eine komplette Konfiguration zu importieren (Keine Hinweise) 
+- Import Maske als Wizzard, so weiß man immer welcher Schritt als nächstes kommt. 
+- Dateiimport ist schwierig -> aus welchen Ordnern darf importiert werden, welches Dateiformat ist zulässig (im Voraus statt nachher als Error) 
+- “Apply Changes” Button besser erkenntlich machen! 
