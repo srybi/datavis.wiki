@@ -13,7 +13,7 @@
 ##### Technisch
 * [Anforderungen](Anforderungen)
 * [Qualitätsanforderungen](Qualitaetsanforderungen)
-* [Usability](Usability_Test)
+* [Usability Test](Usability_Test)
 * [Minimum Viable Product (MVP)](Minimum-Viable-Product)
 * [Datenmodell](Datenmodell)
 * [Kontextdiagramm](Kontextdiagramm)

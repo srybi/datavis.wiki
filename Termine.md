@@ -225,6 +225,10 @@
 
 [Präsentation .pdf](presentation/../presentations/datavis_Usability%20Test_10.06.pdf)
 
+[Sprint 3 Ergebnisse](presentations/Sprint3_Slides%20-v1.pdf)
+
+[Usability Test Ergebnisse & Protokoll](Usability_Test.md)
+
 </td>
 </tr>
 <tr>
