@@ -1,5 +1,10 @@
 > Siehe die Spielregeln zu [Standups, Meetings und Besprechungen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Spielregeln)
 
+## Besprechung 13.06
+
+- Besprechung Usability Test
+- Absprache Dienstag Meeting
+
 ## Besprechung 11.06
 - Absprache Fortschritt
 - Zukunft TODOs: 
