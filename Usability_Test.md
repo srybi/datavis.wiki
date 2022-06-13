@@ -44,3 +44,30 @@ Import -> Import Antenne -> Confirm "Antenne x Importieren?" -> Starte Import ->
 ### Allgemein
 - Die Toasts werden zu leicht übersehen. -> Textfelder nutzen
 - Zurück Buttons fehlen
+
+### srybi
+
+#### BottomSheet
+- Visual Cue beim Bottom Sheet ist nicht aussagekräftig genug
+- Apply Button im Bottom Sheet mehr hervorheben
+- Frequenz & Tilt: Momentanen Value anzeigen;
+- Frequenz & Tilt: lila -> weiß
+- Metadaten im Bottom Sheet sind out of screen
+
+#### Landing Page
+- Wenn nur eine Antenne in der Landing page, dann unklar
+- Antenna Items in der Landing Page sollen bearbeitbar und löschbar sein. 
+
+#### Import Maske
+- Tatsächlich nur für den Import bzw. das anlegen einer neuen Antenne benutzen
+- Pfelge schon vorhanden Antennen auslagern, aber gleiches Layout benutzen
+- Beim Einfügen von Metadaten wird kein Visual Cue gesetzt
+
+#### ARActivity
+- Mehrere Antennen in der ARActivity anzeigen. Disable?
+- Wenn Mehrere Antennen in AR dargestellt, dann ...
+  - wurde versucht "per Click" eine auszuwählen um diese zu bearbeiten
+  - wurde versucht eine dargestellte antenne wieder zu löschen
+- horizontaler Modus in der ARActivity
+- BUG: Beim Aufrufen der `update()` Funktion wird nicht die bereits dargestellte Antenne gelöscht & ein zweites mal rendert.
+- Dynamische Skalierung der `.glb` Datei
