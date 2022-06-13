@@ -11,3 +11,36 @@
 
 ### Probleme:
 - Bottom Sheet abgestürzt (Zuordnung Tilt-Frequenz?)
+
+
+### DK
+### AR: 
+- Metadaten: Es fehlen die Einheiten: Frequanz [GHz] 123
+- Wenn Keine Metadaten vorhanden sind, dann sollen die Metadaten Felder nicht angezeigt werden.
+- Mehrere Antennen in AR zu platzieren ist verwirrend, deaktivieren
+- Bei Lin Darstellung brauchen wir einen Ladezeit Indikator, "Moment Feldstärke wird berechnet..."
+- Metadaten unten am Bildschirm anzeigen. 
+- Einen Button : Clear Antenne (Löschen sie angezeigte Antenne aus AR)
+
+
+### BootomSheet 
+- Der BottomSheet Button verschwindet und ist dann nicht mehr sichtbar. 
+- Das Bottom Sheet passt sich nicht an das Querformat an. 
+- Bottom Sheet durch einen Einstellungs/Config Button ersetzen. (Ist intuitiver)
+- Bottom Sheet Apply Button entfernen. -> Model sollte sich Live anpassen. 
+
+### ImportMaske
+- In der Import Maske sind keine Import Buttons. Umbennen Add -> Import 
+- In der ImportMaske fehlt ein Fertig Kennzeichen. 
+- WorkFlow des Importes anpassen 
+Import -> Import Antenne -> Confirm "Antenne x Importieren?" -> Starte Import -> Zeige LadeIndikator -> Gib bescheid wenn Import fertig. 
+- ImportMaske nur noch zum Import verwenden. 
+- Antennen und FFS Bearbeiten woanders machen. (Main: Beim Antennen Buttion einen Stift anzeigen zum  Bearbeiten)
+
+### ManageMaske
+- Clear All Button umfärben (Auf Blau will jeder klicken)
+- Manage umbennenen
+
+### Allgemein
+- Die Toasts werden zu leicht übersehen. -> Textfelder nutzen
+- Zurück Buttons fehlen
