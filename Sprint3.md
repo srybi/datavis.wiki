@@ -1,4 +1,8 @@
 [[_TOC_]]
+## APK
+
+![Sprint 3 APK](apks/Sprint3.apk)
+
 
 ## Zeitraum
 30.05.2022 - 13.06.2022
@@ -22,13 +26,13 @@
 | US_404  | Skalierung der Feldstärken | High | 8 |
 
 
-**Velocity (Summe der SP): 34**
+**Velocity Userstories (Summe der SP): 34**
 
 ## Ist
 
 | ID | Name | Priority | Story Points| Ist Status |
 |----|------|------|------|------|
-| US_202 | Nutzung ohne Rohdaten | Middle | | Closed |
+| US_202 | Nutzung ohne Rohdaten | Middle | 5 | Closed |
 | US_407 | Auswahl der Feldstärke anhand des Tilts | High |  -> 10 | Closed |
 | US_504 | Wichtige Daten von Antennen und Feldstärken | Middle | -> 8 | Closed |
 | US_601 | Löschen einzelner Antennen und Feldstärken | Middle | 2 | Closed |
@@ -40,17 +44,17 @@
 | Id | Name |  Story Points| Ist Status |
 | ------ | ------ | ------ |------ |
 | [Q_1](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/79) | Errorhandling bei Datenimport | 2 |  Closed |
-| [Q_2](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/80) | Errorhandling bei Rendering | 2 |  Closed |
-| [Q_3](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/81) | Errorhandling bei Interpretation |  |  Closed |
+| [Q_2](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/80) | Errorhandling bei Rendering | 5 |  Closed |
+| [Q_3](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/81) | Errorhandling bei Interpretation | 2 |  Closed |
 | [Q_4](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/82) | Dateityp bei Import einschränken | 2 |  Closed |
 | [Q_5](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/83) | Ladezeiten anzeigen beim Import der Dateien | 1 |  Obsolete |
 | [Q_6](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/84) | Ladezeiten anzeigen beim Rendering | 1 |  Obsolete |
 | [Q_7](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/85) | Import in einem Background Thread durchführen | 2 |  Closed |
 
-**Velocity (Summe der SP): ____**
+**Velocity Gesamt (Summe der SP): 55**
 
 ## Erkenntnisse
-
+![Ergebnisse](presentations/Ergebnisse_Sprint3.png)
 
 
 ## Retrospektive
