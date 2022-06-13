@@ -1,7 +1,7 @@
 [[_TOC_]]
 ## APK
 
-![Sprint 3 APK](apks/Sprint3.apk)
+[Sprint 3 APK](apks/Sprint3.apk)
 
 
 ## Zeitraum
@@ -54,7 +54,7 @@
 **Velocity Gesamt (Summe der SP): 55**
 
 ## Erkenntnisse
-![Ergebnisse](presentations/Ergebnisse_Sprint3.png)
+[Ergebnisse](presentations/Ergebnisse_Sprint3.png)
 
 
 ## Retrospektive
