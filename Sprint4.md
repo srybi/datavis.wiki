@@ -12,9 +12,9 @@
 
 | ID | Name | Story Points |
 |----|------|------|
-| UT_1 | Import Maske: Speichern Button (Workflow anpassen) |  |
+| UT_1 | Import Maske: Speichern Button (Workflow anpassen) | 1 |
 | UT_2 | Import Maske: Zurück Button hinzufügen | 1 |
-| UT_3 | Import Maske: FFS Import Workflow anpassen (erst UI, dann Thread mit Interpretation) | |
+| UT_3 | Import Maske: FFS Import Workflow anpassen (erst UI, dann Thread mit Interpretation) |8|
 | UT_4 | FFS und Metadaten in einem Ordner importieren | 5 |
 | UT_5 | Import Maske: Interpretation in den Background Thread verschieben  | 3 |
 | UT_6 | Import Maske: Antenna importieren nur .glb im Filepicker anzeigen | 3 |
