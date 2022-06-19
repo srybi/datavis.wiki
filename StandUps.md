@@ -3,7 +3,10 @@
 ## Besprechung 13.06
 
 - Besprechung Usability Test
-- Absprache Dienstag Meeting
+    -  Ergebnisse siehe [Usability Test](Usability_test)
+    -  Erstellung von UT Anforderungen, siehe Issue Board
+    -  Zuweisung von UT Anforderungen, siehe Issue Board
+- Absprache Ercisson Meeting zur Zukunftsvision, Dienstag
 
 ## Besprechung 11.06
 - Absprache Fortschritt
