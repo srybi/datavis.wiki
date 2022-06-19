@@ -37,7 +37,7 @@
 | US_506 | Visualisierung HHPBW | 13 |
 
 
-**Velocity (Summe der SP):** 
+**Velocity (Summe der SP):** 51(Usability Test) + 3 (Sammelticket) + 13(HHPBW) = **67**
 
 ## Ist
 
