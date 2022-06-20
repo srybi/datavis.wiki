@@ -68,6 +68,8 @@
 | Sammelticket | UI Anpassungen | Closed |
 | US_506 | Visualisierung HHPBW | Not Closed |
 
+**Velocity (Summe der SP):** 51(Usability Test) + 3 (Sammelticket) = **54**
+
 - **Warum ist US_506 nicht abgeschlossen?**
 Es war früh im Sprint erkenntlich, dass die Anforderungen aus dem Usability Test zusammen mit anderen kleinen Anpassungen die verfügbare Zeit im Sprint ausfüllen werden. Da die Visualisierung der HHPBW mehrere unerkundschaftete Aspekte voraussetzt, war eine qualitativ annehmbare Umsetzung in der Woche nicht möglich.
 
