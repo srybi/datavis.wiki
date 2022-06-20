@@ -2,6 +2,7 @@
 
 ## APK
 
+[Sprint 4 APK](apks/Sprint4.apk)
 
 ## Zeitraum
 13.06.2022 - 20.06.2022
