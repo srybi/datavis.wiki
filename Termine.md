@@ -238,7 +238,7 @@
 <td>Ü8 Abschluss Entwicklung Sprint 4</td>
 <td>
 
-[Protokoll](meeting_Minutes/Meeting_Minutes_20.06.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_20.06.pdf)
 
 [Sprint 4 Slides](presentations/Sprint4_Slides.pdf)
 
