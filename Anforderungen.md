@@ -2,6 +2,8 @@
 
 ## Disclaimer
 Die Liste der folgenden Anforderung sind in der Regel nie vollständig fertig, da wir im Laufe des Projektes bzw. besonders im Laufe der Entwicklung sicherlich einiges anpassen müssen. Alle Anpassungen werden jedoch in einem der Jourfixe genauer erläutert.
+
+
 ## Themes
 
 > IDs der Themes: Prefix 'T\_' Aufsteigend Nummeriert
