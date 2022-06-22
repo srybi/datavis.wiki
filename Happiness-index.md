@@ -15,7 +15,9 @@
 | 22 Sprint #3 WK1| :blush: | :blush: | :blush: | :blush: : | :blush: | 
 | 23 Sprint #3 WK2 | :blush: | :blush: | :blush: | :neutral_face:  | :blush: | 
 | 24 Sprint #4| :blush: | :blush:  | :blush: | :blush:  | :blush: | 
-| 25 Ende|  | |  |  |  | 
+| 25 Systemtest |  | |  |  |  | 
+| 26 Übergabe |  | |  |  |  | 
+| 27 Projektmesse |  | |  |  |  | 
 
 
 

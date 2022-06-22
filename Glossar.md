@@ -159,6 +159,17 @@ In einer .ffs Datei stehen die Anzahl der Frequenzen und die Frequenzen im Heade
 </td>
 </tr>
 
+
+<tr>
+<td>Front-to-Back Ratio</td>
+<td>
+Siehe unten Tool Output - Total_power_30deg
+</td>
+<td>
+
+</td>
+</tr>
+
 <tr>
 <td>.ffs</td>
 <td>Dateiformat Far Field Source</td>
@@ -381,7 +392,10 @@ Hauptbestandteil
 CPR_Compliance_10dB<br>CPR_Compliance_15dB<br>CPR_L3dB<br>CPR_L10dB<br>CPR_R3dB<br>CPR_R10dB<br>CPR60m<br>CPR60p
 </td>
 <td> <b>Unklar</b><br>
-Auswertungen für bestimmte Raumwinkel <br> ("Wie stark die +45° polarisierte Antenne -45° polarisierte Anteile ausstrahlt und umgekehrt") 
+Auswertungen für bestimmte Raumwinkel <br> ("Wie stark die +45° polarisierte Antenne -45° polarisierte Anteile ausstrahlt und umgekehrt") <br>
+
+ CPR: [Cross-Polar Ratio; Cross-Polar Discrimination? ](https://www.ngmn.org/wp-content/uploads/BASTA-Passive-Antennas-WP12.0.pdf)
+
 </td>
 <td>
 Unwichtig
@@ -519,8 +533,11 @@ Optional - Wichtig
 Total_power_30deg
 </td>
 <td>
-<b>Unklar</b><br>
- (haben damit zu tun, wieviel die Antenne nach rückwärts strahlt. Genau rückwärts bzw. in bestimmten Raumwinkeln. Das ist für uns interessant, ich muß aber nochmal nachfragen, wie die Werte genau zu interpretieren sind.)
+
+Die Gesamtleistung ist die Wurzel aus der Summe der quadrierten linearen Werte der co-polarisierten und cross-polarisierten Strahlung von einem Antennenport (siehe Formeln).
+
+Die "Front to Back"-Gesamtleistung ± 30° ist definiert als das Verhältnis der Leistung zwischen dem Spitzenwert des Hauptstrahls und dem höchsten Gesamtleistungspegel im 60°-Winkelbereich des azimutalen Schnitts zwischen zwei Grenzen, die jeweils 30° von der Achse entfernt sind
+
 </td>
 <td>
 Optional
@@ -533,6 +550,8 @@ VBTR
 </td>
 <td>
 <b>Unklar</b><br>
+
+Vertikale F/B Ratio?
  (haben damit zu tun, wieviel die Antenne nach rückwärts strahlt. Genau rückwärts bzw. in bestimmten Raumwinkeln. Das ist für uns interessant, ich muß aber nochmal nachfragen, wie die Werte genau zu interpretieren sind.)
 </td>
 <td>
