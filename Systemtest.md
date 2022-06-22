@@ -10,6 +10,8 @@ Genutzte Android Geräte:
 - Tassilo: Xiaomi Mi 9 
   - **OS:** MIUI Global 12.0.4 **Version** 10 QKQ1
 
+- Stefan: Huawei P30
+  - **OS:** EMUI 12.0.0 **Version** 11 
 ### Testdokument
 
 TODO: Add .pdf der Testfälle
