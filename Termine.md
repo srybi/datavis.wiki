@@ -234,6 +234,11 @@
 <tr>
 <td>20.06.2022</td>
 <td>Ü8 DV-Konzept, Architektur, Abschluss, vierter Sprint</td>
+
+[Protokoll](meeting_Minutes/Meeting_Minutes_20.06.pdf)
+
+[Sprint 4 Slides](presentations/Sprint4_Slides.pdf)
+
 <td>
 
 </td>
