@@ -2,6 +2,7 @@
 
 ## APK
 
+[Sprint 4 APK](apks/Sprint4.apk)
 
 ## Zeitraum
 13.06.2022 - 20.06.2022
@@ -12,9 +13,9 @@
 
 | ID | Name | Story Points |
 |----|------|------|
-| UT_1 | Import Maske: Speichern Button (Workflow anpassen) |  |
+| UT_1 | Import Maske: Speichern Button (Workflow anpassen) | 1 |
 | UT_2 | Import Maske: Zurück Button hinzufügen | 1 |
-| UT_3 | Import Maske: FFS Import Workflow anpassen (erst UI, dann Thread mit Interpretation) | |
+| UT_3 | Import Maske: FFS Import Workflow anpassen (erst UI, dann Thread mit Interpretation) |8|
 | UT_4 | FFS und Metadaten in einem Ordner importieren | 5 |
 | UT_5 | Import Maske: Interpretation in den Background Thread verschieben  | 3 |
 | UT_6 | Import Maske: Antenna importieren nur .glb im Filepicker anzeigen | 3 |
@@ -37,7 +38,7 @@
 | US_506 | Visualisierung HHPBW | 13 |
 
 
-**Velocity (Summe der SP):** 
+**Velocity (Summe der SP):** 51(Usability Test) + 3 (Sammelticket) + 13(HHPBW) = **67**
 
 ## Ist
 
@@ -48,7 +49,7 @@
 | UT_3 | Import Maske: FFS Import Workflow anpassen (erst UI, dann Thread mit Interpretation) | Closed |
 | UT_4 | FFS und Metadaten in einem Ordner importieren | Closed |
 | UT_5 | Import Maske: Interpretation in den Background Thread verschieben  | Closed |
-| UT_6 | Import Maske: Antenna importieren nur .glb im Filepicker anzeigen | Closed |
+| UT_6 | Import Maske: Antenna importieren nur .glb im Filepicker anzeigen | Obsolete |
 | UT_7 | Landing Page: Anschauen in AR, Bearbeiten und Löschen pro Antenne | Closed |
 | UT_8 | Manage Page: Verstecken und Clear All umfärben | Closed |
 | UT_9 | Keine Darstellung mehrerer Antennenn | Closed |
@@ -67,7 +68,12 @@
 | Sammelticket | UI Anpassungen | Closed |
 | US_506 | Visualisierung HHPBW | Not Closed |
 
+**Velocity (Summe der SP):** 51(Usability Test) + 3 (Sammelticket) = **51**
+
 - **Warum ist US_506 nicht abgeschlossen?**
 Es war früh im Sprint erkenntlich, dass die Anforderungen aus dem Usability Test zusammen mit anderen kleinen Anpassungen die verfügbare Zeit im Sprint ausfüllen werden. Da die Visualisierung der HHPBW mehrere unerkundschaftete Aspekte voraussetzt, war eine qualitativ annehmbare Umsetzung in der Woche nicht möglich.
+
+- **Warum ist UT_6 obsolete?**
+Keine einfach Umsetzung im Android Filepicker möglich. Höchstens: Ausgrauen der Nicht-.glb Dateien möglich aber komplex wegen der Berechtigungsstruktur und -unterschiede in verschiedenen Android 11 Versionen. 
 
 ## Erkenntnisse

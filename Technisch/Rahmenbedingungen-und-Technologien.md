@@ -12,4 +12,6 @@
 
 
 # Fazit
-Aus der Apache License 2.0 (Sceneform, ARCore) ergeben sich keine weiteren Einschränkungen und Verpflichtungen.
+Aus der Apache License 2.0 (Sceneform, ARCore) ergeben sich keine weiteren Einschränkungen und Verpflichtungen.  
+
+Diese Anwendung wird in den [Google Play-Diensten für AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore) ausgeführt, die von Google bereitgestellt werden und der [Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de) unterliegen.
