@@ -17,9 +17,31 @@ Genutzte Android Geräte:
 
 ### Testdokument
 
-![Testdokument](resources/Systemtest%20Testf%C3%A4lle.pdf)
+[Testdokument](resources/systemtest/Systemtest%20Testf%C3%A4lle.pdf)
+
+- [Protokoll Tassilo](resources/systemtest/ub9_Tests%20_Tassilo.docx)
 
 
 ### End-to-End Test
 
 ![Systemtest](resources/diagrams/Systemtest.drawio.png)
+
+### Gefundene Fehler
+
+**TestID #5:** [Große Metadaten werden nicht eingelesen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/128) 
+> Metadaten wurden zur Interpretation einem Worker übergeben. In manchen Fällen war der Output des Workers größer als 10kb was zu einem Fehler führt. 
+> **FIXED**
+
+
+**TestID** [Crash nach Zurückgehen aus Filepicker ohne Dateiauswahl](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
+> Bei der Import eines Ordners/Datei 
+
+**TestID** [Crash to Main](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
+> Crash bei
+
+> **TestID** [Crash to Main](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
+> Crash bei
+
+> **TestID** [Crash to Main](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
+> Crash bei
+> 
