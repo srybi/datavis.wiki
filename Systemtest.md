@@ -34,7 +34,7 @@ Genutzte Android Geräte:
 
 ### Performance-Test:
 
-Testdaten Folder-Import auf Xiaomi Mi 9:
+Testdaten Folder-Import auf Xiaomi Mi 9: (~4mb/s für .ffs Einlesen)
 - **4x3:** 
     - 3 Frequenzen, 3 Tilts, 44,5mb
     - 35 sec
