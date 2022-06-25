@@ -40,50 +40,51 @@ Testdaten Folder-Import auf Xiaomi Mi 9: (~4mb/s für .ffs Einlesen)
     - 35 sec
 - **6x1:** 
     - 3 Frequenzen, 3 Tilts, 45,8mb
+    - 36 sec
 - **10x1:** 
     - 3 Frequenzen, 3 Tilts, 45,5mb
-    - 35 sec
+    - 36 sec
 - **Synth Array Data:**
   - 33 Frequenzen, 3 Tilts, 162mb
   -  2min 24sec
 
 ### Gefundene Fehler
 
-**TestID #5:** [Große Metadaten werden nicht eingelesen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/128) 
-> Metadaten wurden zur Interpretation einem Worker übergeben. In manchen Fällen war der Output des Workers größer als 10kb was zu einem Fehler führt. 
+**TestID 5:** [Große Metadaten werden nicht eingelesen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/128) 
+> Metadaten wurden zur Interpretation einem Worker übergeben. In manchen Fällen war der Output des Workers größer als 10kb was zu einem Fehler führt.  <br>
 > **FIXED**
 
 <br>
 
-**TestID #5** [Crash nach Zurückgehen aus Filepicker ohne Dateiauswahl](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
-> Bei der Import eines Ordners/Datei kann man aus dem Filepicker zurück in die App gehen ohne eine Datei/Ordner auszuwählen. Dies führt zu einer NPE
+**TestID 5** [Crash nach Zurückgehen aus Filepicker ohne Dateiauswahl](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
+> Bei der Import eines Ordners/Datei kann man aus dem Filepicker zurück in die App gehen ohne eine Datei/Ordner auszuwählen. Dies führt zu einer NPE <br>
 > **FIXED**
 
 <br>
 
-**TestID #F2** [Landscape in Import Page](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/131)
-> In der Import Page kann in den Landscape-Mode gewechselt werden. Dies führt dazu, dass die Aktivität neu aufgebaut wird. Dadurch werden die gestarteten Funktionen/Auswahlen gelöscht.
+**TestID F2** [Landscape in Import Page](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/131)
+> In der Import Page kann in den Landscape-Mode gewechselt werden. Dies führt dazu, dass die Aktivität neu aufgebaut wird. Dadurch werden die gestarteten Funktionen/Auswahlen gelöscht. <br>
 > **FIXED**
 
 <br>
 
-**TestID #12** [Error Handling .ffs Tilt aus Filename](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/132)
-> Bei nicht-unterstützten Filename Formaten wird der Tilt-Name nicht übernommen. Dies führt dazu, dass die Importaktivität nicht weiter läuft
+**TestID 12** [Error Handling .ffs Tilt aus Filename](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/132)
+> Bei nicht-unterstützten Filename Formaten wird der Tilt-Name nicht übernommen. Dies führt dazu, dass die Importaktivität nicht weiter läuft <br>
 
 <br>
 
-**TestID #3** [Crash BottomSheet Button ohne Frequenz](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
-> Wenn zur Antenne keine zugehörige Frequenz gefunden wird, soll das Bottomsheet nicht geöffnet werden können. Bei dem Aufruf des Bottomsheets mit dem Button, kommt es zum Crash
+**TestID 3** [Crash BottomSheet Button ohne Frequenz](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
+> Wenn zur Antenne keine zugehörige Frequenz gefunden wird, soll das Bottomsheet nicht geöffnet werden können. Bei dem Aufruf des Bottomsheets mit dem Button, kommt es zum Crash <br>
 > **FIXED**
 
 <br>
 
-**TestID #4** [Zuordnung Tilts-Frequenz in AR Activity](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
-> Bei der Anzeige von Tilts/Frequenzen im Bottom Sheet werden bei nicht 1:1 Zuordnung nicht alle Frequenzen oder Tilts aufgelistet
+**TestID 4** [Zuordnung Tilts-Frequenz in AR Activity](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
+> Bei der Anzeige von Tilts/Frequenzen im Bottom Sheet werden bei nicht 1:1 Zuordnung nicht alle Frequenzen oder Tilts aufgelistet<br>
 > 
 
 <br>
 
-**TestID #15** [Freezes Landscape Mode AR](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/130)
-> Nach dem Wechsel in den Landscape mode kommt es bei manchen Geräten zu Freezes. Die Freezes und der selbe Fehler bleibt bestehen beim Wechsel zurück in den Portrait mode
-> **Open Issue in Sceneform**
+**TestID 15** [Freezes Landscape Mode AR](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/130)
+> Nach dem Wechsel in den Landscape mode kommt es bei manchen Geräten zu Freezes. Die Freezes und der selbe Fehler bleibt bestehen beim Wechsel zurück in den Portrait mode <br>
+> **=> Open Issue in Sceneform**
