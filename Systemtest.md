@@ -26,22 +26,51 @@ Genutzte Android Geräte:
 
 ![Systemtest](resources/diagrams/Systemtest.drawio.png)
 
+
+
+### Performance-Test:
+
+//TODO
+~36 Sekunden 10x1
+~2 minuten Synth_Array
+
 ### Gefundene Fehler
 
 **TestID #5:** [Große Metadaten werden nicht eingelesen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/128) 
 > Metadaten wurden zur Interpretation einem Worker übergeben. In manchen Fällen war der Output des Workers größer als 10kb was zu einem Fehler führt. 
 > **FIXED**
 
+<br>
 
-**TestID** [Crash nach Zurückgehen aus Filepicker ohne Dateiauswahl](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
-> Bei der Import eines Ordners/Datei 
+**TestID #5** [Crash nach Zurückgehen aus Filepicker ohne Dateiauswahl](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
+> Bei der Import eines Ordners/Datei kann man aus dem Filepicker zurück in die App gehen ohne eine Datei/Ordner auszuwählen. Dies führt zu einer NPE
+> **FIXED**
 
-**TestID** [Crash to Main](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
-> Crash bei
+<br>
 
-> **TestID** [Crash to Main](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
-> Crash bei
+**TestID #F2** [Landscape in Import Page](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/131)
+> In der Import Page kann in den Landscape-Mode gewechselt werden. Dies führt dazu, dass die Aktivität neu aufgebaut wird. Dadurch werden die gestarteten Funktionen/Auswahlen gelöscht.
+> **FIXED**
 
-> **TestID** [Crash to Main](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/129)
-> Crash bei
+<br>
+
+**TestID #12** [Error Handling .ffs Tilt aus Filename](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/132)
+> Bei nicht-unterstützten Filename Formaten wird der Tilt-Name nicht übernommen. Dies führt dazu, dass die Importaktivität nicht weiter läuft
+
+<br>
+
+**TestID #3** [Crash BottomSheet Button ohne Frequenz](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
+> Wenn zur Antenne keine zugehörige Frequenz gefunden wird, soll das Bottomsheet nicht geöffnet werden können. Bei dem Aufruf des Bottomsheets mit dem Button, kommt es zum Crash
+> **FIXED**
+
+<br>
+
+**TestID #4** [Zuordnung Tilts-Frequenz in AR Activity](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
+> Bei der Anzeige von Tilts/Frequenzen im Bottom Sheet werden bei nicht 1:1 Zuordnung nicht alle Frequenzen oder Tilts aufgelistet
 > 
+
+<br>
+
+**TestID #15** [Freezes Landscape Mode AR](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/130)
+> Nach dem Wechsel in den Landscape mode kommt es bei manchen Geräten zu Freezes. Die Freezes und der selbe Fehler bleibt bestehen beim Wechsel zurück in den Portrait mode
+> **Open Issue in Sceneform**
