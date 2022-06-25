@@ -12,6 +12,9 @@ Genutzte Android Geräte:
 
 - Stefan: Huawei P30
   - **OS:** EMUI 12.0.0 **Version** 11 
+ 
+- Leo: Samsung M51
+  - **OS:** One UI 4.1 **Android Version** 12
 
 
 
