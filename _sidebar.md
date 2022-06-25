@@ -10,6 +10,7 @@
 * [Risko Management](Risiko-Management)
 * [Glossar](Glossar)
 * [Formeln und Beispiele](Formeln-und-Beispiele)
+* [Daten](Data)
 
 ##### Features und Tests
 * [Anforderungen](Anforderungen)
