@@ -34,9 +34,18 @@ Genutzte Android Geräte:
 
 ### Performance-Test:
 
-//TODO
-~36 Sekunden 10x1
-~2 minuten Synth_Array
+Testdaten Folder-Import auf Xiaomi Mi 9:
+- **4x3:** 
+    - 3 Frequenzen, 3 Tilts, 44,5mb
+    - 35 sec
+- **6x1:** 
+    - 3 Frequenzen, 3 Tilts, 45,8mb
+- **10x1:** 
+    - 3 Frequenzen, 3 Tilts, 45,5mb
+    - 35 sec
+- **Synth Array Data:**
+  - 33 Frequenzen, 3 Tilts, 162mb
+  -  2min 24sec
 
 ### Gefundene Fehler
 
