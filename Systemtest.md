@@ -48,7 +48,24 @@ Testdaten Folder-Import auf Xiaomi Mi 9: (~4mb/s für .ffs Einlesen)
   - 33 Frequenzen, 3 Tilts, 162mb
   -  2min 24sec
 
-### Gefundene Fehler
+
+### Grenzwert-Test
+
+Durchgeführte Tests für den Import von extremen Werten:
+- .pdf Datei in .glb umbenannt &rarr; in AR View wird die Default-Antenne stattdessen angezeigt
+- Zeilen in .ffs Datei korrumpiert &rarr; Datei wird nicht eingelesen, Folder Import läuft weiter
+- Metadaten .csv fileänderung auf .txt, .xslx  &rarr; Dateien werden nicht eingelesen
+- Andere Daten in den Ordner hinzugefügt mit verschiedenen Formaten und Namen .png .csv  &rarr; Dateien werden nicht eingelesen
+
+### Unit Tests
+
+Geschrieben zum Verifizieren der mathematischen Korrektheit der [Formeln](Formeln-und-Beispiele).
+- Test der Übersetzung polar Koordinatne &rarr; kartesische Koordinaten
+- Test der Berechnung der Intensitäten
+
+
+
+## Gefundene Fehler
 
 **TestID 5:** [Große Metadaten werden nicht eingelesen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/128) 
 > Metadaten wurden zur Interpretation einem Worker übergeben. In manchen Fällen war der Output des Workers größer als 10kb was zu einem Fehler führt.  <br>

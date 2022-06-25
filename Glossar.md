@@ -163,7 +163,8 @@ In einer .ffs Datei stehen die Anzahl der Frequenzen und die Frequenzen im Heade
 <tr>
 <td>Front-to-Back Ratio</td>
 <td>
-Siehe unten Tool Output - Total_power_30deg
+
+Siehe [Dateien Tool Output](Data) - Total_power_30deg
 </td>
 <td>
 
