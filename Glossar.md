@@ -336,29 +336,3 @@ Unterscheidung zwischen Hauptkeule, Nebenkeulen und anderen.
 
 
 </table>
-
-
-### Tool-Output - Synth_Array_Data
-
-Tool-Output der 3D-Antennen-Daten mit automatisch generierten Metadaten. <br>
-Der Name des Outputs wird manuell generiert und erscheint in dem Ordnernamen und den Namen der .ffs Dateien
-
-
-
-**Struktur**: <br>
-1 Ordner -  ([Antennen-Typnummer]_Data) - *Synth_Array_Data* 
-
-n Feldstärken (.ffs) Dateien -  ([Antennen-Typnummer]_T[Tiltwinkel]) - *"Synth_Array_T02"*
-
-Jede .ffs Datei enthält m Frequenzen 
-
-35 Metadaten-Dateien (.csv) 
-
-
-
-**Metadaten**:
-
-Eine Matrix: 1. Spalte gibt Frequenzen, 1. Zeile gibt den Tilt, der Rest gibt die jeweiligen Messwerte 
-
-Besonderheit: Unendlich (Inf) ((CPR0dB)) und negative Zahlen möglich 
-
