@@ -77,3 +77,7 @@ Es war früh im Sprint erkenntlich, dass die Anforderungen aus dem Usability Tes
 Keine einfach Umsetzung im Android Filepicker möglich. Höchstens: Ausgrauen der Nicht-.glb Dateien möglich aber komplex wegen der Berechtigungsstruktur und -unterschiede in verschiedenen Android 11 Versionen. 
 
 ## Erkenntnisse
+
+- Aus dem Usability Test ergaben sich mehr Anforderungen als erwartet. In dieser Hinsicht war es positiv, dass geplant wurde den 4. Sprint weitestgehend offen zu halten.
+- Android unterscheidet sich in Steuerung und Farbdarstellung, welches berücksichtigt werden musste.
+- Hintergrundarbeiten mit Workern ist sehr limitiert - nur Übergabe von primitiven Daten an den Worker möglich und nur ~10kb große Results möglich.
