@@ -23,7 +23,7 @@
 * [Datenmodell](Datenmodell)
 * [Kontextdiagramm](Kontextdiagramm)
 * [GUI Design](GUI)
-* [Rahmenbedingungen und Technologien](Technisch/Rahmenbedingungen-und-Technologien)
+* [Rahmenbedingungen und Technologien](Rahmenbedingungen-und-Technologien)
 
 ##### Teamwork
 

@@ -12,9 +12,12 @@ Genutzte Android Geräte:
 
 - Stefan: Huawei P30
   - **OS:** EMUI 12.0.0 **Version** 11 
+
+
+
 ### Testdokument
 
-TODO: Add .pdf der Testfälle
+![Testdokument](resources/Systemtest%20Testf%C3%A4lle.pdf)
 
 
 ### End-to-End Test
