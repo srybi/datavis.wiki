@@ -49,21 +49,28 @@ Testdaten Folder-Import auf Xiaomi Mi 9: (~4mb/s für .ffs Einlesen)
   - 35 sec (Tassilo)
   - 49 sec (Leo)
   - 32 sec (Dominik)
+  - 23 sec (Stefan)
+
 - **6x1:**
   - 3 Frequenzen, 3 Tilts, 45,8mb
   - 36 sec (Tassilo)
   - 49 sec (Leo)
   - 32 sec (Dominik)
+  - 23 sec (Stefan)
+
 - **10x1:**
   - 3 Frequenzen, 3 Tilts, 45,5mb
   - 36 sec (Tassilo)
   - 50 sec (Leo)
   - 32 sec (Dominik)
+  - 23 sec (Stefan)
+
 - **Synth Array Data:**
   - 33 Frequenzen, 3 Tilts, 162mb
   - 2min 24sec (Tassilo)
   - 2 min 50 sec (Leo)
   - 2 min (Dominik)
+  - 1min 49sec (Stefan)
 
 ### Grenzwert-Test
 
