@@ -20,7 +20,7 @@ Genutzte Android Geräte:
   - **OS:** One UI 4.1 **Android Version** 12
 
 - Samuel: Pixel 5
-  - **OS:** **Android Version** 12
+  - **OS:** Android (Pixel) **Android Version** 12
 
 
 
@@ -30,7 +30,7 @@ Genutzte Android Geräte:
 
 - [Protokoll Tassilo](resources/systemtest/ub9_Tests%20_Tassilo.docx)
 - [Protokoll Leo](resources/systemtest/ub9_Tests_Leo.docx)
-- [Protokoll Dominik](resources/systemtest/ub9_Tests _Dominik.docx)
+- [Protokoll Dominik](resources/systemtest/ub9_Tests%20_Dominik.docx)
 
 
 
@@ -45,22 +45,22 @@ Genutzte Android Geräte:
 Testdaten Folder-Import auf Xiaomi Mi 9: (~4mb/s für .ffs Einlesen)
 - **4x3:** 
     - 3 Frequenzen, 3 Tilts, 44,5mb
-    - 35 sec
+    - 35 sec (Tassilo)
     - 49 sec (Leo)
     - 32 sec (Dominik)
 - **6x1:** 
     - 3 Frequenzen, 3 Tilts, 45,8mb
-    - 36 sec
+    - 36 sec (Tassilo)
     - 49 sec (Leo)
     - 32 sec (Dominik)
 - **10x1:** 
     - 3 Frequenzen, 3 Tilts, 45,5mb
-    - 36 sec
+    - 36 sec (Tassilo)
     - 50 sec (Leo)
     - 32 sec (Dominik)
 - **Synth Array Data:**
   - 33 Frequenzen, 3 Tilts, 162mb
-  -  2min 24sec
+  -  2min 24sec (Tassilo)
   -  2 min 50 sec (Leo)
   -  2 min (Dominik)
 
@@ -103,7 +103,7 @@ Geschrieben zum Verifizieren der mathematischen Korrektheit der [Formeln](Formel
 
 **TestID 12** [Error Handling .ffs Tilt aus Filename](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/132)
 > Bei nicht-unterstützten Filename Formaten wird der Tilt-Name nicht übernommen. Dies führt dazu, dass die Importaktivität nicht weiter läuft <br>
-
+> **FIXED**
 <br>
 
 **TestID 3** [Crash BottomSheet Button ohne Frequenz](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
@@ -114,7 +114,7 @@ Geschrieben zum Verifizieren der mathematischen Korrektheit der [Formeln](Formel
 
 **TestID 4** [Zuordnung Tilts-Frequenz in AR Activity](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/issues/133)
 > Bei der Anzeige von Tilts/Frequenzen im Bottom Sheet werden bei nicht 1:1 Zuordnung nicht alle Frequenzen oder Tilts aufgelistet<br>
-> 
+> **FIXED**
 
 <br>
 
