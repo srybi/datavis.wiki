@@ -7,15 +7,15 @@
 ## Technisches Datenmodell
 
 
-Eine .ffs Datei enthält einen Tilt und 1-n Frequenzen.
+An .ffs file contains a tilt and 1-n frequencies.
 
-**Atomic Fields** bilden ein Feld, welches aus einem Tilt und einer Frequenz besteht.
+**Atomic Fields** form a field composed from a tilt and a frequency.
 
-**Antennen** können Atomic Fields und Metadaten zugeordnet werden.
+**Antennas** can be associated with Atomic Fields and metadata.
 
-Für jedes Feld kann es **Metadaten** geben die das Feld näher beschreiben. Es erfolgt keine direkte Zuordnung um große Redundanz zu vermeiden.
+For each field there can exist **metadata** that describes the field in more detail. There is no direct association to avoid high redundancy.
 
-**Antenna Fields** sind eine Hilfs-Entity zur Anzeige der zugeordneten Daten.
+**Antenna Fields** are an auxiliary entity to display the mapped data.
 
 
 ![Datenmodell](resources/diagrams/DM_UeberblickNEW.drawio.png)
@@ -44,7 +44,6 @@ Für jedes Feld kann es **Metadaten** geben die das Feld näher beschreiben. Es 
 | -------- | --------- | -------- |
 | Tilt | Double | Single Value to match to the atomic field |
 | Frequency | Double | Single Value to match to the atomic field |
-| Value | String | String value read from the file |
 | Value | String | String value of the individual metadata |
 | Type | String | Type of the metadata - see [Data](Data) for a list of possible types |
 
