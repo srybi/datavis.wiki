@@ -26,8 +26,8 @@ Genutzte Android Geräte:
 [Testdokument](resources/systemtest/Systemtest%20Testf%C3%A4lle.pdf)
 
 - [Protokoll Tassilo](resources/systemtest/ub9_Tests%20_Tassilo.docx)
-- [Protokoll](resources/systemtest/ub9_Tests_Leo.docx)
-- [Protokoll](resources/systemtest/ub9_Tests _Dominik.docx)
+- [Protokoll Leo](resources/systemtest/ub9_Tests_Leo.docx)
+- [Protokoll Dominik](resources/systemtest/ub9_Tests _Dominik.docx)
 
 
 
