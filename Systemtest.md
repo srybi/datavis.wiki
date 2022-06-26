@@ -19,6 +19,9 @@ Genutzte Android Geräte:
 - Dominik: Samsung M23
   - **OS:** One UI 4.1 **Android Version** 12
 
+- Samuel: Pixel 5
+  - **OS:** **Android Version** 12
+
 
 
 ### Testdokument
