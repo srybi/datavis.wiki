@@ -16,6 +16,9 @@ Genutzte Android Geräte:
 - Leo: Samsung M51
   - **OS:** One UI 4.1 **Android Version** 12
 
+- Dominik: Samsung M23
+  - **OS:** One UI 4.1 **Android Version** 12
+
 
 
 ### Testdokument
@@ -23,7 +26,8 @@ Genutzte Android Geräte:
 [Testdokument](resources/systemtest/Systemtest%20Testf%C3%A4lle.pdf)
 
 - [Protokoll Tassilo](resources/systemtest/ub9_Tests%20_Tassilo.docx)
-- [Protokoll Leo](resources/systemtest/ub9_Tests_Leo.docx)
+- [Protokoll](resources/systemtest/ub9_Tests_Leo.docx)
+
 
 
 ### End-to-End Test
