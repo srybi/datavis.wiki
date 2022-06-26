@@ -34,6 +34,7 @@ Genutzte Android Geräte:
 - [Protokoll Leo](resources/systemtest/ub9_Tests_Leo.docx)
 - [Protokoll Dominik](resources/systemtest/ub9_Tests%20_Dominik.docx)
 - [Protokoll Samuel](resources/systemtest/ub9_Tests%20_Samuel.docx)
+- [Protokoll Stefan](resources/systemtest/ub9_Tests%20_Stefan.docx)
 
 ### End-to-End Test
 
