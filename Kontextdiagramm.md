@@ -4,7 +4,10 @@ Beide Datenformate können im [Repository](https://inf-git.th-rosenheim.de/sep-w
 
 Die größte Herausforderung sehen wir in der Übersetzung der gegebenen Daten in das passende Format für die AR-Applikation.
 
+
 ### Systemumgebung
+
+(Angepasst um Metadatenimport zu reflektieren)
 
 ![Systemumgebung](resources/diagrams/systemumfeld_new.drawio.png)
 
@@ -14,5 +17,5 @@ Die größte Herausforderung sehen wir in der Übersetzung der gegebenen Daten i
 ![Systemumgebung](resources/diagrams/Datenfluss.drawio.png)
 
 
->Diese Diagramme können direkt editiert werden, da sie das Dateiformat: ".drawio.png" haben und somit sowohl angezeit als auch editiert werden können.
+>Diese Diagramme können direkt editiert werden, da sie das Dateiformat: ".drawio.png" haben und somit sowohl angezeigt als auch editiert werden können.
 Funktioniern tut dies mit der draw.io [VSCode Extension](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)

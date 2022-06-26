@@ -1,13 +1,80 @@
 
-> Hier genannte Fachbegriffe werden hinsichtlich ihrer fachlichen Bedeutung im [Glossar](Glossar.md) genauer ausgeführt.
+> Hier genannte Fachbegriffe werden hinsichtlich ihrer fachlichen Bedeutung im [Glossar](Glossar) genauer ausgeführt.
 
 [[_TOC_]]
 
-# Überblicksdiagramm
+
+## Technisches Datenmodell
+
+
+An .ffs file contains a tilt and 1-n frequencies.
+
+**Atomic Fields** form a field composed from a tilt and a frequency.
+
+**Antennas** can be associated with Atomic Fields and metadata.
+
+For each field there can exist **metadata** that describes the field in more detail. There is no direct association to avoid high redundancy.
+
+**Antenna Fields** are an auxiliary entity to display the mapped data.
+
+
+![Datenmodell](resources/diagrams/DM_UeberblickNEW.drawio.png)
+
+
+### Antenna
+| Attribute | Attribute Type | Description |
+| -------- | --------- | -------- |
+| Uri | String | File path |
+| Filename | String | File name |
+| Description | String | Display name in the App |
+
+
+### Atomic Field
+| Attribute | Attribute Type | Description |
+| -------- | --------- | -------- |
+| Tilt | Double | Single Value that defines the field |
+| Frequency | Double | Single Value that defines the field |
+| InterpretationMode | InterpretationMode | Either Log or Linear Calculation of the Coordinates |
+| Spheres | List\<Sphere> | List of calculated Coordinates |
+| MaxIntensity | double | Maximum Value of calculated Intensities |
+
+
+### Metadata
+| Attribute | Attribute Type | Description |
+| -------- | --------- | -------- |
+| Tilt | Double | Single Value to match to the atomic field |
+| Frequency | Double | Single Value to match to the atomic field |
+| Value | String | String value of the individual metadata |
+| Type | String | Type of the metadata - see [Data](Data) for a list of possible types |
+
+
+| Class | elemental Datatype | Comment |
+| -------- | --------- | -------- |
+| Sphere | 4 doubles | Contains 3 Coordinates (x,y,z) and the calculated Intensity |
+
+
+## State diagram - Far Field Source
+
+.ffs files are read and cartesian coordinates are calculated from the individual lines of the fields.
+
+That data is persisted into the database to be read when needed in the AR Activity. At the same time the AR Activity builds colored Spheres to display. 
+
+The coordinates are matched with the spheres and are mapped onto an Anchor node. This leads to the Field being rendered in AR.
+
+![Zustandsdiagramm](resources/diagrams/DM_ZustandsdiagrammNEW.drawio.png)
+
+<br>
+
+___
+
+# OLD
+
+Überblicksdiagramm:
 
 ![Überblicksdiagramm](resources/diagrams/DM_Uerberblicksdiagramm.drawio.png)
 
-## Datenmodell
+
+
 ### Feldstärke
 
 | Attribut | Attributtyp | Beschreibung |
@@ -42,7 +109,8 @@
 | Watt | BigDecimal | (mögliche Einschränkung tbd) | 
 
 
-## Zustandsdiagramm
-**Feldstärke:**
+
+
+Feldstärke Zustandsdiagramm:
 
 ![Feldstärken_Zustandsdiagramm](resources/diagrams/DM_Zustandsdiagramm_ffs.drawio.png)

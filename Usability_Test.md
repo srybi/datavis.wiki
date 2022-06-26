@@ -1,3 +1,12 @@
+- [Maßnahmen](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Usability_Test#ma%C3%9Fnahmen)
+- [Protokoll](https://inf-git.fh-rosenheim.de/sep-wif-22/datavis/-/wikis/Usability_Test#protokoll-usability-test-1306)
+
+
+Folgend dem Usability Test hat jedes Gruppenmitglied seine Notizen und Erkenntnisse zusammengefasst und in das untenstehende konsolidierte Protokoll geschrieben.
+Zusammen als Gruppe sind wir die einzelnen Punkte durchgegangen, haben uns überlegt was wir auf welche Weise umsetzen wollen, und dadurch Maßnahmen festgehalten.
+Im Anschluss wurden diese in Issues mit dem Präfix **UT_** übersetzt.
+
+
 # Maßnahmen
 Gruppiert nach Maske, abgeleitet aus Usability Test Feedback
 
