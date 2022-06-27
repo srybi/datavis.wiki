@@ -1,5 +1,10 @@
 [[_TOC_]]
 
+
+## APK
+
+[APK Systemtest](apks/Systemtest.apk)
+
 ## Testumgebung
 
 Die Testumgebung besteht wie die Produktionsumgebung aus einem Android-Gerät. Das File-System des Gerätes dient zum Import der Daten.
