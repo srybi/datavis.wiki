@@ -19,6 +19,7 @@
 * [Minimum Viable Product (MVP)](Minimum-Viable-Product)
 * [Usability Test](Usability_Test)
 * [Systemtest](Systemtest)
+* [Release Letter](ReleaseLetter)
 
 
 ##### Architektur
