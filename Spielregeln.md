@@ -1,3 +1,8 @@
+Die Spielregeln spiegeln ursprünglich festgelegte Gedanken zum Teamwork und während des Projekt aufgekommene "Lessons Learned" wieder.
+
+Sie werden nicht strikt kontrolliert sondern dienen stattdessen jedem als Leitfaden für das reibungslose Arbeiten im Projekt.
+
+
 ## 1.0 Meetings
 
 #### 1.1 Jour Fixe

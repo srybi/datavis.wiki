@@ -67,7 +67,7 @@ The coordinates are matched with the spheres and are mapped onto an Anchor node.
 
 ___
 
-# OLD
+# Deprecated - Ausgangsmodelle
 
 Überblicksdiagramm:
 

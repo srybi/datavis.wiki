@@ -11,6 +11,7 @@
 * [Glossar](Glossar)
 * [Formeln und Beispiele](Formeln-und-Beispiele)
 * [Daten](Data)
+* [Architektur](Architektur)
 
 ##### Features und Tests
 * [Anforderungen](Anforderungen)
@@ -18,6 +19,7 @@
 * [Minimum Viable Product (MVP)](Minimum-Viable-Product)
 * [Usability Test](Usability_Test)
 * [Systemtest](Systemtest)
+* [Release Letter](ReleaseLetter)
 
 
 ##### Architektur
@@ -40,6 +42,7 @@
 * [Sprint #2](Sprint2)
 * [Sprint #3](Sprint3)
 * [Sprint #4](Sprint4)
+* [Bugfixes nach Entwicklung](Systemtest)
 
 
 
