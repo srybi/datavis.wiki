@@ -9,7 +9,7 @@ Die Screenshots stammen von einem Samsung Galaxy M52 5G. Sie erheben keinen Ansp
 ## Bedingungen
 
 - Android Smartphone
-- Android Version 9 oder höher
+- Android Version 9 bis 12
 - datavis App auf das Smartphone heruntergeldaden
 
 ## Schritt für Schritt Anleitung
