@@ -15,7 +15,7 @@
 
 ### 2. Apps aus unbekannten Quellen installieren
 
-![unbekannte quellen](resources/installationscreens/preunbekannteapps.jpeg)
+<img src="resources/installationscreens/preunbekannteapps.jpeg" width="120" height="120" />
 
 ![unbekannte quellen 2](resources/installationscreens/unbekannteapps.jpeg)
 
