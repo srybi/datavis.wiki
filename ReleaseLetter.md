@@ -50,5 +50,6 @@ Der definierte [MVP](Minimum-Viable-Product) konnte erfolgreich umgesetzt werden
 
 ## Ansprechpartner
 
-> Tassilo Heinemann 
+Bei Fragen nach Abschluss des Projektes kontaktieren Sie bitte Tassilo Heinemann unter
+
 > TassiloDHeinemann@gmail.com
