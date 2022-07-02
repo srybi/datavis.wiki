@@ -16,7 +16,7 @@
 | 23 Sprint #3 WK2 | :blush: | :blush: | :blush: | :neutral_face:  | :blush: | 
 | 24 Sprint #4| :blush: | :blush:  | :blush: | :blush:  | :blush: | 
 | 25 Systemtest | :neutral_face: | :blush: | :blush: | :grin: | :blush: | 
-| 26 Übergabe | :blush: |  :blush:  |  |  | :grin: | 
+| 26 Übergabe | :blush: |  :blush:  | :blush: |  | :grin: | 
 
 
 
