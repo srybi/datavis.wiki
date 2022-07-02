@@ -1,3 +1,6 @@
+Die Rollen wurden zu Projektstart vergeben und sollen in dem kleinen Rahmen des Lehrmoduls die Aufgabenverteilung in der Softwareentwicklung abbilden.
+
+
 | Rolle | Name |
 |-------|------|
 | **Projektleiter** | <span dir="">Tassilo Heinemann</span> |
