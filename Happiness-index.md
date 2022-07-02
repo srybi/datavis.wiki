@@ -17,7 +17,6 @@
 | 24 Sprint #4| :blush: | :blush:  | :blush: | :blush:  | :blush: | 
 | 25 Systemtest | :neutral_face: | :blush: | :blush: | :grin: | :blush: | 
 | 26 Übergabe | :blush: | |  |  | :grin: | 
-| 27 Projektmesse |  | |  |  | :grin: | 
 
 
 
