@@ -1,5 +1,13 @@
 > Siehe die Spielregeln zu [Standups, Meetings und Besprechungen](https://inf-git.th-rosenheim.de/sep-wif-22/datavis/-/wikis/Spielregeln)
 
+## Besprechung 02.07
+- Besprechung Übungsblatt 10:
+    - Stand Projektskizze, Poster
+    - Durchgang Installationsanleitung, Release Letter
+ - Stefan übernimmt final Commit auf PROD
+ - Dev Branch wird weiterbestehen
+ - Wiki Anpassungen besprochen
+
 ## Besprechung 13.06
 
 - Besprechung Usability Test
