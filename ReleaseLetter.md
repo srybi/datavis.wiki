@@ -38,7 +38,7 @@ Der definierte [MVP](Minimum-Viable-Product) konnte erfolgreich umgesetzt werden
 
 ## Konsequenzen
 
-**Funktionalität ist garanitiert mit folgenden .ffs Dateien und den zugehörigen Metadaten in .csv Format:**
+**Funktionalität wurde getestet und ist garantiert mit folgenden .ffs Dateien und den zugehörigen Metadaten in .csv Format:**
 
 - 20220331_Felddaten_Beispiel.ffs
 - 20220424_multifrq.ffs
@@ -47,10 +47,8 @@ Der definierte [MVP](Minimum-Viable-Product) konnte erfolgreich umgesetzt werden
 - 4x3_array_1700MHz_2700MHz_2deg_14deg
 - Synth_Array_Data
 
-## Zusatzinfos
-
-tbd ??
 
 ## Ansprechpartner
 
-tbd ??
+> Tassilo Heinemann 
+> TassiloDHeinemann@gmail.com
