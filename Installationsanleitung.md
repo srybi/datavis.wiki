@@ -15,13 +15,13 @@
 
 ### 2. Apps aus unbekannten Quellen installieren
 
-[unbekannte quellen](resources/data/installation_screens/preunbekannteapps.jpeg)
+![unbekannte quellen](resources/data/installation_screens/preunbekannteapps.jpeg)
 
-[unbekannte quellen 2](resources/data/installation_screens/unbekannteapps.jpeg)
+![unbekannte quellen 2](resources/data/installation_screens/unbekannteapps.jpeg)
 
 ### 3. Erneutes Öffnen der .apk Datei und installieren
 
-[installieren](resources/data/installation_screens/installieren.jpeg)
+![installieren](resources/data/installation_screens/installieren.jpeg)
 
 # Mit der Entwicklungsumgebung Android Studio
 
@@ -35,17 +35,17 @@
 
 ### 1. Zugriff auf Telefondaten
 
-[zugriff](resources/data/installation_screens/zugriffzulassen.jpeg)
+![zugriff](resources/data/installation_screens/zugriffzulassen.jpeg)
 ### 2. Entwickleroptionen aktiviert
 
 https://www.heise.de/tipps-tricks/Android-Entwickleroptionen-aktivieren-deaktivieren-4041510.html
 
-[entwickleroptinen](resources/data/installation_screens/Entwickleroptionen.jpeg)
+![entwickleroptinen](resources/data/installation_screens/Entwickleroptionen.jpeg)
 ### 3. USB-Debugging aktiviert
 
-[usb debugging](resources/data/installation_screens/usbdebugging.jpeg)
+![usb debugging](resources/data/installation_screens/usbdebugging.jpeg)
 
 ### 4. App installieren
 
-[android studio install](resources/data/installation_screens/androidstudioinstall.png)
+![android studio install](resources/data/installation_screens/androidstudioinstall.png)
 
