@@ -6,7 +6,6 @@
 [Release Letter](ReleaseLetter) <br />
 [Installationsanleitung](Installationsanleitung) <br />
 [Download Repository ZIP](Auslieferung/datavis-prod.zip)<br />
-[Download Wiki ZIP]() <br />
 [Download Release APK](Auslieferung/datavis_release_02_07_22.apk)
 
 <hr />
