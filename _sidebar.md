@@ -20,6 +20,7 @@
 * [Usability Test](Usability_Test)
 * [Systemtest](Systemtest)
 * [Release Letter](ReleaseLetter)
+* [Installationsanleitung](Installationsanleitung)
 
 
 ##### Architektur
