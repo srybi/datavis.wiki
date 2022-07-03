@@ -1,6 +1,5 @@
 ![vtd90lj](resources/datavis_logo.png)Projekt im Rahmen der Veranstaltung **Software Engineering Praxis (WIF)** in Zusammenarbeit **Ericsson**.
 
-#### Ziel des Projekts:
 
 <hr />
 
@@ -11,6 +10,8 @@
 [Download Release APK](Auslieferung/datavis_release_02_07_22.apk)
 
 <hr />
+
+#### Ziel des Projekts:
 
 <div>
 
