@@ -2,11 +2,20 @@
 
 
 <hr />
+<img style="float: right;" src="Auslieferung/projektsteckbrief%20v2.jpg" alt="dfg" height="310/><img style="float: right;" src="Auslieferung/projektsteckbrief%20v2.jpg" alt="dfg" height="310/>
+
+
 
 [Release Letter](ReleaseLetter) <br />
 [Installationsanleitung](Installationsanleitung) <br />
 [Download Repository ZIP](Auslieferung/datavis-prod.zip)<br />
 [Download Release APK](Auslieferung/datavis_release_02_07_22.apk)
+
+[Projektposter](Auslieferung/Poster_1.jpg)
+[Projekt Steckbrief](Auslieferung/projektsteckbrief%20v2.jpg)
+
+
+<br /><br />
 
 <hr />
 
