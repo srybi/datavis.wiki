@@ -257,6 +257,9 @@
 <td>Ü10 Touch-Down</td>
 <td>
 
+[Projekt Pitch](https://1drv.ms/p/s!AsL8M8yjg5YjshnkEFFguJTwUe73?e=EuyAws)
+[Protokoll](meeting_minutes/Meeting_Minutes_04.07.pdf)
+
 </td>
 </tr>
 <tr>
