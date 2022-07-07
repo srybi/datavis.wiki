@@ -128,7 +128,7 @@
 
 <tr>
 <td>03.05.2022</td>
-<td>Teemmeeting - Start der Übung 4</td>
+<td>Teammeeting - Start der Übung 4</td>
 <td>
 
 [Protokoll](meeting_minutes/Meeting_Minutes_03.05.pdf)
@@ -138,10 +138,11 @@
 
 <tr>
 <td>07.05.2022</td>
-<td>Teemmeeting - Wöchentliche Absprache </td>
+<td>Teammeeting - Wöchentliche Absprache </td>
 <td>
 
-[Protokoll](meeting_minutes/Meeting_Minutes_07.05 Teammeating.pdf)
+[Protokoll](meeting_minutes/Meeting_Minutes_07.05%20Teammeeting.pdf)
+
 </td>
 </tr>
 <tr>
@@ -250,6 +251,7 @@
 <td>Ü9 Systemtest, Abnahmetest</td>
 <td>
 
+[Protokoll](meeting_minutes/Meeting_Minutes_27.06.pdf)
 </td>
 </tr>
 <tr>
