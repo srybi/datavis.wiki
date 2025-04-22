@@ -32,7 +32,7 @@
 ##### Teamwork
 
 * [Kontaktdaten](Home#team)
-* [Happiness Index](/Happiness-index)
+* [Happiness Index](Happiness-index)
 * [Spielregeln](Spielregeln)
 
 
